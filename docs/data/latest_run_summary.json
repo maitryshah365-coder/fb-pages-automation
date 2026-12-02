@@ -1,163 +1,166 @@
 {
-  "run_id": "46820285194",
-  "run_number": "1631",
-  "completed_at": "2026-12-02T06:09:37.441760+00:00",
+  "run_id": "46820279748",
+  "run_number": "1629",
+  "completed_at": "2026-12-02T06:11:13.106591+00:00",
   "runner_telemetry": {
-    "ip": "146.70.186.206",
-    "city": "New York City",
-    "region": "New York",
+    "ip": "185.193.156.155",
+    "city": "Los Angeles",
+    "region": "California",
     "country": "US",
-    "loc": "40.7143,-74.0060",
-    "org": "AS60068 Datacamp Limited",
-    "postal": "10004",
-    "timezone": "America/New_York",
+    "loc": "34.0614,-118.2385",
+    "org": "AS62240 Clouvider Limited",
+    "postal": "90012",
+    "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
       "status": "no_content",
-      "page": "page_31",
+      "page": "page_1",
       "drive_files_seen": 0,
-      "page_id": "1033900793135926",
-      "page_config_name": "page_31",
-      "display_name": "Cloud berry Lane"
-    },
-    {
-      "status": "success",
-      "page": "page_32",
-      "drive_file_id": "1bCSKuNhcwf_3zqX369AFP9b377ZoLBuI",
-      "facebook_video_id": "1977743250267898",
-      "filename": "The Secret Architecture Was Worth The Wait #MysteryBox #HiddenWorld #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #WatchTillEnd #Transformation..mp4",
-      "post_type": "reel",
-      "page_id": "984876688045322",
-      "page_config_name": "page_32",
-      "display_name": "Sunset Mint Post"
-    },
-    {
-      "status": "success",
-      "page": "page_33",
-      "drive_file_id": "1O-cmO46DrunmwZWGsF1JdhlCFHXJ8VOp",
-      "facebook_video_id": "1503435738334561",
-      "filename": "prank on spiderman .mp4",
-      "post_type": "reel",
-      "page_id": "928116440385651",
-      "page_config_name": "page_33",
-      "display_name": "Timeless Glimpse"
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
     },
     {
       "status": "no_content",
-      "page": "page_34",
+      "page": "page_2",
       "drive_files_seen": 0,
-      "page_id": "495281633679562",
-      "page_config_name": "page_34",
-      "display_name": "The Entertainment Zone"
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
+    },
+    {
+      "status": "no_content",
+      "page": "page_3",
+      "drive_files_seen": 0,
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
     },
     {
       "status": "failed",
-      "page": "page_35",
-      "error": "HTTPSConnectionPool(host='rupload.facebook.com', port=443): Max retries exceeded with url: /video-upload/v27.0/1680574940361133 (Caused by NameResolutionError(\"HTTPSConnection(host='rupload.facebook.com', port=443): Failed to resolve 'rupload.facebook.com' ([Errno -3] Temporary failure in name resolution)\"))",
-      "page_id": "461899523680517",
-      "page_config_name": "page_35",
-      "display_name": "House Note"
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
+    },
+    {
+      "status": "no_content",
+      "page": "page_5",
+      "drive_files_seen": 0,
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
     },
     {
       "status": "success",
-      "page": "page_36",
-      "drive_file_id": "17t-XbMZRWOqQA39wcFtzxBj5jqd-_lUC",
-      "facebook_video_id": "898260176676585",
-      "filename": "😍👆I don’t think anyone could possibly resist this gold bracelet. #goldfactory #gold .mp4",
+      "page": "page_6",
+      "drive_file_id": "16mX87QMPZYHeX_UgiqjRjt56VfY_qa6x",
+      "facebook_video_id": "1881191409566612",
+      "filename": "特賞を狙ったらまさかの結果にww #ネタ #shorts #クレーンゲーム #ufoキャッチャー #ゲーセン #自宅 #clawmachine #arcade #naruto .mp4",
       "post_type": "reel",
-      "page_id": "512339515286069",
-      "page_config_name": "page_36",
-      "display_name": "Wand Wizardry Legend"
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
     },
     {
-      "status": "no_content",
-      "page": "page_37",
-      "drive_files_seen": 0,
-      "page_id": "481027178422627",
-      "page_config_name": "page_37",
-      "display_name": "Potato Flamingo"
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
     },
     {
       "status": "success",
-      "page": "page_38",
-      "drive_file_id": "1GZCdev9ZQrfgWDt9n-V2FYQFGl-LG8uz",
-      "facebook_video_id": "3364524457067971",
-      "filename": "The Joker is everyone's hero~ but not Harley Quinn's hero.#funny _2.mp4",
+      "page": "page_8",
+      "drive_file_id": "1LQycWRXkwz2C8jzZnunIAfSZ0YrMqMlJ",
+      "facebook_video_id": "1477723654551402",
+      "filename": "STEAK vs SUSHI vs WAFFLES 🥩🍣🧇 ｜ Ultimate Pet Vacuum Race!  #funny #race #shorts .mp4",
       "post_type": "reel",
-      "page_id": "377394845467706",
-      "page_config_name": "page_38",
-      "display_name": "Wu Tong's Family"
-    },
-    {
-      "status": "no_content",
-      "page": "page_39",
-      "drive_files_seen": 0,
-      "page_id": "301441593063746",
-      "page_config_name": "page_39",
-      "display_name": "Prestige Authority"
-    },
-    {
-      "status": "no_content",
-      "page": "page_40",
-      "drive_files_seen": 0,
-      "page_id": "372905129232715",
-      "page_config_name": "page_40",
-      "display_name": "Sthefany oliveira"
-    },
-    {
-      "status": "no_content",
-      "page": "page_41",
-      "drive_files_seen": 0,
-      "page_id": "271543462710279",
-      "page_config_name": "page_41",
-      "display_name": "Iron Republic"
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
     },
     {
       "status": "success",
-      "page": "page_42",
-      "drive_file_id": "1oR5TF1mtBUh77pkCNNcwfUIJlXMVy-Dy",
-      "facebook_video_id": "1801216900988234",
-      "filename": "The Reveal Was Beyond Imagination #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal_1..mp4",
+      "page": "page_9",
+      "drive_file_id": "1ZggBk7pWE0IKAlWcfvYgnXQzMHSAGtaW",
+      "facebook_video_id": "2140787596551129",
+      "filename": "Rat trap⧸Combine plastic jars to make homemade mousetrap #mousetrap #rattrap .mp4",
       "post_type": "reel",
-      "page_id": "209182608951563",
-      "page_config_name": "page_42",
-      "display_name": "Shadow Executive"
-    },
-    {
-      "status": "no_content",
-      "page": "page_43",
-      "drive_files_seen": 0,
-      "page_id": "241688455685265",
-      "page_config_name": "page_43",
-      "display_name": "Hu1"
-    },
-    {
-      "status": "no_content",
-      "page": "page_44",
-      "drive_files_seen": 0,
-      "page_id": "171465126060636",
-      "page_config_name": "page_44",
-      "display_name": "Alpha Dynasty"
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
     },
     {
       "status": "success",
-      "page": "page_45",
-      "drive_file_id": "10_Mk8O2WCQ3VXz7_SlLeulul3gzKBU2L",
-      "facebook_video_id": "2295419667691169",
-      "filename": "🧈DIY butter tape squishy!？ ##squishy #diysquishy #fidget #diy #craft #crafts #cute #papercraft ￼￼ .mp4",
+      "page": "page_10",
+      "drive_file_id": "16bhr931mXsuqY4YJtc4T4Gj71V_JYFMc",
+      "facebook_video_id": "28876852988684079",
+      "filename": "Satisfying with Unboxing Funny Toys Videos ASMR #toys _1.mp4",
       "post_type": "reel",
-      "page_id": "160240527166280",
-      "page_config_name": "page_45",
-      "display_name": "Path Summer"
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
+    },
+    {
+      "status": "success",
+      "page": "page_11",
+      "drive_file_id": "15p-VqkcUvdBKj1NzKJBqTE5lUidR9wt5",
+      "facebook_video_id": "1609831680857290",
+      "filename": "Snow prank on daughter 👧🏻❤️😆 .mp4",
+      "post_type": "reel",
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
+    },
+    {
+      "status": "success",
+      "page": "page_12",
+      "drive_file_id": "11aKrE4iA3TTKpScRVXP1kPB45jfVZMdT",
+      "facebook_video_id": "1087681390956983",
+      "filename": "🥰 Baby Ends the Video Cute #baby #cute #ytshorts .mp4",
+      "post_type": "reel",
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
+    },
+    {
+      "status": "no_content",
+      "page": "page_13",
+      "drive_files_seen": 0,
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
+    },
+    {
+      "status": "no_content",
+      "page": "page_14",
+      "drive_files_seen": 0,
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
+    },
+    {
+      "status": "success",
+      "page": "page_15",
+      "drive_file_id": "1d0FGs8notlAkVGcfulmukGPYwkc5bKJm",
+      "facebook_video_id": "2505584406846991",
+      "filename": "#快成长计划 #影画演绎未来之星 _12.mp4",
+      "post_type": "classic_video",
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
     "total": 15,
-    "success": 6,
-    "skipped": 8,
-    "failed": 1
+    "success": 7,
+    "skipped": 6,
+    "failed": 2
   }
 }
