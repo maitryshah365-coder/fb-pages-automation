@@ -1,143 +1,167 @@
 {
-  "run_id": "47470027439",
-  "run_number": "1759",
-  "completed_at": "2026-12-05T03:10:56.177803+00:00",
+  "run_id": "47470037557",
+  "run_number": "1688",
+  "completed_at": "2026-12-05T03:12:06.913505+00:00",
   "runner_telemetry": {
-    "ip": "178.239.163.96",
-    "hostname": "ip178-239-161-96.bandwidth.co.uk",
-    "city": "London",
-    "region": "England",
-    "country": "GB",
-    "loc": "51.5085,-0.1257",
-    "org": "AS25369 Hydra Communications Ltd",
-    "postal": "WC2N",
-    "timezone": "Europe/London",
+    "ip": "154.47.31.5",
+    "hostname": "unn-154-47-31-5.datapacket.com",
+    "city": "Los Angeles",
+    "region": "California",
+    "country": "US",
+    "loc": "34.0522,-118.2437",
+    "org": "AS212238 Datacamp Limited",
+    "postal": "90013",
+    "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
+      "status": "no_content",
+      "page": "page_1",
+      "drive_files_seen": 0,
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
+    },
+    {
+      "status": "no_content",
+      "page": "page_2",
+      "drive_files_seen": 0,
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
+    },
+    {
+      "status": "no_content",
+      "page": "page_3",
+      "drive_files_seen": 0,
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
+    },
+    {
+      "status": "failed",
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
+    },
+    {
+      "status": "no_content",
+      "page": "page_5",
+      "drive_files_seen": 0,
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
+    },
+    {
       "status": "success",
-      "page": "uk2_page_1",
-      "drive_file_id": "1aVCeaWmjgM7NcD1RBGrtLrW4_ZM40oU5",
-      "facebook_video_id": "40431813253131960",
-      "filename": "The Story Everyone Needed Today #EmotionalStory #HeartTouching #LifeLesson #Humanity #Hope #Inspiration #Cinematic #StoryTime #ViralVideo #Reels #Shorts..mp4",
+      "page": "page_6",
+      "drive_file_id": "14T0cS_TLXewaMoIW2_vc_TtHTSZrzuBt",
+      "facebook_video_id": "1153633987451110",
+      "filename": "狙ってはいけない物を狙ってしまった... #ネタ #shorts #クレーンゲーム #ufoキャッチャー #ゲーセン #自宅 #clawmachine #arcade #spiderman .mp4",
       "post_type": "reel",
-      "page_id": "1257864287403392",
-      "page_config_name": "uk2_page_1",
-      "display_name": "Silent Atlas"
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
     },
     {
-      "status": "no_content",
-      "page": "uk2_page_2",
-      "drive_files_seen": 0,
-      "page_id": "1278509768670990",
-      "page_config_name": "uk2_page_2",
-      "display_name": "Rusted Compass"
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
     },
     {
       "status": "success",
-      "page": "uk2_page_3",
-      "drive_file_id": "1EdRZkZacLOHaiEyExR2BQrwwkajlh4Im",
-      "facebook_video_id": "1835509864389745",
-      "filename": "This Was Beyond Imagination That Felt Completely Real #Cinematic #AIVideo #Storytelling #MovieScene #VisualEffects #AIFilm #Trending #ViralVideo #Reels #Shorts..mp4",
+      "page": "page_8",
+      "drive_file_id": "1iDjVKHTzsBs0PWdtZBhZDBJ0DVFWVWdY",
+      "facebook_video_id": "1516826726958323",
+      "filename": "They Celebrated Too Early_ 😳🔥 .mp4",
       "post_type": "reel",
-      "page_id": "1165355063335637",
-      "page_config_name": "uk2_page_3",
-      "display_name": "Yo to Gone"
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
     },
     {
       "status": "success",
-      "page": "uk2_page_4",
-      "drive_file_id": "1pu1ZBm4oT9ovK4s1uAyIwBcLTsqahe7H",
-      "facebook_video_id": "1679156993663776",
-      "filename": "The Youngest Champion Ever Before The Big Match #BabySports #FutureChampion #Football #Soccer #Sports #CuteBaby #Athlete #SportsLife #ViralVideo #Shorts..mp4",
+      "page": "page_9",
+      "drive_file_id": "16A3c9dABt4y92ymUBG-t4OF6TpreMPBe",
+      "facebook_video_id": "2590873224712880",
+      "filename": "Rat trap⧸Effective and Safe Mouse Trap Ideas #rattrap #mouse .mp4",
       "post_type": "reel",
-      "page_id": "1054813994376761",
-      "page_config_name": "uk2_page_4",
-      "display_name": "Velvet Authority"
-    },
-    {
-      "status": "no_content",
-      "page": "uk2_page_5",
-      "drive_files_seen": 0,
-      "page_id": "1058909860631103",
-      "page_config_name": "uk2_page_5",
-      "display_name": "Urban Drift"
-    },
-    {
-      "status": "no_content",
-      "page": "uk2_page_6",
-      "drive_files_seen": 0,
-      "page_id": "1020848977772131",
-      "page_config_name": "uk2_page_6",
-      "display_name": "Johnson  Jerry"
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
     },
     {
       "status": "success",
-      "page": "uk2_page_7",
-      "drive_file_id": "1dLqN0v6-Rj4SaIO0Sk0Omosw78Wm8aae",
-      "facebook_video_id": "1460915062688262",
-      "filename": "Survival Skills： SMART and USEFUL ideas with single mom in forest #camping #outdoor #water #savings .mp4",
+      "page": "page_10",
+      "drive_file_id": "1VtXg_vL9xohv8PW0hSYZqOuqmAPF-CTG",
+      "facebook_video_id": "2260178717861429",
+      "filename": "snowman #satisfying #asmr #snowman #toys .mp4",
       "post_type": "reel",
-      "page_id": "820574291145280",
-      "page_config_name": "uk2_page_7",
-      "display_name": "Hill  Alan"
-    },
-    {
-      "status": "no_content",
-      "page": "uk2_page_8",
-      "drive_files_seen": 0,
-      "page_id": "870381232821932",
-      "page_config_name": "uk2_page_8",
-      "display_name": "James  Jose"
-    },
-    {
-      "status": "no_content",
-      "page": "uk2_page_9",
-      "drive_files_seen": 0,
-      "page_id": "779283818590888",
-      "page_config_name": "uk2_page_9",
-      "display_name": "Titan Republic"
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
     },
     {
       "status": "success",
-      "page": "uk2_page_10",
-      "drive_file_id": "1zh_NjaYhEd5dL56VNdt65z_3cyLUEBgT",
-      "facebook_video_id": "1377229497698962",
-      "filename": "阿钟今天来吃两款可以卷起来的棒棒糖 #美食 #零食 #糖果 #零食推荐 .mp4",
+      "page": "page_11",
+      "drive_file_id": "1U3CcXxp8fkXdafHDiyndVQ0rFB8wgtvL",
+      "facebook_video_id": "1699335948338915",
+      "filename": "Surprise candy eyeball for Keegan 👁️🍭 .mp4",
+      "post_type": "reel",
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
+    },
+    {
+      "status": "success",
+      "page": "page_12",
+      "drive_file_id": "1QLKV-GLtKRQvZ4BvQp-Gl0MZQ5C9ji0s",
+      "facebook_video_id": "1472797997566593",
+      "filename": "🥰 Baby Makes Everyone Smile #baby #cute #viral #shorts #aww .mp4",
+      "post_type": "reel",
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
+    },
+    {
+      "status": "no_content",
+      "page": "page_13",
+      "drive_files_seen": 0,
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
+    },
+    {
+      "status": "no_content",
+      "page": "page_14",
+      "drive_files_seen": 0,
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
+    },
+    {
+      "status": "success",
+      "page": "page_15",
+      "drive_file_id": "1Kvb7ZJg1j_HbtQq1gyt-SpB0M5AMhaLr",
+      "facebook_video_id": "1172672275679658",
+      "filename": "#快成长计划 #影画演绎未来之星 _18.mp4",
       "post_type": "classic_video",
-      "page_id": "514777565046552",
-      "page_config_name": "uk2_page_10",
-      "display_name": "Dandelion Diaries"
-    },
-    {
-      "status": "success",
-      "page": "uk2_page_11",
-      "drive_file_id": "1mT_GScJxirkaNeYUmAa07NEV1vtr_4Xh",
-      "facebook_video_id": "3420091174964654",
-      "filename": "这个小麻薯笔袋你肯定没见过吧？#小麻薯 #小麻薯笔袋 #自制笔袋 .mp4",
-      "post_type": "reel",
-      "page_id": "500491343147382",
-      "page_config_name": "uk2_page_11",
-      "display_name": "Infinite Stories"
-    },
-    {
-      "status": "success",
-      "page": "uk2_page_12",
-      "drive_file_id": "1sskbL0jS4Cra9L9uabpPGBRBJfilQlyH",
-      "facebook_video_id": "2407301253137583",
-      "filename": "Kibtoys fun toy ,do you want it？ #kibtoys #toys #toy #shorts #funnytoy #shorts  #funnycomedyshorts _8.mp4",
-      "post_type": "reel",
-      "page_id": "490559100806079",
-      "page_config_name": "uk2_page_12",
-      "display_name": "Idea Acy"
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
-    "total": 12,
+    "total": 15,
     "success": 7,
-    "skipped": 5,
-    "failed": 0
+    "skipped": 6,
+    "failed": 2
   }
 }
