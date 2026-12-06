@@ -1,9 +1,9 @@
 {
-  "run_id": "47654740110",
-  "run_number": "1732",
-  "completed_at": "2026-12-06T14:09:29.241326+00:00",
+  "run_id": "47657115656",
+  "run_number": "1738",
+  "completed_at": "2026-12-06T14:10:25.065169+00:00",
   "runner_telemetry": {
-    "ip": "194.33.45.105",
+    "ip": "194.54.144.67",
     "city": "New York City",
     "region": "New York",
     "country": "US",
@@ -16,139 +16,149 @@
   "dry_run": false,
   "results": [
     {
-      "status": "no_content",
-      "page": "page_46",
-      "drive_files_seen": 0,
-      "page_id": "497577420112654",
-      "page_config_name": "page_46",
-      "display_name": "Apex House"
-    },
-    {
-      "status": "failed",
-      "page": "page_47",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 6000 (subcode: 1363130, type: OAuthException): There was a problem uploading your video file. Please try again with another file.",
-      "page_id": "487987684400252",
-      "page_config_name": "page_47",
-      "display_name": "Quantum House"
-    },
-    {
-      "status": "no_content",
-      "page": "page_48",
-      "drive_files_seen": 0,
-      "page_id": "960803123790692",
-      "page_config_name": "page_48",
-      "display_name": "Drift Valley"
-    },
-    {
-      "status": "failed",
-      "page": "page_49",
-      "error": "Failed to list or select files from Drive: The read operation timed out",
-      "page_id": "923484537514216",
-      "page_config_name": "page_49",
-      "display_name": "Dreams Of Life"
-    },
-    {
-      "status": "failed",
-      "page": "page_50",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 6000 (subcode: 1363130, type: OAuthException): There was a problem uploading your video file. Please try again with another file.",
-      "page_id": "511317578722941",
-      "page_config_name": "page_50",
-      "display_name": "End Every"
-    },
-    {
-      "status": "failed",
-      "page": "page_51",
-      "error": "The read operation timed out",
-      "page_id": "416325608224715",
-      "page_config_name": "page_51",
-      "display_name": "Executive Empire"
-    },
-    {
-      "status": "no_content",
-      "page": "page_52",
-      "drive_files_seen": 0,
-      "page_id": "467407709785240",
-      "page_config_name": "page_52",
-      "display_name": "I'm Joker"
-    },
-    {
-      "status": "failed",
-      "page": "page_53",
-      "error": "Failed to list or select files from Drive: Unable to find the server at www.googleapis.com",
-      "page_id": "223604537511488",
-      "page_config_name": "page_53",
-      "display_name": "Iron Covenant"
+      "status": "success",
+      "page": "page_188",
+      "drive_file_id": "1CCl2TSpkXwWPobc7OPj5ywhon2oN87B9",
+      "facebook_video_id": "2229576881248317",
+      "filename": "The Giant World Never Played Fair #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
+      "post_type": "reel",
+      "page_id": "1013730745151056",
+      "page_config_name": "page_188",
+      "display_name": "Lighthouse Loop"
     },
     {
       "status": "success",
-      "page": "page_54",
-      "drive_file_id": "1lYV_7KEjDrqCBScqekq18nQHGipitFft",
-      "facebook_video_id": "1681371860044091",
-      "filename": "😉Boring spaghetti vs a funny snowman on skis! 🍝☃️New Christmas craft! .mp4",
+      "page": "page_189",
+      "drive_file_id": "13t2etLCsD-FpU9wJ3kSBpJ4Un6us1i1D",
+      "facebook_video_id": "1784570966570031",
+      "filename": "Tomato sauce lol .mp4",
       "post_type": "reel",
-      "page_id": "730487193489250",
-      "page_config_name": "page_54",
-      "display_name": "Iron Momentum"
-    },
-    {
-      "status": "no_content",
-      "page": "page_55",
-      "drive_files_seen": 0,
-      "page_id": "514016115120845",
-      "page_config_name": "page_55",
-      "display_name": "Me The"
-    },
-    {
-      "status": "success",
-      "page": "page_56",
-      "drive_file_id": "11pOHW5BFCL5Ey6JBm3sXaoT6_UrKP6oW",
-      "facebook_video_id": "3105521276457043",
-      "filename": "Tiny Humans Had Everything To Lose #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
-      "post_type": "reel",
-      "page_id": "1009759155555480",
-      "page_config_name": "page_56",
-      "display_name": "Quiet Harbor"
-    },
-    {
-      "status": "success",
-      "page": "page_57",
-      "drive_file_id": "1HX1Meahax1ql04ynujMQ4xnAw7UzEdIW",
-      "facebook_video_id": "1026609817161640",
-      "filename": "The diamond bag that's been all the rage lately .mp4",
-      "post_type": "reel",
-      "page_id": "922808234251176",
-      "page_config_name": "page_57",
-      "display_name": "Radiant Reverie"
+      "page_id": "954547437742008",
+      "page_config_name": "page_189",
+      "display_name": "Anderson  Aaron"
     },
     {
       "status": "failed",
-      "page": "page_58",
-      "error": "Failed to list or select files from Drive: The read operation timed out",
-      "page_id": "288008221072106",
-      "page_config_name": "page_58",
-      "display_name": "Bit Creative"
+      "page": "page_190",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "773180445889774",
+      "page_config_name": "page_190",
+      "display_name": "James  Jerry"
     },
     {
       "status": "no_content",
-      "page": "page_59",
+      "page": "page_191",
       "drive_files_seen": 0,
-      "page_id": "243414155514799",
-      "page_config_name": "page_59",
-      "display_name": "Atlas Authority"
+      "page_id": "826484233883808",
+      "page_config_name": "page_191",
+      "display_name": "Martinez  Tyler"
+    },
+    {
+      "status": "success",
+      "page": "page_192",
+      "drive_file_id": "1ZSOHvxEsmoHB4v0Y-IRWzS1o-IpbfMd2",
+      "facebook_video_id": "1036489308733090",
+      "filename": "我也是魔术师了，看我给你们变魔术 #魔术道具 #儿童魔术套装 #魔术 _6.mp4",
+      "post_type": "classic_video",
+      "page_id": "852273631305168",
+      "page_config_name": "page_192",
+      "display_name": "price  John"
+    },
+    {
+      "status": "success",
+      "page": "page_193",
+      "drive_file_id": "1gOriq8VjHIu5-c3qTLGgMcfztEYCXbj6",
+      "facebook_video_id": "2416619585538966",
+      "filename": "#RuralLife #Original #Funny #BooAbsurdVideos_.._2.mp4",
+      "post_type": "reel",
+      "page_id": "866282973229898",
+      "page_config_name": "page_193",
+      "display_name": "Peterson  Jack"
+    },
+    {
+      "status": "success",
+      "page": "page_194",
+      "drive_file_id": "1UFEgF_kG7rARXY5tL0UxKwZN_2pldomX",
+      "facebook_video_id": "1456037516162293",
+      "filename": "慢品人间烟火色，闲观乡野岁月长。#田园生活 #乡村里藏着最惬意的生活 #我的乡村生活 #乡野田间 #田园才是疲惫生活的解药 #梦幻庄园 #种地偷菜整蛊时刻  #shorts .mp4",
+      "post_type": "reel",
+      "page_id": "754813164393077",
+      "page_config_name": "page_194",
+      "display_name": "Watson  Jacob"
+    },
+    {
+      "status": "success",
+      "page": "page_195",
+      "drive_file_id": "1E7kUOIBwY3JoEU6uR9KUJuxueLD57Ki_",
+      "facebook_video_id": "1181063167981749",
+      "filename": "Amazing video #Shorts #Docter #Tretmante #Spa #Health  (364).mp4",
+      "post_type": "reel",
+      "page_id": "874862069037201",
+      "page_config_name": "page_195",
+      "display_name": "Miller  Louis"
+    },
+    {
+      "status": "success",
+      "page": "page_196",
+      "drive_file_id": "1euYBzJ7Vp-PllrxgtV91AqLcN7zs0JrI",
+      "facebook_video_id": "1946787856483586",
+      "filename": "The Ending Changed Everything #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal_1..mp4",
+      "post_type": "reel",
+      "page_id": "661721827032657",
+      "page_config_name": "page_196",
+      "display_name": "Ascend Collective"
+    },
+    {
+      "status": "success",
+      "page": "page_197",
+      "drive_file_id": "1XMG1z-aM4JHGbaRRfREzOd7l0lCj67Wz",
+      "facebook_video_id": "1017771950795337",
+      "filename": "三丽欧汤圆碗又出夜光款的啦 #玩具小朋友的最爱 #创意手工diy #DIY手机支架 .mp4",
+      "post_type": "reel",
+      "page_id": "561105803741890",
+      "page_config_name": "page_197",
+      "display_name": "Moonlit Chronicles"
     },
     {
       "status": "failed",
-      "page": "page_60",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 6000 (subcode: 1363130, type: OAuthException): There was a problem uploading your video file. Please try again with another file.",
-      "page_id": "921493174379801",
-      "page_config_name": "page_60",
-      "display_name": "Blissful Paradox"
+      "page": "page_198",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "406899832518042",
+      "page_config_name": "page_198",
+      "display_name": "Bird Beyond"
+    },
+    {
+      "status": "failed",
+      "page": "page_199",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "401091649748910",
+      "page_config_name": "page_199",
+      "display_name": "Land Butter"
+    },
+    {
+      "status": "no_content",
+      "page": "page_200",
+      "drive_files_seen": 0,
+      "page_id": "371083622749739",
+      "page_config_name": "page_200",
+      "display_name": "Diary Inner"
+    },
+    {
+      "status": "success",
+      "page": "page_201",
+      "drive_file_id": "1-PSMR4TIn5HejLwC95dW8zw9CLy2mNM4",
+      "facebook_video_id": "1932110697832941",
+      "filename": "Eat Meatballs Fried Spicist Flavors Spicy Yummy #shortvideo #asmr .mp4",
+      "post_type": "reel",
+      "page_id": "147040598502477",
+      "page_config_name": "page_201",
+      "display_name": "Chuckle Corner"
     }
   ],
   "stats": {
-    "total": 15,
-    "success": 3,
-    "skipped": 5,
-    "failed": 7
+    "total": 14,
+    "success": 9,
+    "skipped": 2,
+    "failed": 3
   }
 }
