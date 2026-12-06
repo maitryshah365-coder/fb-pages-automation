@@ -1,140 +1,166 @@
 {
-  "run_id": "47654742240",
-  "run_number": "1733",
-  "completed_at": "2026-12-06T13:41:21.347800+00:00",
+  "run_id": "47654734330",
+  "run_number": "1729",
+  "completed_at": "2026-12-06T13:43:43.772096+00:00",
   "runner_telemetry": {
-    "ip": "84.17.35.72",
-    "hostname": "unn-84-17-35-72.cdn77.com",
-    "city": "New York City",
-    "region": "New York",
+    "ip": "89.187.187.77",
+    "city": "Los Angeles",
+    "region": "California",
     "country": "US",
-    "loc": "40.7143,-74.0060",
+    "loc": "34.0522,-118.2437",
     "org": "AS60068 Datacamp Limited",
-    "postal": "10004",
-    "timezone": "America/New_York",
+    "postal": "90013",
+    "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
-      "status": "success",
-      "page": "page_145",
-      "drive_file_id": "1q7QI7G9LVlAXOg5Y7OBtow7ojolQeC-z",
-      "facebook_video_id": "3754750824678785",
-      "filename": "Strawberry butter wax cracking ASMR 🍓＊hard wax outside⧸jelly wax inside＊ #asmrforsleep #asmr .mp4..mp4",
-      "post_type": "reel",
-      "page_id": "564341273430022",
-      "page_config_name": "page_145",
-      "display_name": "The Chill Spot"
-    },
-    {
       "status": "no_content",
-      "page": "page_147",
-      "drive_files_seen": 1,
-      "page_id": "877069835495630",
-      "page_config_name": "page_147",
-      "display_name": "Stellar Vibes"
-    },
-    {
-      "status": "no_content",
-      "page": "page_148",
-      "drive_files_seen": 1,
-      "page_id": "615554031639811",
-      "page_config_name": "page_148",
-      "display_name": "Sovereign Collective"
-    },
-    {
-      "status": "success",
-      "page": "page_149",
-      "drive_file_id": "1AsQYxYMxDYNlHJwW4wqjyYq0VOSphuXH",
-      "facebook_video_id": "1835344177793603",
-      "filename": "The Most Powerful Reveal So Far #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal..mp4",
-      "post_type": "reel",
-      "page_id": "1033250263200686",
-      "page_config_name": "page_149",
-      "display_name": "Silent Grove"
-    },
-    {
-      "status": "success",
-      "page": "page_150",
-      "drive_file_id": "1QjjQsfqCl65PZ2uKj8LUnRFHmojHOiON",
-      "facebook_video_id": "3730513463762926",
-      "filename": "Oops 😜😁❤️ Cute mask 🥒 .mp4",
-      "post_type": "reel",
-      "page_id": "614891248372171",
-      "page_config_name": "page_150",
-      "display_name": "Royal Vanguard"
-    },
-    {
-      "status": "no_content",
-      "page": "page_151",
-      "drive_files_seen": 1,
-      "page_id": "686470024541027",
-      "page_config_name": "page_151",
-      "display_name": "Royal Frontier"
-    },
-    {
-      "status": "no_content",
-      "page": "page_152",
+      "page": "page_1",
       "drive_files_seen": 0,
-      "page_id": "424138757454796",
-      "page_config_name": "page_152",
-      "display_name": "Rajat Gupta"
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
     },
     {
       "status": "no_content",
-      "page": "page_153",
+      "page": "page_2",
       "drive_files_seen": 0,
-      "page_id": "976706512196056",
-      "page_config_name": "page_153",
-      "display_name": "Mouth The Hang"
-    },
-    {
-      "status": "success",
-      "page": "page_154",
-      "drive_file_id": "1cffxQ_T9Kqyayv2ECyGF1twv8eMBrwFk",
-      "facebook_video_id": "982530011334925",
-      "filename": "Satisfying art with acrylic colors .mp4",
-      "post_type": "reel",
-      "page_id": "473290599201289",
-      "page_config_name": "page_154",
-      "display_name": "Mojo Day"
-    },
-    {
-      "status": "success",
-      "page": "page_155",
-      "drive_file_id": "1I4gPm4NTF7Mu7NyM5p5DbWhzgpLIUshY",
-      "facebook_video_id": "1151963781059378",
-      "filename": "🤩 Smart Appliances, Gadgets For Every Home⧸ Versatile Utensils (Inventions & Ideas) #shorts _154.mp4",
-      "post_type": "reel",
-      "page_id": "340559612467800",
-      "page_config_name": "page_155",
-      "display_name": "Fly Happy"
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
     },
     {
       "status": "no_content",
-      "page": "page_157",
+      "page": "page_3",
       "drive_files_seen": 0,
-      "page_id": "502777659582958",
-      "page_config_name": "page_157",
-      "display_name": "Faro Fact"
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
+    },
+    {
+      "status": "failed",
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
+    },
+    {
+      "status": "no_content",
+      "page": "page_5",
+      "drive_files_seen": 0,
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
     },
     {
       "status": "success",
-      "page": "page_158",
-      "drive_file_id": "16_H2Z_RwWo3HFRy-f6SWSmXMfnVluJHf",
-      "facebook_video_id": "3223151061214070",
-      "filename": "💰🤩Top Dog house pubby bank Trends This Year 🎁 (NO-847) #trending #shortsfeed .mp4",
+      "page": "page_6",
+      "drive_file_id": "1iIOQ9BbYIYCkJ3FNOHkpFkccXhm_a0fm",
+      "facebook_video_id": "1728010458990636",
+      "filename": "甘口台で当たりくじを探した結果ww #shorts #クレーンゲーム #ufoキャッチャー #ゲーセン #clawmachine #arcade .mp4",
       "post_type": "reel",
-      "page_id": "855725930966508",
-      "page_config_name": "page_158",
-      "display_name": "Cosmic Mirage"
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
+    },
+    {
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
+    },
+    {
+      "status": "success",
+      "page": "page_8",
+      "drive_file_id": "1RzcIYE1LIEG6slvzEQl5CIoCMuXW4WqV",
+      "facebook_video_id": "2229324177929733",
+      "filename": "The Hungry King Returns Unbeatable Dog #Cat #Dog #EatingChallange   #Cat_VS_Dog #viralfull .mp4",
+      "post_type": "reel",
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
+    },
+    {
+      "status": "success",
+      "page": "page_9",
+      "drive_file_id": "1wQOakLnAF_v6FTX7aBWiH4ektTfjzWpO",
+      "facebook_video_id": "2348215992695006",
+      "filename": "Rat trap⧸Effective Mouse Traps with Plastic Balls #rattrap #mouse #mousetrap .mp4",
+      "post_type": "reel",
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
+    },
+    {
+      "status": "success",
+      "page": "page_10",
+      "drive_file_id": "1LswvNsC4_dAIGVcSUlQzqplN6wise3OX",
+      "facebook_video_id": "1178622898057131",
+      "filename": "sweet treats with this crazy frog #asmr _10.mp4",
+      "post_type": "reel",
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
+    },
+    {
+      "status": "success",
+      "page": "page_11",
+      "drive_file_id": "17DLCoDBHfQe0trZDbUYu51XHrCc8_yYQ",
+      "facebook_video_id": "1721246199395673",
+      "filename": "Surprise in toothbrush 🦷❤️🪥😱😆 .mp4",
+      "post_type": "reel",
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
+    },
+    {
+      "status": "success",
+      "page": "page_12",
+      "drive_file_id": "1j_0Jp9ARm6nJyZKp67RbSdZt2MXmkYO7",
+      "facebook_video_id": "1177270618323736",
+      "filename": "🥰 Baby Melts My Heart #baby #cute #love #shorts #aww .mp4",
+      "post_type": "reel",
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
+    },
+    {
+      "status": "no_content",
+      "page": "page_13",
+      "drive_files_seen": 0,
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
+    },
+    {
+      "status": "no_content",
+      "page": "page_14",
+      "drive_files_seen": 0,
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
+    },
+    {
+      "status": "success",
+      "page": "page_15",
+      "drive_file_id": "1qAyeoICrv6n4YopmNWxPRXsXxd8aKW-6",
+      "facebook_video_id": "1800094031072133",
+      "filename": "#快成长计划 #影画演绎未来之星 _20.mp4",
+      "post_type": "reel",
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
-    "total": 12,
-    "success": 6,
+    "total": 15,
+    "success": 7,
     "skipped": 6,
-    "failed": 0
+    "failed": 2
   }
 }
