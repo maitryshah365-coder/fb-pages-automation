@@ -1,14 +1,14 @@
 {
-  "run_id": "47654737988",
-  "run_number": "1731",
-  "completed_at": "2026-12-06T13:44:05.234971+00:00",
+  "run_id": "47654745881",
+  "run_number": "1735",
+  "completed_at": "2026-12-06T13:46:41.610801+00:00",
   "runner_telemetry": {
-    "ip": "146.70.186.118",
+    "ip": "185.149.195.103",
     "city": "New York City",
     "region": "New York",
     "country": "US",
     "loc": "40.7185,-74.0025",
-    "org": "AS9009 M247 Europe SRL",
+    "org": "AS62240 Clouvider Limited",
     "postal": "10013",
     "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
@@ -16,151 +16,149 @@
   "dry_run": false,
   "results": [
     {
-      "status": "no_content",
-      "page": "page_31",
-      "drive_files_seen": 0,
-      "page_id": "1033900793135926",
-      "page_config_name": "page_31",
-      "display_name": "Cloud berry Lane"
-    },
-    {
       "status": "success",
-      "page": "page_32",
-      "drive_file_id": "1vuG60bkZn_dHwyAsd075W8rLTFtd5CX3",
-      "facebook_video_id": "1155401230191102",
-      "filename": "The Secret Finally Broke The Silence #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal..mp4",
+      "page": "page_188",
+      "drive_file_id": "19ECUkolL42862T4v_ltYnTFlbcqaCwAz",
+      "facebook_video_id": "1151272177533420",
+      "filename": "The Giant World Could Not Break Them #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
       "post_type": "reel",
-      "page_id": "984876688045322",
-      "page_config_name": "page_32",
-      "display_name": "Sunset Mint Post"
+      "page_id": "1013730745151056",
+      "page_config_name": "page_188",
+      "display_name": "Lighthouse Loop"
     },
     {
       "status": "success",
-      "page": "page_33",
-      "drive_file_id": "1nA2jnsTbyvNTrpOu0qE6w8zHg4g5lv_G",
-      "facebook_video_id": "1148241394678689",
-      "filename": "satisfying candy crush ever .mp4",
+      "page": "page_189",
+      "drive_file_id": "1Rouh4-2Dhk84Lji33x3DKJmxOtrBSmtt",
+      "facebook_video_id": "3543974199118660",
+      "filename": "This was not worth it 😫 .mp4",
       "post_type": "reel",
-      "page_id": "928116440385651",
-      "page_config_name": "page_33",
-      "display_name": "Timeless Glimpse"
+      "page_id": "954547437742008",
+      "page_config_name": "page_189",
+      "display_name": "Anderson  Aaron"
+    },
+    {
+      "status": "failed",
+      "page": "page_190",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "773180445889774",
+      "page_config_name": "page_190",
+      "display_name": "James  Jerry"
     },
     {
       "status": "no_content",
-      "page": "page_34",
+      "page": "page_191",
       "drive_files_seen": 0,
-      "page_id": "495281633679562",
-      "page_config_name": "page_34",
-      "display_name": "The Entertainment Zone"
+      "page_id": "826484233883808",
+      "page_config_name": "page_191",
+      "display_name": "Martinez  Tyler"
     },
     {
       "status": "success",
-      "page": "page_35",
-      "drive_file_id": "1NB3cCSEq0l2ZVdSNBmlerk3YeWq5pFgG",
-      "facebook_video_id": "2234722640797446",
-      "filename": "The Real and Fake Rumi #shorts.mp4",
+      "page": "page_192",
+      "drive_file_id": "1IKb5veUqQbzjXb3t30zbe5GeAD3Z_hcp",
+      "facebook_video_id": "2711162772676654",
+      "filename": "我也是魔术师了，看我给你们变魔术 #魔术道具 #儿童魔术套装 #魔术 _5.mp4",
       "post_type": "reel",
-      "page_id": "461899523680517",
-      "page_config_name": "page_35",
-      "display_name": "House Note"
+      "page_id": "852273631305168",
+      "page_config_name": "page_192",
+      "display_name": "price  John"
     },
     {
       "status": "success",
-      "page": "page_36",
-      "drive_file_id": "1Xw8WezOyJTWJK6141vm_Se02dP34Fv7p",
-      "facebook_video_id": "2034558713883871",
-      "filename": "😍🔥This is so stunning, a handcrafted Au999 gold dustpan .mp4",
-      "post_type": "classic_video",
-      "page_id": "512339515286069",
-      "page_config_name": "page_36",
-      "display_name": "Wand Wizardry Legend"
-    },
-    {
-      "status": "no_content",
-      "page": "page_37",
-      "drive_files_seen": 0,
-      "page_id": "481027178422627",
-      "page_config_name": "page_37",
-      "display_name": "Potato Flamingo"
-    },
-    {
-      "status": "success",
-      "page": "page_38",
-      "drive_file_id": "1ZtGyUqtxQFw6HPu_q789wjB7ab0JkZUs",
-      "facebook_video_id": "1151200100835750",
-      "filename": "The Joker sacrifices himself to save Harley Quinn#funny _2.mp4",
+      "page": "page_193",
+      "drive_file_id": "10LlxZCOQML1yMw1wMysHHerznmeCAkgP",
+      "facebook_video_id": "2230583181004706",
+      "filename": "#RuralLife #Original #Funny #BooAbsurdVideos_.._1.mp4",
       "post_type": "reel",
-      "page_id": "377394845467706",
-      "page_config_name": "page_38",
-      "display_name": "Wu Tong's Family"
-    },
-    {
-      "status": "no_content",
-      "page": "page_39",
-      "drive_files_seen": 0,
-      "page_id": "301441593063746",
-      "page_config_name": "page_39",
-      "display_name": "Prestige Authority"
-    },
-    {
-      "status": "no_content",
-      "page": "page_40",
-      "drive_files_seen": 0,
-      "page_id": "372905129232715",
-      "page_config_name": "page_40",
-      "display_name": "Sthefany oliveira"
-    },
-    {
-      "status": "no_content",
-      "page": "page_41",
-      "drive_files_seen": 0,
-      "page_id": "271543462710279",
-      "page_config_name": "page_41",
-      "display_name": "Iron Republic"
+      "page_id": "866282973229898",
+      "page_config_name": "page_193",
+      "display_name": "Peterson  Jack"
     },
     {
       "status": "success",
-      "page": "page_42",
-      "drive_file_id": "1WHyoMIMkCxbx7SdoKRrRSUgXxXkYCCnT",
-      "facebook_video_id": "1470807507809091",
-      "filename": "The Secret Architecture Is Stunning #MysteryBox #HiddenWorld #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #WatchTillEnd #Transformation..mp4",
+      "page": "page_194",
+      "drive_file_id": "1oRksm1Af3HTYXEecEdlwwTZvZGdLUzoH",
+      "facebook_video_id": "2611241446018624",
+      "filename": "想家了吗？想家就回吧，这里没有城市的繁华，却有熟悉的味道和你所有的童年记忆……#田园生活#乡愁记忆#我的乡村生活#乡村烟火气最抚凡人心#乡村生活也可以充满诗意 #我的乡村生活  #shorts .mp4",
       "post_type": "reel",
-      "page_id": "209182608951563",
-      "page_config_name": "page_42",
-      "display_name": "Shadow Executive"
-    },
-    {
-      "status": "no_content",
-      "page": "page_43",
-      "drive_files_seen": 0,
-      "page_id": "241688455685265",
-      "page_config_name": "page_43",
-      "display_name": "Hu1"
-    },
-    {
-      "status": "no_content",
-      "page": "page_44",
-      "drive_files_seen": 0,
-      "page_id": "171465126060636",
-      "page_config_name": "page_44",
-      "display_name": "Alpha Dynasty"
+      "page_id": "754813164393077",
+      "page_config_name": "page_194",
+      "display_name": "Watson  Jacob"
     },
     {
       "status": "success",
-      "page": "page_45",
-      "drive_file_id": "1r-A05dzaqoljaxEhnpno_MFGjtunefd9",
-      "facebook_video_id": "29062934260055405",
-      "filename": "🧨DIY Tape Squishy!？ #squishy #diysquishy #diy #diycrafts #crafts #craft #cute .mp4",
+      "page": "page_195",
+      "drive_file_id": "1deJQXBxGuPaYwS_cES1MD1JK7ZCAgpJj",
+      "facebook_video_id": "2630613204118049",
+      "filename": "Amazing video #Shorts #Docter #Tretmante #Spa #Health  (363).mp4",
       "post_type": "reel",
-      "page_id": "160240527166280",
-      "page_config_name": "page_45",
-      "display_name": "Path Summer"
+      "page_id": "874862069037201",
+      "page_config_name": "page_195",
+      "display_name": "Miller  Louis"
+    },
+    {
+      "status": "success",
+      "page": "page_196",
+      "drive_file_id": "1Nj4JIGByvzBPaxITrJOZjS0fIy04Wtmd",
+      "facebook_video_id": "1028248273649984",
+      "filename": "The Discovery That Nobody Expected #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal..mp4",
+      "post_type": "reel",
+      "page_id": "661721827032657",
+      "page_config_name": "page_196",
+      "display_name": "Ascend Collective"
+    },
+    {
+      "status": "success",
+      "page": "page_197",
+      "drive_file_id": "1nWNRAmyuEHRSwbeSsDIqFZnzH_ghU9eA",
+      "facebook_video_id": "1476542340717572",
+      "filename": "三丽欧小肥皂🧼夜光的哦 #精美饰品 #爆款热卖中 #创意手工diy .mp4",
+      "post_type": "reel",
+      "page_id": "561105803741890",
+      "page_config_name": "page_197",
+      "display_name": "Moonlit Chronicles"
+    },
+    {
+      "status": "failed",
+      "page": "page_198",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "406899832518042",
+      "page_config_name": "page_198",
+      "display_name": "Bird Beyond"
+    },
+    {
+      "status": "failed",
+      "page": "page_199",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "401091649748910",
+      "page_config_name": "page_199",
+      "display_name": "Land Butter"
+    },
+    {
+      "status": "no_content",
+      "page": "page_200",
+      "drive_files_seen": 0,
+      "page_id": "371083622749739",
+      "page_config_name": "page_200",
+      "display_name": "Diary Inner"
+    },
+    {
+      "status": "success",
+      "page": "page_201",
+      "drive_file_id": "1PzH1gouu26ZD-Jy3tjDE9ndKHuqkR-Eo",
+      "facebook_video_id": "2439214940237833",
+      "filename": "Eat Meatballs Fried Spicist Flavors Spicy Yummy #shortvideo #asmr #mukbang .mp4",
+      "post_type": "reel",
+      "page_id": "147040598502477",
+      "page_config_name": "page_201",
+      "display_name": "Chuckle Corner"
     }
   ],
   "stats": {
-    "total": 15,
-    "success": 7,
-    "skipped": 8,
-    "failed": 0
+    "total": 14,
+    "success": 9,
+    "skipped": 2,
+    "failed": 3
   }
 }
