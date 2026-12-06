@@ -193,14 +193,14 @@
       "hit_count": 2
     },
     "146.70.186.132": {
-      "flagged_at": "2026-12-04T10:55:20.298721+00:00",
+      "flagged_at": "2026-12-06T03:30:21.049799+00:00",
       "reasons": [
         "Country Mismatch: Detected '', expected 'US'"
       ],
       "country": "US",
       "city": "New York City",
       "org": "AS9009 M247 Europe SRL",
-      "hit_count": 8
+      "hit_count": 9
     },
     "37.19.199.224": {
       "flagged_at": "2026-11-24T17:46:52.756260+00:00",
@@ -253,5 +253,5 @@
       "hit_count": 1
     }
   },
-  "updated_at": "2026-12-06T03:16:56.945202+00:00"
+  "updated_at": "2026-12-06T03:30:21.049785+00:00"
 }
