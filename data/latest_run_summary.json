@@ -1,211 +1,149 @@
 {
-  "run_id": "47654749960",
-  "run_number": "1737",
-  "completed_at": "2026-12-06T13:54:49.097256+00:00",
+  "run_id": "47654156490",
+  "run_number": "1728",
+  "completed_at": "2026-12-06T14:00:58.878223+00:00",
   "runner_telemetry": {
-    "ip": "178.238.10.65",
-    "city": "London",
-    "region": "England",
-    "country": "GB",
-    "loc": "51.5085,-0.1257",
+    "ip": "185.149.195.73",
+    "city": "New York City",
+    "region": "New York",
+    "country": "US",
+    "loc": "40.7185,-74.0025",
     "org": "AS62240 Clouvider Limited",
-    "postal": "WC2N",
-    "timezone": "Europe/London",
+    "postal": "10013",
+    "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
+      "status": "no_content",
+      "page": "page_174",
+      "drive_files_seen": 0,
+      "page_id": "1022731224255296",
+      "page_config_name": "page_174",
+      "display_name": "Sovereign Media"
+    },
+    {
       "status": "success",
-      "page": "page_215",
-      "drive_file_id": "164lSHf8Rj0eX2yhW7mgak6A9lTcfu4PX",
-      "facebook_video_id": "1179142828238299",
-      "filename": "The Box Finally Revealed Everything #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal..mp4",
-      "post_type": "classic_video",
-      "page_id": "996405356891083",
-      "page_config_name": "page_215",
-      "display_name": "Im notty"
+      "page": "page_175",
+      "drive_file_id": "1jADTkmjeKnVAOtSg3STW1QUMQZlyEuMb",
+      "facebook_video_id": "1180185451124823",
+      "filename": "#快成长计划 #影画演绎未来之星 #一起来玩水 #内容启发分享计划 严重的影响我正常工作了  #shorts.mp4",
+      "post_type": "reel",
+      "page_id": "989439317583958",
+      "page_config_name": "page_175",
+      "display_name": "Urban Vibe Sphere"
+    },
+    {
+      "status": "success",
+      "page": "page_176",
+      "drive_file_id": "1Prw4ijyjbXtalcHXi9HP_Cz89dFQYoxq",
+      "facebook_video_id": "1168731432755177",
+      "filename": "Doll Play Set Toys 🦜🍜 Satisfying Unboxing & Review🎧 .mp4",
+      "post_type": "reel",
+      "page_id": "1045331775320210",
+      "page_config_name": "page_176",
+      "display_name": "Ross  Billy"
+    },
+    {
+      "status": "success",
+      "page": "page_177",
+      "drive_file_id": "1-vUFBoBP0L8ESkprZi0vQSrudVZPegdH",
+      "facebook_video_id": "1501575848792223",
+      "filename": "ASMR Unboxing Cocomelon Satisfying With Mimi Toys Videos #asmr _169.mp4",
+      "post_type": "reel",
+      "page_id": "923764204162384",
+      "page_config_name": "page_177",
+      "display_name": "Walker  Andrew"
+    },
+    {
+      "status": "failed",
+      "page": "page_178",
+      "error": "The read operation timed out",
+      "page_id": "819893267879957",
+      "page_config_name": "page_178",
+      "display_name": "Williams  Joe"
+    },
+    {
+      "status": "failed",
+      "page": "page_179",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 6000 (subcode: 1363130, type: OAuthException): There was a problem uploading your video file. Please try again with another file.",
+      "page_id": "872599675931336",
+      "page_config_name": "page_179",
+      "display_name": "Parker  Noah"
     },
     {
       "status": "no_content",
-      "page": "page_216",
+      "page": "page_180",
       "drive_files_seen": 0,
-      "page_id": "1026889467171748",
-      "page_config_name": "page_216",
-      "display_name": "Sunny Grove"
+      "page_id": "736206856254000",
+      "page_config_name": "page_180",
+      "display_name": "Royal Authority"
+    },
+    {
+      "status": "success",
+      "page": "page_181",
+      "drive_file_id": "1C2uoWLsBBFtZNK7YWm6B2Oc6zGNs8O_Q",
+      "facebook_video_id": "30219739677715371",
+      "filename": "The Husky Saw It Coming #FunnyDog #GoldenRetriever #DogComedy #Shorts #Reels #ViralVideo #FYP #CuteDogs #Trending #DogLife_2..mp4",
+      "post_type": "reel",
+      "page_id": "694992067031965",
+      "page_config_name": "page_181",
+      "display_name": "Platinum Vanguard"
+    },
+    {
+      "status": "failed",
+      "page": "page_182",
+      "error": "Failed to list or select files from Drive: The read operation timed out",
+      "page_id": "428718320335997",
+      "page_config_name": "page_182",
+      "display_name": "Pixelated Paradox"
+    },
+    {
+      "status": "failed",
+      "page": "page_183",
+      "error": "Bad Request: [Reels Start Phase] Graph API Error 368 (subcode: 1404112, type: OAuthException): For security reasons, your account has limited access to the site for a few days. If you have any questions, please contact our Help Center.",
+      "page_id": "463244156877686",
+      "page_config_name": "page_183",
+      "display_name": "Me Green"
+    },
+    {
+      "status": "failed",
+      "page": "page_184",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 6000 (subcode: 1363130, type: OAuthException): There was a problem uploading your video file. Please try again with another file.",
+      "page_id": "361270960407623",
+      "page_config_name": "page_184",
+      "display_name": "Matter Happy"
+    },
+    {
+      "status": "failed",
+      "page": "page_185",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 6000 (subcode: 1363130, type: OAuthException): There was a problem uploading your video file. Please try again with another file.",
+      "page_id": "355240441000799",
+      "page_config_name": "page_185",
+      "display_name": "Craft Life"
+    },
+    {
+      "status": "failed",
+      "page": "page_186",
+      "error": "The read operation timed out",
+      "page_id": "323858564138203",
+      "page_config_name": "page_186",
+      "display_name": "Dragon Holy"
     },
     {
       "status": "no_content",
-      "page": "page_217",
+      "page": "page_187",
       "drive_files_seen": 0,
-      "page_id": "1003468442850164",
-      "page_config_name": "page_217",
-      "display_name": "North Light"
-    },
-    {
-      "status": "success",
-      "page": "page_218",
-      "drive_file_id": "1mEyR2emV4O1seSo36WEEqkLb3Cp7tb9E",
-      "facebook_video_id": "2283722908852928",
-      "filename": "#快手热点 我再也不装了！呜呜呜呜呜呜呜呜  #shorts.mp4",
-      "post_type": "reel",
-      "page_id": "952747524593552",
-      "page_config_name": "page_218",
-      "display_name": "Wild berry Wave"
-    },
-    {
-      "status": "success",
-      "page": "page_219",
-      "drive_file_id": "18eavp_4FWf8NB_TjCEjWYEg4BpEDNGoV",
-      "facebook_video_id": "1545205914168167",
-      "filename": "Hutu's buddy Song Rento's online_3..mp4",
-      "post_type": "reel",
-      "page_id": "866153719912084",
-      "page_config_name": "page_219",
-      "display_name": "Hill  Alexander"
-    },
-    {
-      "status": "success",
-      "page": "page_220",
-      "drive_file_id": "1n1M4rlpOdIgcJYeJz9tAEYav4jlVxda6",
-      "facebook_video_id": "2211194543102811",
-      "filename": "#Robot #IntelligentRobot #RobotGirlfriend #BeautifulRobot #shorts #Trend #Ai (374).mp4",
-      "post_type": "reel",
-      "page_id": "788708754335042",
-      "page_config_name": "page_220",
-      "display_name": "Wilson  Carl"
-    },
-    {
-      "status": "success",
-      "page": "page_221",
-      "drive_file_id": "1lcCvm-BjoQRXb9QVXw8qtLxHAVqVwgLM",
-      "facebook_video_id": "2382135369289551",
-      "filename": "#The Mysterious Charm of Bronze Bells #Ethnic Cultural Traditions and Customs #Exploring Mysterious Folk Culture #Shorts #Trend  (372).mp4",
-      "post_type": "reel",
-      "page_id": "772689822603711",
-      "page_config_name": "page_221",
-      "display_name": "Bryant  Mark"
-    },
-    {
-      "status": "success",
-      "page": "page_222",
-      "drive_file_id": "1EmmZ-YwkWo15Zclje7g0Z4Bzh1Ji7OTc",
-      "facebook_video_id": "1626855782577479",
-      "filename": "#Shorts #Funny #Fun #Games (329).mp4",
-      "post_type": "reel",
-      "page_id": "850337021495810",
-      "page_config_name": "page_222",
-      "display_name": "Jones  Jason"
-    },
-    {
-      "status": "success",
-      "page": "page_223",
-      "drive_file_id": "1JN1vg9zo0Ed0VluI8juzs8Gt3G5VNtTd",
-      "facebook_video_id": "4632188930384602",
-      "filename": "#Robot #IntelligentRobot #RobotGirlfriend #BeautifulRobot #shorts #Trend #Ai (1068).mp4",
-      "post_type": "reel",
-      "page_id": "874146345775704",
-      "page_config_name": "page_223",
-      "display_name": "Ramirez  Gary"
-    },
-    {
-      "status": "success",
-      "page": "page_224",
-      "drive_file_id": "1JflMzVQccrMU1eqXqL3bDzDoxHYHe0NT",
-      "facebook_video_id": "1808291847070519",
-      "filename": "#Make sure to watch until the end! #PositiveEnergy #Shorts #health (367).mp4",
-      "post_type": "reel",
-      "page_id": "781224978415322",
-      "page_config_name": "page_224",
-      "display_name": "Henderson  Samuel"
-    },
-    {
-      "status": "success",
-      "page": "page_225",
-      "drive_file_id": "1PKzUQ0U0DtkOURzGpc-PKTsnNaxGWW6d",
-      "facebook_video_id": "2341026130083574",
-      "filename": "Sis VS Bro RACE to pop the bubble wrap!!!#shorts .mp4",
-      "post_type": "reel",
-      "page_id": "847631365096505",
-      "page_config_name": "page_225",
-      "display_name": "Gray  Carl"
-    },
-    {
-      "status": "success",
-      "page": "page_226",
-      "drive_file_id": "1b08juWliiTMI-ua3W60mJH-lEjn_dDdH",
-      "facebook_video_id": "2183502212269461",
-      "filename": "Iphone 17 Pro Max Memory IQ 🧠📝#noads .mp4",
-      "post_type": "reel",
-      "page_id": "467050363166917",
-      "page_config_name": "page_226",
-      "display_name": "Spot The"
-    },
-    {
-      "status": "success",
-      "page": "page_227",
-      "drive_file_id": "1CZufJWl6XTrLmtYxSkzaCiR9xXPEY1Md",
-      "facebook_video_id": "1866660121315389",
-      "filename": "魔方拼出百家姓｜李  #魔方拼字 #魔方 #fyp .mp4",
-      "post_type": "reel",
-      "page_id": "493924997136507",
-      "page_config_name": "page_227",
-      "display_name": "Thumb News"
-    },
-    {
-      "status": "no_content",
-      "page": "page_228",
-      "drive_files_seen": 0,
-      "page_id": "468003289734078",
-      "page_config_name": "page_228",
-      "display_name": "Vibe Mom"
-    },
-    {
-      "status": "no_content",
-      "page": "page_229",
-      "drive_files_seen": 0,
-      "page_id": "505907795933113",
-      "page_config_name": "page_229",
-      "display_name": "Kit Love"
-    },
-    {
-      "status": "success",
-      "page": "page_230",
-      "drive_file_id": "1_OUsfQOKwyUZdxB1fRr0kxoz3-5vkZqq",
-      "facebook_video_id": "1309205264704912",
-      "filename": "The Giant Hand Returned Without Mercy #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
-      "post_type": "reel",
-      "page_id": "407202662477910",
-      "page_config_name": "page_230",
-      "display_name": "Crown Narrative"
-    },
-    {
-      "status": "success",
-      "page": "page_231",
-      "drive_file_id": "1XkFPWhN8ckKlesyJK4wR-RnFRZYo-sHx",
-      "facebook_video_id": "2357406581770597",
-      "filename": "The Husky Deserves A Raise #FunnyDog #GoldenRetriever #DogComedy #Shorts #Reels #ViralVideo #FYP #CuteDogs #Trending #DogLife..mp4",
-      "post_type": "reel",
-      "page_id": "367094609819542",
-      "page_config_name": "page_231",
-      "display_name": "Dominion House"
-    },
-    {
-      "status": "success",
-      "page": "page_232",
-      "drive_file_id": "186UqihtTj0Auf5Kkp3rNJKFq2Zr-2V-O",
-      "facebook_video_id": "3205736992956814",
-      "filename": "💰 Beach Treasure Hunt： I Found Something Amazing! #beachcleanup #treasuresearch .mp4",
-      "post_type": "reel",
-      "page_id": "346049431926024",
-      "page_config_name": "page_232",
-      "display_name": "Grain After"
+      "page_id": "208790838981955",
+      "page_config_name": "page_187",
+      "display_name": "U Tutor"
     }
   ],
   "stats": {
-    "total": 18,
-    "success": 14,
-    "skipped": 4,
-    "failed": 0
+    "total": 14,
+    "success": 4,
+    "skipped": 3,
+    "failed": 7
   }
 }
