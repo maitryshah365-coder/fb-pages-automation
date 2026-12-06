@@ -1,9 +1,9 @@
 {
-  "run_id": "47657115656",
-  "run_number": "1738",
-  "completed_at": "2026-12-06T14:10:25.065169+00:00",
+  "run_id": "47654747767",
+  "run_number": "1736",
+  "completed_at": "2026-12-06T14:13:47.996353+00:00",
   "runner_telemetry": {
-    "ip": "194.54.144.67",
+    "ip": "194.33.45.105",
     "city": "New York City",
     "region": "New York",
     "country": "US",
@@ -16,149 +16,126 @@
   "dry_run": false,
   "results": [
     {
-      "status": "success",
-      "page": "page_188",
-      "drive_file_id": "1CCl2TSpkXwWPobc7OPj5ywhon2oN87B9",
-      "facebook_video_id": "2229576881248317",
-      "filename": "The Giant World Never Played Fair #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
-      "post_type": "reel",
-      "page_id": "1013730745151056",
-      "page_config_name": "page_188",
-      "display_name": "Lighthouse Loop"
-    },
-    {
-      "status": "success",
-      "page": "page_189",
-      "drive_file_id": "13t2etLCsD-FpU9wJ3kSBpJ4Un6us1i1D",
-      "facebook_video_id": "1784570966570031",
-      "filename": "Tomato sauce lol .mp4",
-      "post_type": "reel",
-      "page_id": "954547437742008",
-      "page_config_name": "page_189",
-      "display_name": "Anderson  Aaron"
+      "status": "failed",
+      "page": "page_202",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 6000 (subcode: 1363130, type: OAuthException): There was a problem uploading your video file. Please try again with another file.",
+      "page_id": "1011505752046767",
+      "page_config_name": "page_202",
+      "display_name": "Bold Mint Vibes"
     },
     {
       "status": "failed",
-      "page": "page_190",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "773180445889774",
-      "page_config_name": "page_190",
-      "display_name": "James  Jerry"
+      "page": "page_203",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 6000 (subcode: 1363130, type: OAuthException): There was a problem uploading your video file. Please try again with another file.",
+      "page_id": "1009495342239280",
+      "page_config_name": "page_203",
+      "display_name": "Urban Joy Collective"
+    },
+    {
+      "status": "failed",
+      "page": "page_204",
+      "error": "Failed to list or select files from Drive: The read operation timed out",
+      "page_id": "988411587686197",
+      "page_config_name": "page_204",
+      "display_name": "Echo Trail Studio"
     },
     {
       "status": "no_content",
-      "page": "page_191",
+      "page": "page_205",
       "drive_files_seen": 0,
-      "page_id": "826484233883808",
-      "page_config_name": "page_191",
-      "display_name": "Martinez  Tyler"
-    },
-    {
-      "status": "success",
-      "page": "page_192",
-      "drive_file_id": "1ZSOHvxEsmoHB4v0Y-IRWzS1o-IpbfMd2",
-      "facebook_video_id": "1036489308733090",
-      "filename": "我也是魔术师了，看我给你们变魔术 #魔术道具 #儿童魔术套装 #魔术 _6.mp4",
-      "post_type": "classic_video",
-      "page_id": "852273631305168",
-      "page_config_name": "page_192",
-      "display_name": "price  John"
-    },
-    {
-      "status": "success",
-      "page": "page_193",
-      "drive_file_id": "1gOriq8VjHIu5-c3qTLGgMcfztEYCXbj6",
-      "facebook_video_id": "2416619585538966",
-      "filename": "#RuralLife #Original #Funny #BooAbsurdVideos_.._2.mp4",
-      "post_type": "reel",
-      "page_id": "866282973229898",
-      "page_config_name": "page_193",
-      "display_name": "Peterson  Jack"
-    },
-    {
-      "status": "success",
-      "page": "page_194",
-      "drive_file_id": "1UFEgF_kG7rARXY5tL0UxKwZN_2pldomX",
-      "facebook_video_id": "1456037516162293",
-      "filename": "慢品人间烟火色，闲观乡野岁月长。#田园生活 #乡村里藏着最惬意的生活 #我的乡村生活 #乡野田间 #田园才是疲惫生活的解药 #梦幻庄园 #种地偷菜整蛊时刻  #shorts .mp4",
-      "post_type": "reel",
-      "page_id": "754813164393077",
-      "page_config_name": "page_194",
-      "display_name": "Watson  Jacob"
-    },
-    {
-      "status": "success",
-      "page": "page_195",
-      "drive_file_id": "1E7kUOIBwY3JoEU6uR9KUJuxueLD57Ki_",
-      "facebook_video_id": "1181063167981749",
-      "filename": "Amazing video #Shorts #Docter #Tretmante #Spa #Health  (364).mp4",
-      "post_type": "reel",
-      "page_id": "874862069037201",
-      "page_config_name": "page_195",
-      "display_name": "Miller  Louis"
-    },
-    {
-      "status": "success",
-      "page": "page_196",
-      "drive_file_id": "1euYBzJ7Vp-PllrxgtV91AqLcN7zs0JrI",
-      "facebook_video_id": "1946787856483586",
-      "filename": "The Ending Changed Everything #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal_1..mp4",
-      "post_type": "reel",
-      "page_id": "661721827032657",
-      "page_config_name": "page_196",
-      "display_name": "Ascend Collective"
-    },
-    {
-      "status": "success",
-      "page": "page_197",
-      "drive_file_id": "1XMG1z-aM4JHGbaRRfREzOd7l0lCj67Wz",
-      "facebook_video_id": "1017771950795337",
-      "filename": "三丽欧汤圆碗又出夜光款的啦 #玩具小朋友的最爱 #创意手工diy #DIY手机支架 .mp4",
-      "post_type": "reel",
-      "page_id": "561105803741890",
-      "page_config_name": "page_197",
-      "display_name": "Moonlit Chronicles"
+      "page_id": "1004210909435635",
+      "page_config_name": "page_205",
+      "display_name": "Richardson  Robert"
     },
     {
       "status": "failed",
-      "page": "page_198",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "406899832518042",
-      "page_config_name": "page_198",
-      "display_name": "Bird Beyond"
+      "page": "page_206",
+      "error": "Failed to list or select files from Drive: Unable to find the server at www.googleapis.com",
+      "page_id": "977906555403990",
+      "page_config_name": "page_206",
+      "display_name": "Stewart  Keith"
     },
     {
       "status": "failed",
-      "page": "page_199",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "401091649748910",
-      "page_config_name": "page_199",
-      "display_name": "Land Butter"
+      "page": "page_207",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 6000 (subcode: 1363130, type: OAuthException): There was a problem uploading your video file. Please try again with another file.",
+      "page_id": "883354574851891",
+      "page_config_name": "page_207",
+      "display_name": "Torres  Matthew"
     },
     {
-      "status": "no_content",
-      "page": "page_200",
-      "drive_files_seen": 0,
-      "page_id": "371083622749739",
-      "page_config_name": "page_200",
-      "display_name": "Diary Inner"
+      "status": "failed",
+      "page": "page_208",
+      "error": "Bad Request: [Classic Video Transfer Offset 31457280] Graph API Error 6001 (subcode: 1363037, type: OAuthException): There was a problem uploading your video. Please try again.",
+      "page_id": "761811347026583",
+      "page_config_name": "page_208",
+      "display_name": "price  Matthew"
     },
     {
       "status": "success",
-      "page": "page_201",
-      "drive_file_id": "1-PSMR4TIn5HejLwC95dW8zw9CLy2mNM4",
-      "facebook_video_id": "1932110697832941",
-      "filename": "Eat Meatballs Fried Spicist Flavors Spicy Yummy #shortvideo #asmr .mp4",
+      "page": "page_209",
+      "drive_file_id": "1XMEaeUhQFp2xxr3bg7KzafxW_GyFkKd6",
+      "facebook_video_id": "946862658417373",
+      "filename": "父母冷战，儿子天真的以为这样做就能和好！ #funny #萌娃 #宝宝 #comedy _1.mp4",
       "post_type": "reel",
-      "page_id": "147040598502477",
-      "page_config_name": "page_201",
-      "display_name": "Chuckle Corner"
+      "page_id": "415000781686090",
+      "page_config_name": "page_209",
+      "display_name": "Space House"
+    },
+    {
+      "status": "failed",
+      "page": "page_210",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 6000 (subcode: 1363130, type: OAuthException): There was a problem uploading your video file. Please try again with another file.",
+      "page_id": "375153609011898",
+      "page_config_name": "page_210",
+      "display_name": "Prime Authority"
+    },
+    {
+      "status": "failed",
+      "page": "page_211",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 6000 (subcode: 1363130, type: OAuthException): There was a problem uploading your video file. Please try again with another file.",
+      "page_id": "372800862573826",
+      "page_config_name": "page_211",
+      "display_name": "Yourself Creative"
+    },
+    {
+      "status": "success",
+      "page": "page_212",
+      "drive_file_id": "1S-bmsetm8NEJhuJX4hFzohOGtOB-CJzG",
+      "facebook_video_id": "1169830355506728",
+      "filename": "The Smart Way to Install a Spring Using Only Rope _4.mp4",
+      "post_type": "reel",
+      "page_id": "369649349554622",
+      "page_config_name": "page_212",
+      "display_name": "Promise Your"
+    },
+    {
+      "status": "success",
+      "page": "page_213",
+      "drive_file_id": "1Z9Wz1HPKalQANJCh_rTXugeC_P5sDHU3",
+      "facebook_video_id": "2391902481641276",
+      "filename": "Safety first I guess.mp4",
+      "post_type": "reel",
+      "page_id": "351521491370127",
+      "page_config_name": "page_213",
+      "display_name": "Vault Momentum"
+    },
+    {
+      "status": "success",
+      "page": "page_214",
+      "drive_file_id": "1goRT1g8PrldzKvWzxClptobtqnfGwGcC",
+      "facebook_video_id": "1122422393948647",
+      "filename": "The Giant Hand Was Back Again #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
+      "post_type": "reel",
+      "page_id": "301772966352891",
+      "page_config_name": "page_214",
+      "display_name": "Vault Republic"
     }
   ],
   "stats": {
-    "total": 14,
-    "success": 9,
-    "skipped": 2,
-    "failed": 3
+    "total": 13,
+    "success": 4,
+    "skipped": 1,
+    "failed": 8
   }
 }
