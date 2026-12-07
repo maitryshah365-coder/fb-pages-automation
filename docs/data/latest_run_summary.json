@@ -1,147 +1,164 @@
 {
-  "run_id": "47851008135",
-  "run_number": "1812",
-  "completed_at": "2026-12-07T15:30:17.072835+00:00",
+  "run_id": "47860079635",
+  "run_number": "1765",
+  "completed_at": "2026-12-07T16:22:46.075272+00:00",
   "runner_telemetry": {
-    "ip": "178.238.10.67",
-    "city": "London",
-    "region": "England",
-    "country": "GB",
-    "loc": "51.5085,-0.1257",
+    "ip": "194.33.45.65",
+    "city": "New York City",
+    "region": "New York",
+    "country": "US",
+    "loc": "40.7185,-74.0025",
     "org": "AS62240 Clouvider Limited",
-    "postal": "WC2N",
-    "timezone": "Europe/London",
+    "postal": "10013",
+    "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
-      "status": "no_content",
-      "page": "uk3_page_1",
-      "drive_files_seen": 0,
-      "page_id": "1022731224255296",
-      "page_config_name": "page_174",
-      "display_name": "Sovereign Media"
+      "status": "success",
+      "page": "page_188",
+      "drive_file_id": "1yFujRckxKpBntuFfRYV4ey5-R1HRLHyM",
+      "facebook_video_id": "1505826458093761",
+      "filename": "The Mini Adventure Became A Nightmare #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
+      "post_type": "reel",
+      "page_id": "1013730745151056",
+      "page_config_name": "page_188",
+      "display_name": "Lighthouse Loop"
     },
     {
       "status": "success",
-      "page": "uk1_page_1",
-      "drive_file_id": "1SOsq2lgsan6_rIuc_Xc-JF6HleIGuD-9",
-      "facebook_video_id": "3414629065593386",
-      "filename": "The Dragon That Melted Hearts And Nobody Looked Away #Shorts..mp4",
+      "page": "page_189",
+      "drive_file_id": "1X_qrgWiv1OGJWDmOEsrhQ0vCCIyEQuqj",
+      "facebook_video_id": "3337026443173779",
+      "filename": "Wait for 2025 lol! .mp4",
       "post_type": "reel",
-      "page_id": "1275440552308410",
-      "page_config_name": "uk1_page_1",
-      "display_name": "Bitter Lullaby"
+      "page_id": "954547437742008",
+      "page_config_name": "page_189",
+      "display_name": "Anderson  Aaron"
+    },
+    {
+      "status": "failed",
+      "page": "page_190",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "773180445889774",
+      "page_config_name": "page_190",
+      "display_name": "James  Jerry"
     },
     {
       "status": "no_content",
-      "page": "uk1_page_2",
+      "page": "page_191",
       "drive_files_seen": 0,
-      "page_id": "1094091620443741",
-      "page_config_name": "uk1_page_2",
-      "display_name": "Apex Dominion"
-    },
-    {
-      "status": "no_content",
-      "page": "uk1_page_3",
-      "drive_files_seen": 0,
-      "page_id": "883030611569420",
-      "page_config_name": "uk1_page_3",
-      "display_name": "Apex Narrative"
+      "page_id": "826484233883808",
+      "page_config_name": "page_191",
+      "display_name": "Martinez  Tyler"
     },
     {
       "status": "success",
-      "page": "uk1_page_4",
-      "drive_file_id": "1D5klUwhPfMfJgmYRLmSnpJ-dmVYMgq-2",
-      "facebook_video_id": "1634755697863772",
-      "filename": "这种比喻还行吧  #漏风的小棉袄 #喜爱度激励计划 .mp4",
+      "page": "page_192",
+      "drive_file_id": "1Kog23_kBFxo64YHKSBs3_w2vWyauXX3_",
+      "facebook_video_id": "1461484367052592",
+      "filename": "我也有自己的相机啦，随时记录美好生活 #贝恩施 #儿童相机 #好物推荐 _2.mp4",
       "post_type": "reel",
-      "page_id": "876743625532242",
-      "page_config_name": "uk1_page_4",
-      "display_name": "Young  Bradley"
-    },
-    {
-      "status": "no_content",
-      "page": "uk1_page_5",
-      "drive_files_seen": 0,
-      "page_id": "954228904442447",
-      "page_config_name": "uk1_page_5",
-      "display_name": "Scott  Dennis"
+      "page_id": "852273631305168",
+      "page_config_name": "page_192",
+      "display_name": "price  John"
     },
     {
       "status": "success",
-      "page": "uk1_page_6",
-      "drive_file_id": "1X1KelgrR4of5GRUKJXO7JDnaZiGL7Xnm",
-      "facebook_video_id": "1158126493795599",
-      "filename": "狗：我的东西你都惦记？ #萌宠出道计划 #动物的迷惑行为 #狗子成精了#狗狗的心思都写在脸上了 #萌宠推荐官 .mp4",
+      "page": "page_193",
+      "drive_file_id": "1_PdwSVy_N6qW4GSSIKu20Cnxymq2Ngg8",
+      "facebook_video_id": "1180330771054716",
+      "filename": "#RuralLife #Original #Funny #BooAbsurdVideos_.._5.mp4",
       "post_type": "reel",
-      "page_id": "884416694753956",
-      "page_config_name": "uk1_page_6",
-      "display_name": "Wood  Stephen"
-    },
-    {
-      "status": "no_content",
-      "page": "uk1_page_7",
-      "drive_files_seen": 0,
-      "page_id": "766333629906067",
-      "page_config_name": "uk1_page_7",
-      "display_name": "Morgan  Donald"
+      "page_id": "866282973229898",
+      "page_config_name": "page_193",
+      "display_name": "Peterson  Jack"
     },
     {
       "status": "success",
-      "page": "uk1_page_8",
-      "drive_file_id": "1TqKGG3iE02jxHxieutF_qTqLeK5_8PnE",
-      "facebook_video_id": "1646378926703779",
-      "filename": "最厉害的男人 .mp4",
+      "page": "page_194",
+      "drive_file_id": "1EhXRBo4nNBBf21YxAya6cfLuQ6Vz3RyB",
+      "facebook_video_id": "3424727474378312",
+      "filename": "成年人的世界，回一趟老家相当于看了一次心理医生！满眼绿色、蔬果飘香、鸟语蝉鸣、微风轻拂，小时候的感觉瞬间涌上心头...#田园生活#乡愁记忆#我的乡村生活#乡村烟火气最抚凡人心 #远离城市的喧嚣  #shorts .mp4",
       "post_type": "reel",
-      "page_id": "838517782676673",
-      "page_config_name": "uk1_page_8",
-      "display_name": "Rogers  Albert"
+      "page_id": "754813164393077",
+      "page_config_name": "page_194",
+      "display_name": "Watson  Jacob"
     },
     {
       "status": "success",
-      "page": "uk1_page_9",
-      "drive_file_id": "1tVcklTozj-hGWUP9r1I6CGilMUxfo7RR",
-      "facebook_video_id": "1160973386411524",
-      "filename": "艺术在抖音，跟着抖音学树枝画风景，一学就会，家人们快来试试吧#零基础学画画 #抖出我的艺术 #树枝画#丙烯画 #想画就画 #shorts .mp4",
+      "page": "page_195",
+      "drive_file_id": "1EmCqNOj60wC73hidz7l68HXU7OA4aWwb",
+      "facebook_video_id": "2734027930348789",
+      "filename": "Amazing video #Shorts #Docter #Tretmante #Spa #Health  (367).mp4",
       "post_type": "reel",
-      "page_id": "860013240524658",
-      "page_config_name": "uk1_page_9",
-      "display_name": "Roberts  Austin"
+      "page_id": "874862069037201",
+      "page_config_name": "page_195",
+      "display_name": "Miller  Louis"
     },
     {
       "status": "success",
-      "page": "uk1_page_10",
-      "drive_file_id": "1xMjhY0C7gR1ONofeuWH7nXkMLT8_Zi1r",
-      "facebook_video_id": "1882896369571483",
-      "filename": "#Shorts #Dod #Pet #Fun #Trend (364).mp4",
+      "page": "page_196",
+      "drive_file_id": "1P2KaGTX24SvEINJC_nayMC6rXfJ3A71c",
+      "facebook_video_id": "1460212962938686",
+      "filename": "The Ending Is Pure Perfection #MysteryBox #HiddenWorld #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #WatchTillEnd #Transformation..mp4",
       "post_type": "reel",
-      "page_id": "802792259592614",
-      "page_config_name": "uk1_page_10",
-      "display_name": "Mitchell  Jack"
+      "page_id": "661721827032657",
+      "page_config_name": "page_196",
+      "display_name": "Ascend Collective"
+    },
+    {
+      "status": "success",
+      "page": "page_197",
+      "drive_file_id": "1uRrFWxDLXc4mxzMn1hLMrdekR92Qyogo",
+      "facebook_video_id": "3249773185360388",
+      "filename": "三丽鸥串串，可爱的卡通团子。 #创意手工diy #手工DIY #爆款热卖中 .mp4",
+      "post_type": "reel",
+      "page_id": "561105803741890",
+      "page_config_name": "page_197",
+      "display_name": "Moonlit Chronicles"
+    },
+    {
+      "status": "failed",
+      "page": "page_198",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "406899832518042",
+      "page_config_name": "page_198",
+      "display_name": "Bird Beyond"
+    },
+    {
+      "status": "failed",
+      "page": "page_199",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "401091649748910",
+      "page_config_name": "page_199",
+      "display_name": "Land Butter"
     },
     {
       "status": "no_content",
-      "page": "uk1_page_11",
+      "page": "page_200",
       "drive_files_seen": 0,
-      "page_id": "439151942618231",
-      "page_config_name": "uk1_page_11",
-      "display_name": "Words Though"
+      "page_id": "371083622749739",
+      "page_config_name": "page_200",
+      "display_name": "Diary Inner"
     },
     {
-      "status": "no_content",
-      "page": "uk1_page_12",
-      "drive_files_seen": 0,
-      "page_id": "297665506763102",
-      "page_config_name": "uk1_page_12",
-      "display_name": "Quantum Collective"
+      "status": "success",
+      "page": "page_201",
+      "drive_file_id": "1GQqws1anahvvL4M5vKMt4cyLleMOSl4C",
+      "facebook_video_id": "4056951424612472",
+      "filename": "Eat Soup Meatballs Noodles Yummy #asmr #mukbang #shorts .mp4",
+      "post_type": "reel",
+      "page_id": "147040598502477",
+      "page_config_name": "page_201",
+      "display_name": "Chuckle Corner"
     }
   ],
   "stats": {
-    "total": 12,
-    "success": 6,
-    "skipped": 6,
-    "failed": 0
+    "total": 14,
+    "success": 9,
+    "skipped": 2,
+    "failed": 3
   }
 }
