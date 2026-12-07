@@ -1,176 +1,164 @@
 {
-  "run_id": "47742512137",
-  "run_number": "1756",
-  "completed_at": "2026-12-07T03:48:59.628933+00:00",
+  "run_id": "47742519530",
+  "run_number": "1759",
+  "completed_at": "2026-12-07T03:49:08.810732+00:00",
   "runner_telemetry": {
-    "ip": "138.199.40.175",
-    "hostname": "unn-138-199-40-175.datapacket.com",
+    "ip": "185.149.195.103",
     "city": "New York City",
     "region": "New York",
     "country": "US",
-    "loc": "40.6784,-73.9211",
-    "org": "AS60068 Datacamp Limited",
-    "postal": "11233",
+    "loc": "40.7185,-74.0025",
+    "org": "AS62240 Clouvider Limited",
+    "postal": "10013",
     "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
-      "status": "no_content",
-      "page": "page_46",
-      "drive_files_seen": 0,
-      "page_id": "497577420112654",
-      "page_config_name": "page_46",
-      "display_name": "Apex House"
+      "status": "success",
+      "page": "page_188",
+      "drive_file_id": "1J86tWYqr7RyL8ssnXNcqfvYKdz3fHbvG",
+      "facebook_video_id": "1157044753586996",
+      "filename": "The Giant World Was Unforgiving #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
+      "post_type": "reel",
+      "page_id": "1013730745151056",
+      "page_config_name": "page_188",
+      "display_name": "Lighthouse Loop"
     },
     {
       "status": "success",
-      "page": "page_47",
-      "drive_file_id": "1WF1Wp4XryLaWIfp3SoNAmQjLf-KzTZmC",
-      "facebook_video_id": "2218448782106241",
-      "filename": "Watch Me Turn a Costume Into a Chic Street Dress 💃🔥 #tranformation .mp4",
+      "page": "page_189",
+      "drive_file_id": "1meC57NjFIcZESMkBTKJlvCI2tNZWsDdi",
+      "facebook_video_id": "2479624342564039",
+      "filename": "Wait for 2020 😍 .mp4",
       "post_type": "reel",
-      "page_id": "487987684400252",
-      "page_config_name": "page_47",
-      "display_name": "Quantum House"
+      "page_id": "954547437742008",
+      "page_config_name": "page_189",
+      "display_name": "Anderson  Aaron"
     },
     {
-      "status": "no_content",
-      "page": "page_48",
-      "drive_files_seen": 0,
-      "page_id": "960803123790692",
-      "page_config_name": "page_48",
-      "display_name": "Drift Valley"
-    },
-    {
-      "status": "success",
-      "page": "page_49",
-      "drive_file_id": "1IKAC7h7jIKAnJiB08gXbbZNOz8FmVqWp",
-      "facebook_video_id": "1672728610980581",
-      "filename": "Sessiz RAM SAM SAM 🔴🟡🔵#short #funnyeffect #punk _1.mp4",
-      "post_type": "reel",
-      "page_id": "923484537514216",
-      "page_config_name": "page_49",
-      "display_name": "Dreams Of Life"
-    },
-    {
-      "status": "success",
-      "page": "page_50",
-      "drive_file_id": "1rn7bBzTjNLpHrav7kE3vQvo4f9CKUWPQ",
-      "facebook_video_id": "1694342478707129",
-      "filename": "THE YOUNG INMATE MOCKED THE OLD JANITOR UNTIL THE FBI ARRIVED Nobody respected the old janit.mp4",
-      "post_type": "reel",
-      "page_id": "511317578722941",
-      "page_config_name": "page_50",
-      "display_name": "End Every"
-    },
-    {
-      "status": "success",
-      "page": "page_51",
-      "drive_file_id": "1sLGgNifQcY4NNVYU4LcFwwF3CnpW97qG",
-      "facebook_video_id": "1171442619106345",
-      "filename": "جبر خواطر الايسكريم والأطفال السعيدة 🥹🍨😂🥳 _258.mp4",
-      "post_type": "reel",
-      "page_id": "416325608224715",
-      "page_config_name": "page_51",
-      "display_name": "Executive Empire"
+      "status": "failed",
+      "page": "page_190",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "773180445889774",
+      "page_config_name": "page_190",
+      "display_name": "James  Jerry"
     },
     {
       "status": "no_content",
-      "page": "page_52",
+      "page": "page_191",
       "drive_files_seen": 0,
-      "page_id": "467407709785240",
-      "page_config_name": "page_52",
-      "display_name": "I'm Joker"
+      "page_id": "826484233883808",
+      "page_config_name": "page_191",
+      "display_name": "Martinez  Tyler"
     },
     {
       "status": "success",
-      "page": "page_53",
-      "drive_file_id": "1lQjpjRm9wHzr3JGUijrE_AvhNSj5Z9W-",
-      "facebook_video_id": "1871993377316936",
-      "filename": "This Tiny World Was Fighting For Survival #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
-      "post_type": "reel",
-      "page_id": "223604537511488",
-      "page_config_name": "page_53",
-      "display_name": "Iron Covenant"
+      "page": "page_192",
+      "drive_file_id": "1lTMqY47XryWOpBUrHTC3oTqozCFxw7Tw",
+      "facebook_video_id": "1698418861819425",
+      "filename": "我也有自己的相机啦，随时记录美好生活 #贝恩施 #儿童相机 #好物推荐 _1.mp4",
+      "post_type": "classic_video",
+      "page_id": "852273631305168",
+      "page_config_name": "page_192",
+      "display_name": "price  John"
     },
     {
       "status": "success",
-      "page": "page_54",
-      "drive_file_id": "1DmJ3lckD0XahKl8YEYdGzXOy-t58ZlHx",
-      "facebook_video_id": "2779840062431357",
-      "filename": "😉Can you name all the bathroom supplies？🧼🫧🛁#easyEnglish #kidsvideo .mp4",
+      "page": "page_193",
+      "drive_file_id": "1_DTZi--nT9CYSrE5JjE_-AcD66mAOTgR",
+      "facebook_video_id": "1166495989426258",
+      "filename": "#RuralLife #Original #Funny #BooAbsurdVideos_.._4.mp4",
       "post_type": "reel",
-      "page_id": "730487193489250",
-      "page_config_name": "page_54",
-      "display_name": "Iron Momentum"
+      "page_id": "866282973229898",
+      "page_config_name": "page_193",
+      "display_name": "Peterson  Jack"
+    },
+    {
+      "status": "success",
+      "page": "page_194",
+      "drive_file_id": "10qAS9fwSYrWJqVGcTzrO8NJBYcgb7PIQ",
+      "facebook_video_id": "1392113339535505",
+      "filename": "成年人的世界，回一趟老家相当于看了一次心理医生！满眼绿色、蔬果飘香、鸟语蝉鸣、微风轻拂，小时候的感觉瞬间涌上心头...#田园生活#乡愁记忆#我的乡村生活 #农村生活好安逸#家里的味道总能让你慢慢品尝  #shorts .mp4",
+      "post_type": "reel",
+      "page_id": "754813164393077",
+      "page_config_name": "page_194",
+      "display_name": "Watson  Jacob"
+    },
+    {
+      "status": "success",
+      "page": "page_195",
+      "drive_file_id": "1xE9fExikv3p00hNiw5LQzgjzTF09Kyqb",
+      "facebook_video_id": "1154296234130181",
+      "filename": "Amazing video #Shorts #Docter #Tretmante #Spa #Health  (366).mp4",
+      "post_type": "reel",
+      "page_id": "874862069037201",
+      "page_config_name": "page_195",
+      "display_name": "Miller  Louis"
+    },
+    {
+      "status": "success",
+      "page": "page_196",
+      "drive_file_id": "1E58y1AwjcDTtK7N79dMp9UWfplpkeZFg",
+      "facebook_video_id": "1478991744204702",
+      "filename": "The Ending Is More Beautiful Than Expected #MysteryBox #HiddenWorld #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #WatchTillEnd #Transformation..mp4",
+      "post_type": "reel",
+      "page_id": "661721827032657",
+      "page_config_name": "page_196",
+      "display_name": "Ascend Collective"
+    },
+    {
+      "status": "success",
+      "page": "page_197",
+      "drive_file_id": "1OavOUs3vBjMTmXxRnvi5ZmxWW4-6CBvN",
+      "facebook_video_id": "1458633129217954",
+      "filename": "三丽欧饼干盒，少女心爆棚💕 #创意手工diy #diy零食盒diy烟盒 #微缩模型 .mp4",
+      "post_type": "reel",
+      "page_id": "561105803741890",
+      "page_config_name": "page_197",
+      "display_name": "Moonlit Chronicles"
+    },
+    {
+      "status": "failed",
+      "page": "page_198",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "406899832518042",
+      "page_config_name": "page_198",
+      "display_name": "Bird Beyond"
+    },
+    {
+      "status": "failed",
+      "page": "page_199",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "401091649748910",
+      "page_config_name": "page_199",
+      "display_name": "Land Butter"
     },
     {
       "status": "no_content",
-      "page": "page_55",
+      "page": "page_200",
       "drive_files_seen": 0,
-      "page_id": "514016115120845",
-      "page_config_name": "page_55",
-      "display_name": "Me The"
+      "page_id": "371083622749739",
+      "page_config_name": "page_200",
+      "display_name": "Diary Inner"
     },
     {
       "status": "success",
-      "page": "page_56",
-      "drive_file_id": "1SKTNKF8X7OSEXlbvIpjmxjLsznWfXHGR",
-      "facebook_video_id": "1200744112634786",
-      "filename": "Tiny Humans Had One Job #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
+      "page": "page_201",
+      "drive_file_id": "1-1_0-A5DWT6wE3MVt36Wczm6SVeP2Jpv",
+      "facebook_video_id": "1307165531592361",
+      "filename": "Eat Noodles Spicist Yummy #mukbang #shortvideo .mp4",
       "post_type": "reel",
-      "page_id": "1009759155555480",
-      "page_config_name": "page_56",
-      "display_name": "Quiet Harbor"
-    },
-    {
-      "status": "success",
-      "page": "page_57",
-      "drive_file_id": "1InBzh9B1u09n4NeDECtUKz0HKR74HdDY",
-      "facebook_video_id": "1134849505984581",
-      "filename": "The drop rate for this blind box is very high! #fidgettoys .mp4",
-      "post_type": "reel",
-      "page_id": "922808234251176",
-      "page_config_name": "page_57",
-      "display_name": "Radiant Reverie"
-    },
-    {
-      "status": "success",
-      "page": "page_58",
-      "drive_file_id": "1_VStkgVkPrUnKvoU8eQ38nm_mCuh3xtM",
-      "facebook_video_id": "30140459098977484",
-      "filename": "Knot You Need To Know 👍 _1.mp4",
-      "post_type": "reel",
-      "page_id": "288008221072106",
-      "page_config_name": "page_58",
-      "display_name": "Bit Creative"
-    },
-    {
-      "status": "no_content",
-      "page": "page_59",
-      "drive_files_seen": 0,
-      "page_id": "243414155514799",
-      "page_config_name": "page_59",
-      "display_name": "Atlas Authority"
-    },
-    {
-      "status": "success",
-      "page": "page_60",
-      "drive_file_id": "145f_Mag6bBXOwLr0ruu7zXrY9Ag2JBWh",
-      "facebook_video_id": "2139364776949647",
-      "filename": "Fruit shell cutting #satisfying #fruit #fruitcutting #food .mp4",
-      "post_type": "reel",
-      "page_id": "921493174379801",
-      "page_config_name": "page_60",
-      "display_name": "Blissful Paradox"
+      "page_id": "147040598502477",
+      "page_config_name": "page_201",
+      "display_name": "Chuckle Corner"
     }
   ],
   "stats": {
-    "total": 15,
-    "success": 10,
-    "skipped": 5,
-    "failed": 0
+    "total": 14,
+    "success": 9,
+    "skipped": 2,
+    "failed": 3
   }
 }
