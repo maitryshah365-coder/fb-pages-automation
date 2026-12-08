@@ -1,9 +1,9 @@
 {
-  "run_id": "47991941673",
-  "run_number": "1775",
-  "completed_at": "2026-12-08T05:29:12.111774+00:00",
+  "run_id": "47991953180",
+  "run_number": "1779",
+  "completed_at": "2026-12-08T05:30:57.395985+00:00",
   "runner_telemetry": {
-    "ip": "194.33.45.91",
+    "ip": "146.70.186.180",
     "city": "New York City",
     "region": "New York",
     "country": "US",
@@ -19,145 +19,154 @@
       "status": "no_content",
       "page": "page_16",
       "drive_files_seen": 0,
-      "page_id": "1069951959531260",
-      "page_config_name": "page_16",
-      "display_name": "Crimson Authority"
-    },
-    {
-      "status": "no_content",
-      "page": "page_17",
-      "drive_files_seen": 0,
-      "page_id": "979493165253123",
-      "page_config_name": "page_17",
-      "display_name": "Heven Made"
+      "page_id": "1033900793135926",
+      "page_config_name": "page_31",
+      "display_name": "Cloud berry Lane"
     },
     {
       "status": "success",
-      "page": "page_18",
-      "drive_file_id": "1P9znoxxyoiB1A9dtUuR1vDq7CD5gz_Wh",
-      "facebook_video_id": "1648829757043314",
-      "filename": "I Did Not Expect Such A Strong Finish #Shorts_2..mp4",
+      "page": "page_188",
+      "drive_file_id": "18xFF_NRi4XT5s6Qe72LmMfvEIjhdnNNu",
+      "facebook_video_id": "1945825992862932",
+      "filename": "The Mini Adventure Became A Survival Story #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
       "post_type": "reel",
-      "page_id": "920161364524597",
-      "page_config_name": "page_18",
-      "display_name": "Evening Wise"
-    },
-    {
-      "status": "no_content",
-      "page": "page_19",
-      "drive_files_seen": 0,
-      "page_id": "1005402935985498",
-      "page_config_name": "page_19",
-      "display_name": "Glow City Stories"
-    },
-    {
-      "status": "no_content",
-      "page": "page_20",
-      "drive_files_seen": 0,
-      "page_id": "802674512937262",
-      "page_config_name": "page_20",
-      "display_name": "Gonzales Jordan"
-    },
-    {
-      "status": "no_content",
-      "page": "page_21",
-      "drive_files_seen": 0,
-      "page_id": "765106526695498",
-      "page_config_name": "page_21",
-      "display_name": "Gonzales Bradley"
+      "page_id": "1013730745151056",
+      "page_config_name": "page_188",
+      "display_name": "Lighthouse Loop"
     },
     {
       "status": "success",
-      "page": "page_22",
-      "drive_file_id": "1Rqv9AxpRzHnQ7bEWsgcUfZhcmVdQy3jU",
-      "facebook_video_id": "1890768185390428",
-      "filename": "saving the mini world Miniature rescue ASMR relaxing that's how God help us #miniworld #mustwatchcartoon #miniature #vir _28.mp4",
+      "page": "page_189",
+      "drive_file_id": "1diWbVR_QVyNAr3W9dV2p0Ecmzytdz6ih",
+      "facebook_video_id": "1892123878483948",
+      "filename": "Wait for it 😍 .mp4",
       "post_type": "reel",
-      "page_id": "568171476378321",
-      "page_config_name": "page_22",
-      "display_name": "The Showdown Hub"
+      "page_id": "954547437742008",
+      "page_config_name": "page_189",
+      "display_name": "Anderson  Aaron"
     },
     {
-      "status": "success",
-      "page": "page_23",
-      "drive_file_id": "1ZZJVg0v2Ler6osS5pax_Fv4PzT1CxrtR",
-      "facebook_video_id": "1714202153382798",
-      "filename": "When your friends drink is better 😂.    @AstonBaillie .mp4",
-      "post_type": "reel",
-      "page_id": "454880037713018",
-      "page_config_name": "page_23",
-      "display_name": "Garden Super"
-    },
-    {
-      "status": "success",
-      "page": "page_24",
-      "drive_file_id": "1JOSaRc5nM6ebQt8B7UYWsHEGySVZfEea",
-      "facebook_video_id": "1148081678076155",
-      "filename": "#Shorts #Trend #Trendingnow #Fun #Funny (445).mp4",
-      "post_type": "reel",
-      "page_id": "368653459672717",
-      "page_config_name": "page_24",
-      "display_name": "Gold encloud Studio"
-    },
-    {
-      "status": "success",
-      "page": "page_25",
-      "drive_file_id": "1ECZ0f2AdN3QLBaRi45wVeXEJEqkqgjch",
-      "facebook_video_id": "1895895285115184",
-      "filename": "Funny Dog with Toilet Paper Costume 🐶🐶 .mp4",
-      "post_type": "reel",
-      "page_id": "359780240556577",
-      "page_config_name": "page_25",
-      "display_name": "Gintube"
+      "status": "failed",
+      "page": "page_190",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "773180445889774",
+      "page_config_name": "page_190",
+      "display_name": "James  Jerry"
     },
     {
       "status": "no_content",
-      "page": "page_26",
+      "page": "page_191",
       "drive_files_seen": 0,
-      "page_id": "211294825398492",
-      "page_config_name": "page_26",
-      "display_name": "Sovereign Labs"
-    },
-    {
-      "status": "no_content",
-      "page": "page_27",
-      "drive_files_seen": 0,
-      "page_id": "166448239894078",
-      "page_config_name": "page_27",
-      "display_name": "Prestige Frontier"
+      "page_id": "826484233883808",
+      "page_config_name": "page_191",
+      "display_name": "Martinez  Tyler"
     },
     {
       "status": "success",
-      "page": "page_28",
-      "drive_file_id": "12LQ_0Uvuf8kGb9Gf3rL56O-l8UklZ3gR",
-      "facebook_video_id": "1919532746153765",
-      "filename": "The Secret Was Hidden Deeper Than Expected #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal..mp4",
+      "page": "page_192",
+      "drive_file_id": "1IxtjhM2QoLnq50cuI7Qv49o0UKvNEFa4",
+      "facebook_video_id": "1199552279309868",
+      "filename": "我的世界磁力积木 #儿童好物 #磁力积木 #积木 #方块积木 .mp4",
       "post_type": "reel",
-      "page_id": "176892285514777",
-      "page_config_name": "page_28",
-      "display_name": "Zenith Empire"
+      "page_id": "852273631305168",
+      "page_config_name": "page_192",
+      "display_name": "price  John"
+    },
+    {
+      "status": "success",
+      "page": "page_193",
+      "drive_file_id": "1KzGDhx35mNgujUNbp9SZ3qsCHBqU38oj",
+      "facebook_video_id": "29651541151131847",
+      "filename": "#RuralLife #Original #Funny #BooAbsurdVideos_.._6.mp4",
+      "post_type": "reel",
+      "page_id": "866282973229898",
+      "page_config_name": "page_193",
+      "display_name": "Peterson  Jack"
+    },
+    {
+      "status": "success",
+      "page": "page_194",
+      "drive_file_id": "1S9xbZerQUKLzj2VikXRs9BhQhtRQXuLQ",
+      "facebook_video_id": "1844458280040590",
+      "filename": "我们从“逃离乡村”到“怀念乡村”，中间隔着一整个青春...#我的农村生活 #乡村生活 #田园生活#乡村烟火气最抚凡人心#乡愁记忆  #shorts .mp4",
+      "post_type": "reel",
+      "page_id": "754813164393077",
+      "page_config_name": "page_194",
+      "display_name": "Watson  Jacob"
+    },
+    {
+      "status": "success",
+      "page": "page_195",
+      "drive_file_id": "1ToWEtxfFAlLD43StRmaxvznzlhMApYWS",
+      "facebook_video_id": "2297330924548294",
+      "filename": "Amazing video #Shorts #Docter #Tretmante #Spa #Health  (368).mp4",
+      "post_type": "reel",
+      "page_id": "874862069037201",
+      "page_config_name": "page_195",
+      "display_name": "Miller  Louis"
+    },
+    {
+      "status": "success",
+      "page": "page_196",
+      "drive_file_id": "1lPTMin6Aw9JUkJPAVYzQluv5hoLmv_Is",
+      "facebook_video_id": "1682334143370117",
+      "filename": "The Ending Left Everyone Speechless #MysteryBox #HiddenWorld #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #WatchTillEnd #Transformation..mp4",
+      "post_type": "reel",
+      "page_id": "661721827032657",
+      "page_config_name": "page_196",
+      "display_name": "Ascend Collective"
+    },
+    {
+      "status": "success",
+      "page": "page_197",
+      "drive_file_id": "1h4u_VynRmG6bfU0ZFNUy1aQDdFVqNwnO",
+      "facebook_video_id": "1152198427418982",
+      "filename": "三丽鸥大碗杯 #爆款热卖中 #记录这可爱的臭宝 #创意手工diy .mp4",
+      "post_type": "reel",
+      "page_id": "561105803741890",
+      "page_config_name": "page_197",
+      "display_name": "Moonlit Chronicles"
+    },
+    {
+      "status": "failed",
+      "page": "page_198",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "406899832518042",
+      "page_config_name": "page_198",
+      "display_name": "Bird Beyond"
+    },
+    {
+      "status": "failed",
+      "page": "page_199",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "401091649748910",
+      "page_config_name": "page_199",
+      "display_name": "Land Butter"
     },
     {
       "status": "no_content",
-      "page": "page_29",
+      "page": "page_200",
       "drive_files_seen": 0,
-      "page_id": "199046363282913",
-      "page_config_name": "page_29",
-      "display_name": "Crown Voltage"
+      "page_id": "371083622749739",
+      "page_config_name": "page_200",
+      "display_name": "Diary Inner"
     },
     {
-      "status": "no_content",
-      "page": "page_30",
-      "drive_files_seen": 0,
-      "page_id": "169686166222750",
-      "page_config_name": "page_30",
-      "display_name": "Supreme Ledger"
+      "status": "success",
+      "page": "page_201",
+      "drive_file_id": "12JLk1AGqa3Y3E_TOirDTPWzwQZ8sLogv",
+      "facebook_video_id": "1928517761854493",
+      "filename": "Eat Soup Meatballs Noodles Yummy #asmr #mukbang #shortvideo .mp4",
+      "post_type": "reel",
+      "page_id": "147040598502477",
+      "page_config_name": "page_201",
+      "display_name": "Chuckle Corner"
     }
   ],
   "stats": {
-    "total": 15,
-    "success": 6,
-    "skipped": 9,
-    "failed": 0
+    "total": 14,
+    "success": 9,
+    "skipped": 2,
+    "failed": 3
   }
 }
