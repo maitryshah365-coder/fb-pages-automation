@@ -1,172 +1,164 @@
 {
-  "run_id": "48231737345",
-  "run_number": "1813",
-  "completed_at": "2026-12-09T05:17:03.135035+00:00",
+  "run_id": "48231734604",
+  "run_number": "1812",
+  "completed_at": "2026-12-09T05:18:10.407188+00:00",
   "runner_telemetry": {
-    "ip": "91.246.58.139",
+    "ip": "146.70.186.118",
     "city": "New York City",
     "region": "New York",
     "country": "US",
-    "loc": "34.0614,-118.2385",
-    "org": "AS62240 Clouvider Limited",
-    "postal": "90012",
-    "timezone": "America/Los_Angeles",
+    "loc": "40.7185,-74.0025",
+    "org": "AS9009 M247 Europe SRL",
+    "postal": "10013",
+    "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
       "status": "no_content",
-      "page": "page_1",
+      "page": "page_174",
       "drive_files_seen": 0,
-      "page_id": "1033900793135926",
-      "page_config_name": "page_31",
-      "display_name": "Cloud berry Lane"
+      "page_id": "1022731224255296",
+      "page_config_name": "page_174",
+      "display_name": "Sovereign Media"
     },
     {
       "status": "success",
-      "page": "page_188",
-      "drive_file_id": "1AJqNSHMztdyU694FYQkMzfG7BbrTI9dH",
-      "facebook_video_id": "1168007222644024",
-      "filename": "The Mini Adventure Took A Dangerous Turn #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
+      "page": "page_175",
+      "drive_file_id": "16EQ_ehexfp53IFx9z8ol2WBxBuhq3oj0",
+      "facebook_video_id": "1876201423527748",
+      "filename": "#快成长计划 #影画演绎未来之星 #内容启发分享计划 __16 #shorts.mp4",
       "post_type": "reel",
-      "page_id": "1013730745151056",
-      "page_config_name": "page_188",
-      "display_name": "Lighthouse Loop"
+      "page_id": "989439317583958",
+      "page_config_name": "page_175",
+      "display_name": "Urban Vibe Sphere"
     },
     {
       "status": "success",
-      "page": "page_189",
-      "drive_file_id": "1agTiPLilpfpzcdjCe0mS83_r0bXj__ov",
-      "facebook_video_id": "1805637330523242",
-      "filename": "Wait for it!!! _2.mp4",
+      "page": "page_176",
+      "drive_file_id": "17bI37SS6-h1BFVTYblcoEjQ_gBolufhr",
+      "facebook_video_id": "1841854346755170",
+      "filename": "Doll Play Set Toys 🦈👶⌨️Satisfying Unboxing & Review🎧 .mp4",
       "post_type": "reel",
-      "page_id": "954547437742008",
-      "page_config_name": "page_189",
-      "display_name": "Anderson  Aaron"
+      "page_id": "1045331775320210",
+      "page_config_name": "page_176",
+      "display_name": "Ross  Billy"
     },
     {
-      "status": "failed",
-      "page": "page_190",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "773180445889774",
-      "page_config_name": "page_190",
-      "display_name": "James  Jerry"
+      "status": "success",
+      "page": "page_177",
+      "drive_file_id": "1oGKbpIrQcoCQLrKiZGMipqDhZ16BiBv0",
+      "facebook_video_id": "3341549242716166",
+      "filename": "ASMR Unboxing Cocomelon Satisfying With Mimi Toys Videos #asmr _178.mp4",
+      "post_type": "reel",
+      "page_id": "923764204162384",
+      "page_config_name": "page_177",
+      "display_name": "Walker  Andrew"
+    },
+    {
+      "status": "success",
+      "page": "page_178",
+      "drive_file_id": "1Nn4crlJter80500fjnuLZcOfgAXt6a8R",
+      "facebook_video_id": "1521509967709393",
+      "filename": "#SpreadPositiveEnergy #CerebralPalpitation #MyHeartache #shorts #Trend #life #Sad (385).mp4",
+      "post_type": "reel",
+      "page_id": "819893267879957",
+      "page_config_name": "page_178",
+      "display_name": "Williams  Joe"
+    },
+    {
+      "status": "success",
+      "page": "page_179",
+      "drive_file_id": "1pK2k2Qfn3m9gdoW977EPhyrGj8j9y5YZ",
+      "facebook_video_id": "30428047400130797",
+      "filename": "Hora de Escovar os Dentes com Estilo! 😁🪥 .mp4",
+      "post_type": "reel",
+      "page_id": "872599675931336",
+      "page_config_name": "page_179",
+      "display_name": "Parker  Noah"
     },
     {
       "status": "no_content",
-      "page": "page_191",
+      "page": "page_180",
       "drive_files_seen": 0,
-      "page_id": "826484233883808",
-      "page_config_name": "page_191",
-      "display_name": "Martinez  Tyler"
+      "page_id": "736206856254000",
+      "page_config_name": "page_180",
+      "display_name": "Royal Authority"
     },
     {
       "status": "success",
-      "page": "page_192",
-      "drive_file_id": "1M6Y8CJgfJUxdBlZWIkMHZ3N_kOYXrDx5",
-      "facebook_video_id": "2613030265774948",
-      "filename": "我的天呐！这玩具也太好玩了，能制作鸡腿、猪排饭蛋糕等各种迷你食玩，成品超仿真，孩子玩起来根本停不下来 #益智玩具 #过家家玩具 #食玩diy .mp4",
-      "post_type": "classic_video",
-      "page_id": "852273631305168",
-      "page_config_name": "page_192",
-      "display_name": "price  John"
-    },
-    {
-      "status": "success",
-      "page": "page_193",
-      "drive_file_id": "1l7hiHSklyDDpRBfHrjakQYR_4I_ZpbkE",
-      "facebook_video_id": "2130723234315925",
-      "filename": "#RuralLife #Original #Inspirational #BooAbsurdVideo _...mp4",
+      "page": "page_181",
+      "drive_file_id": "1OoRihvX-L635wr8JeJgM2JrBsGBFtb7t",
+      "facebook_video_id": "1503932544999144",
+      "filename": "The Most Unqualified Employee Ever #FunnyDog #GoldenRetriever #DogComedy #Shorts #Reels #ViralVideo #FYP #CuteDogs #Trending #DogLife..mp4",
       "post_type": "reel",
-      "page_id": "866282973229898",
-      "page_config_name": "page_193",
-      "display_name": "Peterson  Jack"
+      "page_id": "694992067031965",
+      "page_config_name": "page_181",
+      "display_name": "Platinum Vanguard"
     },
     {
       "status": "success",
-      "page": "page_194",
-      "drive_file_id": "1ElJwtMw-8qyz5C4A0UrQ772gccQsrUUt",
-      "facebook_video_id": "2309036552973385",
-      "filename": "我们总是向往远方，后来才发现诗和远方的尽头是故乡，他乡纵使万般好，不及家乡一缕风！#田园生活#乡愁记忆#乡野田间 #新农人计划 #我的乡村生活日记  #shorts .mp4",
+      "page": "page_182",
+      "drive_file_id": "1iv162v_IVh2YYA_ZGl5RhQbDr2x-wvNC",
+      "facebook_video_id": "1484626340478398",
+      "filename": "二狗子捡了一块钱却被胖丫老板娘占为已有 #喜爱度激励计划  .mp4",
       "post_type": "reel",
-      "page_id": "754813164393077",
-      "page_config_name": "page_194",
-      "display_name": "Watson  Jacob"
-    },
-    {
-      "status": "success",
-      "page": "page_195",
-      "drive_file_id": "1Tsi8_7l9iM61XQtCvIbf21nTJMUZi22k",
-      "facebook_video_id": "1878055919993800",
-      "filename": "Amazing video #Shorts #Docter #Tretmante #Spa #Health  (372).mp4",
-      "post_type": "reel",
-      "page_id": "874862069037201",
-      "page_config_name": "page_195",
-      "display_name": "Miller  Louis"
-    },
-    {
-      "status": "success",
-      "page": "page_196",
-      "drive_file_id": "1DzQ6Y0hn6Ub4U8Dzzl-OhtFjUppVHDf1",
-      "facebook_video_id": "1819526985942184",
-      "filename": "The Final Reveal Is Unreal #MysteryBox #HiddenWorld #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #WatchTillEnd #Transformation..mp4",
-      "post_type": "reel",
-      "page_id": "661721827032657",
-      "page_config_name": "page_196",
-      "display_name": "Ascend Collective"
-    },
-    {
-      "status": "success",
-      "page": "page_197",
-      "drive_file_id": "1nqahxLt0CW3wSUNhLIbIOZyfV4x5UrAK",
-      "facebook_video_id": "1764504374634488",
-      "filename": "五颜六色的😁 #快成长计划 #文娱百科明日之星 .mp4",
-      "post_type": "reel",
-      "page_id": "561105803741890",
-      "page_config_name": "page_197",
-      "display_name": "Moonlit Chronicles"
+      "page_id": "428718320335997",
+      "page_config_name": "page_182",
+      "display_name": "Pixelated Paradox"
     },
     {
       "status": "failed",
-      "page": "page_198",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "406899832518042",
-      "page_config_name": "page_198",
-      "display_name": "Bird Beyond"
+      "page": "page_183",
+      "error": "Bad Request: [Reels Start Phase] Graph API Error 368 (subcode: 1404112, type: OAuthException): For security reasons, your account has limited access to the site for a few days. If you have any questions, please contact our Help Center.",
+      "page_id": "463244156877686",
+      "page_config_name": "page_183",
+      "display_name": "Me Green"
     },
     {
-      "status": "failed",
-      "page": "page_199",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "401091649748910",
-      "page_config_name": "page_199",
-      "display_name": "Land Butter"
+      "status": "success",
+      "page": "page_184",
+      "drive_file_id": "1nIyF_CN60H7-PAWjacpiUDpvYUTBYM9c",
+      "facebook_video_id": "1634085878474539",
+      "filename": "Mini Kulipaniyaram🥮😋 #mini #miniature #doll #dolls #dollhouse #shortsviral #trending .mp4",
+      "post_type": "reel",
+      "page_id": "361270960407623",
+      "page_config_name": "page_184",
+      "display_name": "Matter Happy"
+    },
+    {
+      "status": "success",
+      "page": "page_185",
+      "drive_file_id": "1zJ_s6if85HOxHT6BkdauZ2kWECH-q4ZB",
+      "facebook_video_id": "1146257864686889",
+      "filename": "Truckers Hitch for Motorcycle Tie Down⧸#howto#shortviral .mp4",
+      "post_type": "reel",
+      "page_id": "355240441000799",
+      "page_config_name": "page_185",
+      "display_name": "Craft Life"
     },
     {
       "status": "no_content",
-      "page": "page_200",
+      "page": "page_186",
       "drive_files_seen": 0,
-      "page_id": "371083622749739",
-      "page_config_name": "page_200",
-      "display_name": "Diary Inner"
+      "page_id": "323858564138203",
+      "page_config_name": "page_186",
+      "display_name": "Dragon Holy"
     },
     {
-      "status": "success",
-      "page": "page_201",
-      "drive_file_id": "14aq9ufPSdYFpWeTqN6QOqrTIO541T-vD",
-      "facebook_video_id": "2054965261840904",
-      "filename": "Eating Chinese soup Special Yummy 😋 #shortvideo .mp4",
-      "post_type": "reel",
-      "page_id": "147040598502477",
-      "page_config_name": "page_201",
-      "display_name": "Chuckle Corner"
+      "status": "no_content",
+      "page": "page_187",
+      "drive_files_seen": 0,
+      "page_id": "208790838981955",
+      "page_config_name": "page_187",
+      "display_name": "U Tutor"
     }
   ],
   "stats": {
     "total": 14,
     "success": 9,
-    "skipped": 2,
-    "failed": 3
+    "skipped": 4,
+    "failed": 1
   }
 }
