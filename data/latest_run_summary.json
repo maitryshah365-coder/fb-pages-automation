@@ -1,14 +1,14 @@
 {
-  "run_id": "48942732152",
-  "run_number": "1861",
-  "completed_at": "2026-12-12T07:04:33.980389+00:00",
+  "run_id": "48944569547",
+  "run_number": "1863",
+  "completed_at": "2026-12-12T07:29:54.882384+00:00",
   "runner_telemetry": {
-    "ip": "194.54.144.89",
+    "ip": "146.70.186.198",
     "city": "New York City",
     "region": "New York",
     "country": "US",
     "loc": "40.7185,-74.0025",
-    "org": "AS62240 Clouvider Limited",
+    "org": "AS9009 M247 Europe SRL",
     "postal": "10013",
     "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
@@ -17,148 +17,192 @@
   "results": [
     {
       "status": "success",
-      "page": "page_188",
-      "drive_file_id": "1scx1Bvp4Z2HuZk_VrHWU1GULJf5DZtBi",
-      "facebook_video_id": "1031931672611173",
-      "filename": "The Mini Adventure Was Not Over Yet #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
+      "page": "page_215",
+      "drive_file_id": "10TvboQmikbPdHBIt5_WU5QEb7wfQf6n0",
+      "facebook_video_id": "2645435499216565",
+      "filename": "The Box Revealed Its Greatest Secret #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal..mp4",
       "post_type": "reel",
-      "page_id": "1013730745151056",
-      "page_config_name": "page_188",
-      "display_name": "Lighthouse Loop"
-    },
-    {
-      "status": "success",
-      "page": "page_189",
-      "drive_file_id": "1XgA2PXxYZmtlcEejS4h70bPa2fGNUIrF",
-      "facebook_video_id": "1434888698456998",
-      "filename": "waiting. _1.mp4",
-      "post_type": "reel",
-      "page_id": "954547437742008",
-      "page_config_name": "page_189",
-      "display_name": "Anderson  Aaron"
-    },
-    {
-      "status": "failed",
-      "page": "page_190",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "773180445889774",
-      "page_config_name": "page_190",
-      "display_name": "James  Jerry"
+      "page_id": "996405356891083",
+      "page_config_name": "page_215",
+      "display_name": "Im notty"
     },
     {
       "status": "no_content",
-      "page": "page_191",
+      "page": "page_216",
       "drive_files_seen": 0,
-      "page_id": "826484233883808",
-      "page_config_name": "page_191",
-      "display_name": "Martinez  Tyler"
-    },
-    {
-      "status": "success",
-      "page": "page_192",
-      "drive_file_id": "1deX2N3AWULuYete6qe2KcusD7Ek-Ly5c",
-      "facebook_video_id": "1434318826439720",
-      "filename": "才发现还能这样学拼音，有趣的拼音麻将，边玩边学，孩子玩的可起劲了，一点都不枯燥 #拼音学习 #益智玩具 #亲子互动 _2.mp4",
-      "post_type": "classic_video",
-      "page_id": "852273631305168",
-      "page_config_name": "page_192",
-      "display_name": "price  John"
-    },
-    {
-      "status": "success",
-      "page": "page_193",
-      "drive_file_id": "1xCZCqblwN9PYzt3BfwSvc50h_ZrMwau_",
-      "facebook_video_id": "2102027087171895",
-      "filename": "#RuralLife #Original #Unexpected #BooAbsurdVideo _.._2.mp4",
-      "post_type": "reel",
-      "page_id": "866282973229898",
-      "page_config_name": "page_193",
-      "display_name": "Peterson  Jack"
-    },
-    {
-      "status": "success",
-      "page": "page_194",
-      "drive_file_id": "1iCFsoUH3a0y_xvSH6TPNgb7vRKaakKqD",
-      "facebook_video_id": "999665359524148",
-      "filename": "扑面而来的都是童年的回忆#田园才是疲惫生活的解药 #乡野田间 #乡愁记忆 #远离城市的喧嚣 #田园生活  #shorts .mp4",
-      "post_type": "reel",
-      "page_id": "754813164393077",
-      "page_config_name": "page_194",
-      "display_name": "Watson  Jacob"
-    },
-    {
-      "status": "success",
-      "page": "page_195",
-      "drive_file_id": "1AqarKwKHV5jdVrDEKq2YMK6ZCXIJ8fPv",
-      "facebook_video_id": "1203348435366258",
-      "filename": "Amazing video #Shorts #Docter #Tretmante #Spa #Health  (377).mp4",
-      "post_type": "reel",
-      "page_id": "874862069037201",
-      "page_config_name": "page_195",
-      "display_name": "Miller  Louis"
-    },
-    {
-      "status": "success",
-      "page": "page_196",
-      "drive_file_id": "19R6zJ6dHbsLgoYYUvLcFOXRgdF79VC1-",
-      "facebook_video_id": "4454887094771749",
-      "filename": "The Final Seconds Are Incredible #MysteryBox #HiddenWorld #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #WatchTillEnd #Transformation..mp4",
-      "post_type": "reel",
-      "page_id": "661721827032657",
-      "page_config_name": "page_196",
-      "display_name": "Ascend Collective"
-    },
-    {
-      "status": "success",
-      "page": "page_197",
-      "drive_file_id": "1ZxvS2FMLP7wt5uJNLygcuXTBl_iJyeCA",
-      "facebook_video_id": "1917430815934795",
-      "filename": "便利店300多种款式任你选择 #手工DIY饰品配件 #diy便利店系列 #微缩世界 .mp4",
-      "post_type": "reel",
-      "page_id": "561105803741890",
-      "page_config_name": "page_197",
-      "display_name": "Moonlit Chronicles"
-    },
-    {
-      "status": "failed",
-      "page": "page_198",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "406899832518042",
-      "page_config_name": "page_198",
-      "display_name": "Bird Beyond"
-    },
-    {
-      "status": "failed",
-      "page": "page_199",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "401091649748910",
-      "page_config_name": "page_199",
-      "display_name": "Land Butter"
+      "page_id": "1026889467171748",
+      "page_config_name": "page_216",
+      "display_name": "Sunny Grove"
     },
     {
       "status": "no_content",
-      "page": "page_200",
+      "page": "page_217",
       "drive_files_seen": 0,
-      "page_id": "371083622749739",
-      "page_config_name": "page_200",
-      "display_name": "Diary Inner"
+      "page_id": "1003468442850164",
+      "page_config_name": "page_217",
+      "display_name": "North Light"
     },
     {
       "status": "success",
-      "page": "page_201",
-      "drive_file_id": "16S8wcOoNxe8_3LVfubpUhCr9Fkp9XjJt",
-      "facebook_video_id": "2254119548468137",
-      "filename": "Eating Noodles Spicist Flavors Yummy #shortvideo #asmr .mp4",
+      "page": "page_218",
+      "drive_file_id": "1D3eTWBk3_uldGFguicIZOKzwqBuR5YJC",
+      "facebook_video_id": "4514936818756551",
+      "filename": "#快手热点 把烦恼摇出来，结果…….  #shorts.mp4",
       "post_type": "reel",
-      "page_id": "147040598502477",
-      "page_config_name": "page_201",
-      "display_name": "Chuckle Corner"
+      "page_id": "952747524593552",
+      "page_config_name": "page_218",
+      "display_name": "Wild berry Wave"
+    },
+    {
+      "status": "success",
+      "page": "page_219",
+      "drive_file_id": "1P3k1NGPPTW2f2cJDvtS1sq-aT8UG0yCo",
+      "facebook_video_id": "1832743441105784",
+      "filename": "Hutu's such a pain—almost got himself killed #Dragon's Fortune #Smart#2_4..mp4",
+      "post_type": "reel",
+      "page_id": "866153719912084",
+      "page_config_name": "page_219",
+      "display_name": "Hill  Alexander"
+    },
+    {
+      "status": "success",
+      "page": "page_220",
+      "drive_file_id": "1tRm32ZvgFbpk7OAnulEIg1hQyOoUt-rj",
+      "facebook_video_id": "2038652800101195",
+      "filename": "#Robot #IntelligentRobot #RobotGirlfriend #BeautifulRobot #shorts #Trend #Ai (384).mp4",
+      "post_type": "reel",
+      "page_id": "788708754335042",
+      "page_config_name": "page_220",
+      "display_name": "Wilson  Carl"
+    },
+    {
+      "status": "success",
+      "page": "page_221",
+      "drive_file_id": "1uPofLhRdFyXAaop2vc5QCUep1nj-T43q",
+      "facebook_video_id": "2622693974911309",
+      "filename": "#The Mysterious Charm of Bronze Bells #Ethnic Cultural Traditions and Customs #Exploring Mysterious Folk Culture #Shorts #Trend  (383).mp4",
+      "post_type": "reel",
+      "page_id": "772689822603711",
+      "page_config_name": "page_221",
+      "display_name": "Bryant  Mark"
+    },
+    {
+      "status": "success",
+      "page": "page_222",
+      "drive_file_id": "1IGIHMdfaU2tE4lgYB0sewbb-CsGdaQP7",
+      "facebook_video_id": "1423945106219670",
+      "filename": "#Shorts #Funny #Fun #Games (339).mp4",
+      "post_type": "reel",
+      "page_id": "850337021495810",
+      "page_config_name": "page_222",
+      "display_name": "Jones  Jason"
+    },
+    {
+      "status": "success",
+      "page": "page_223",
+      "drive_file_id": "1hY7DZv2PCst-KKqLLbK-GW81Ys5M0CDT",
+      "facebook_video_id": "1698820491876531",
+      "filename": "#Robot #IntelligentRobot #RobotGirlfriend #BeautifulRobot #shorts #Trend #Ai (1078).mp4",
+      "post_type": "reel",
+      "page_id": "874146345775704",
+      "page_config_name": "page_223",
+      "display_name": "Ramirez  Gary"
+    },
+    {
+      "status": "success",
+      "page": "page_224",
+      "drive_file_id": "1gm10-NhVrsFAajBD9UbgXqXN6oR0tjaE",
+      "facebook_video_id": "4816207998663462",
+      "filename": "#Make sure to watch until the end! #PositiveEnergy #Shorts #health (377).mp4",
+      "post_type": "reel",
+      "page_id": "781224978415322",
+      "page_config_name": "page_224",
+      "display_name": "Henderson  Samuel"
+    },
+    {
+      "status": "success",
+      "page": "page_225",
+      "drive_file_id": "1g-uu9HIO0OHb8KRNeAe0NTzD65PFBuqn",
+      "facebook_video_id": "1520627999988893",
+      "filename": "Spiders 🕷️ help our kids exercise! 😂#funny #family #pranks #exercise #shorts .mp4",
+      "post_type": "reel",
+      "page_id": "847631365096505",
+      "page_config_name": "page_225",
+      "display_name": "Gray  Carl"
+    },
+    {
+      "status": "success",
+      "page": "page_226",
+      "drive_file_id": "1jlZub2EEyRhIrZ0QzyoxM5k2q1PNv0Nt",
+      "facebook_video_id": "1687268979445797",
+      "filename": "iPhone 17 Pro Max Rosalia Lux #noads .mp4",
+      "post_type": "reel",
+      "page_id": "467050363166917",
+      "page_config_name": "page_226",
+      "display_name": "Spot The"
+    },
+    {
+      "status": "no_content",
+      "page": "page_227",
+      "drive_files_seen": 0,
+      "page_id": "493924997136507",
+      "page_config_name": "page_227",
+      "display_name": "Thumb News"
+    },
+    {
+      "status": "no_content",
+      "page": "page_228",
+      "drive_files_seen": 0,
+      "page_id": "468003289734078",
+      "page_config_name": "page_228",
+      "display_name": "Vibe Mom"
+    },
+    {
+      "status": "no_content",
+      "page": "page_229",
+      "drive_files_seen": 0,
+      "page_id": "505907795933113",
+      "page_config_name": "page_229",
+      "display_name": "Kit Love"
+    },
+    {
+      "status": "success",
+      "page": "page_230",
+      "drive_file_id": "1WibkRTzzQ59Qhk92ZOS6zhYXKhSnv8Sf",
+      "facebook_video_id": "1737485087707638",
+      "filename": "The Giant Problem Returned One More Time #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
+      "post_type": "reel",
+      "page_id": "407202662477910",
+      "page_config_name": "page_230",
+      "display_name": "Crown Narrative"
+    },
+    {
+      "status": "success",
+      "page": "page_231",
+      "drive_file_id": "1YGmaj8Ezu-8LoIfS2i511u0mtyNzdLOX",
+      "facebook_video_id": "937012419401638",
+      "filename": "The Logic Never Arrived #FunnyAnimals #AnimalComedy #Shorts #Reels #ViralVideo #FYP #Trending #ComedyVideo #CuteAnimals._1.mp4",
+      "post_type": "reel",
+      "page_id": "367094609819542",
+      "page_config_name": "page_231",
+      "display_name": "Dominion House"
+    },
+    {
+      "status": "success",
+      "page": "page_232",
+      "drive_file_id": "1IlEpEv9dR5JA-U50VYvo1QzfTTmp0l4H",
+      "facebook_video_id": "2683067832122397",
+      "filename": "😱 Shocking Beach Discoveries： Toys, Trash and Something Unexpected! #treasuresearch .mp4",
+      "post_type": "reel",
+      "page_id": "346049431926024",
+      "page_config_name": "page_232",
+      "display_name": "Grain After"
     }
   ],
   "stats": {
-    "total": 14,
-    "success": 9,
-    "skipped": 2,
-    "failed": 3
+    "total": 18,
+    "success": 13,
+    "skipped": 5,
+    "failed": 0
   }
 }
