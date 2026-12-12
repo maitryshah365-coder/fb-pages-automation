@@ -1,126 +1,166 @@
 {
-  "run_id": "48912784005",
-  "run_number": "1888",
-  "completed_at": "2026-12-12T01:43:12.800385+00:00",
+  "run_id": "48928903378",
+  "run_number": "1854",
+  "completed_at": "2026-12-12T04:27:22.757938+00:00",
   "runner_telemetry": {
-    "ip": "178.239.163.94",
-    "hostname": "ip178-239-161-94.bandwidth.co.uk",
-    "city": "London",
-    "region": "England",
-    "country": "GB",
-    "loc": "51.5085,-0.1257",
-    "org": "AS25369 Hydra Communications Ltd",
-    "postal": "WC2N",
-    "timezone": "Europe/London",
+    "ip": "45.149.173.209",
+    "city": "Los Angeles",
+    "region": "California",
+    "country": "US",
+    "loc": "34.0614,-118.2385",
+    "org": "AS62240 Clouvider Limited",
+    "postal": "90012",
+    "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
       "status": "no_content",
-      "page": "uk7_page_1",
+      "page": "page_1",
       "drive_files_seen": 0,
-      "page_id": "1191247700748920",
-      "page_config_name": "uk7_page_1",
-      "display_name": "Dead Languages"
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
     },
     {
       "status": "no_content",
-      "page": "uk7_page_2",
+      "page": "page_2",
       "drive_files_seen": 0,
-      "page_id": "1304768466050503",
-      "page_config_name": "uk7_page_2",
-      "display_name": "Curse The Dawn"
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
     },
     {
       "status": "no_content",
-      "page": "uk7_page_3",
+      "page": "page_3",
       "drive_files_seen": 0,
-      "page_id": "1338114526042607",
-      "page_config_name": "uk7_page_3",
-      "display_name": "Cure For Monday"
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
+    },
+    {
+      "status": "failed",
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
     },
     {
       "status": "no_content",
-      "page": "uk7_page_4",
+      "page": "page_5",
       "drive_files_seen": 0,
-      "page_id": "1315483674976229",
-      "page_config_name": "uk7_page_4",
-      "display_name": "Cruel Mercy"
-    },
-    {
-      "status": "no_content",
-      "page": "uk7_page_5",
-      "drive_files_seen": 0,
-      "page_id": "1195883193618072",
-      "page_config_name": "uk7_page_5",
-      "display_name": "Choke The Static"
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
     },
     {
       "status": "success",
-      "page": "uk7_page_6",
-      "drive_file_id": "1q5Vi7rTDiTeIZqpYGZ3lBDhIJrgMreNY",
-      "facebook_video_id": "1505178028205822",
-      "filename": "#FastGrowthPlan #FilmPerformanceFutureStars #LikeIncentivePlan #Shorts  (468).mp4",
+      "page": "page_6",
+      "drive_file_id": "1gfeyDNBU0Rs2cryMqPrpqJW33YAq6Ty6",
+      "facebook_video_id": "2148927992495042",
+      "filename": "笑い疲れて止まった瞬間が大チャンスww #ネタ #shorts #クレーンゲーム #ufoキャッチャー #ゲーセン #自宅 #clawmachine #arcade #iphone .mp4",
       "post_type": "reel",
-      "page_id": "802518939617506",
-      "page_config_name": "uk7_page_6",
-      "display_name": "Lee  Charles"
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
+    },
+    {
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
+    },
+    {
+      "status": "success",
+      "page": "page_8",
+      "drive_file_id": "1B4fLcgVbDuG6Y3P0ha6EnHQZKtw-1N8Q",
+      "facebook_video_id": "1022982086913481",
+      "filename": "This Dog is Destroying Food.mp4",
+      "post_type": "reel",
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
+    },
+    {
+      "status": "success",
+      "page": "page_9",
+      "drive_file_id": "1q_J-LrvSCHXy_cED0S2abVVa0SGFR2fX",
+      "facebook_video_id": "1628209428621657",
+      "filename": "Rat trap⧸good idea effective mouse trap⧸Extremely safe mouse trap at home #rattrap #mousetrap #rap .mp4",
+      "post_type": "reel",
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
+    },
+    {
+      "status": "success",
+      "page": "page_10",
+      "drive_file_id": "1M_c5T3iIN2tKxAJCsQtavWmKXPH5CRjo",
+      "facebook_video_id": "2287784075123851",
+      "filename": "sweet treats with this crocodile dentist #asmr _4.mp4",
+      "post_type": "reel",
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
+    },
+    {
+      "status": "success",
+      "page": "page_11",
+      "drive_file_id": "10OkVGpH_6Kg0_1qGWv1XJyIRKgTyLFcq",
+      "facebook_video_id": "1495327958598563",
+      "filename": "That Wasn’t Ice Cream 😳🍦 .mp4",
+      "post_type": "reel",
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
+    },
+    {
+      "status": "success",
+      "page": "page_12",
+      "drive_file_id": "16Vl783E34SWKEY5OraJYYT2B-vKuZiRI",
+      "facebook_video_id": "1910158570144445",
+      "filename": "🥰 Baby That Warms Souls #baby #cute #love #shorts #aww .mp4",
+      "post_type": "reel",
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
     },
     {
       "status": "no_content",
-      "page": "uk7_page_7",
+      "page": "page_13",
       "drive_files_seen": 0,
-      "page_id": "896072510245887",
-      "page_config_name": "uk7_page_7",
-      "display_name": "Cooper  Billy"
-    },
-    {
-      "status": "success",
-      "page": "uk7_page_8",
-      "drive_file_id": "1FU9ix4vTGROE3vZJ3DV7FGFdnovkL7lv",
-      "facebook_video_id": "1487035706908504",
-      "filename": "💖Glamorous Doll 💃 Her New Look Shines ✨ .mp4",
-      "post_type": "reel",
-      "page_id": "864838050041932",
-      "page_config_name": "uk7_page_8",
-      "display_name": "Lee  Daniel"
-    },
-    {
-      "status": "success",
-      "page": "uk7_page_9",
-      "drive_file_id": "1j3XbMzHDXAsVfuhXyeTMy-QMz3yh5oxq",
-      "facebook_video_id": "1689136806042519",
-      "filename": "这个炫不炫酷？ #抓娃娃 #抓娃娃高手 #抓娃娃vlog #shorts .mp4",
-      "post_type": "reel",
-      "page_id": "870975689430311",
-      "page_config_name": "uk7_page_9",
-      "display_name": "Martin  John"
-    },
-    {
-      "status": "success",
-      "page": "uk7_page_10",
-      "drive_file_id": "1FhOG2PicsRMhM1qqvwgQXSZUxLvxaCJS",
-      "facebook_video_id": "1450595103823159",
-      "filename": "#shorts #Funny #Viral #Trend (512).mp4",
-      "post_type": "reel",
-      "page_id": "479102298617718",
-      "page_config_name": "uk7_page_10",
-      "display_name": "Corner Spe"
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
     },
     {
       "status": "no_content",
-      "page": "uk7_page_11",
+      "page": "page_14",
       "drive_files_seen": 0,
-      "page_id": "208233979039379",
-      "page_config_name": "uk7_page_11",
-      "display_name": "Memes & Mischief"
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
+    },
+    {
+      "status": "success",
+      "page": "page_15",
+      "drive_file_id": "1fMObqiRrSrDwG_TsG5ti00TP54h88O2e",
+      "facebook_video_id": "1565321128740358",
+      "filename": "#快成长计划 #影画演绎未来之星 _9.mp4",
+      "post_type": "reel",
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
-    "total": 11,
-    "success": 4,
-    "skipped": 7,
-    "failed": 0
+    "total": 15,
+    "success": 7,
+    "skipped": 6,
+    "failed": 2
   }
 }
