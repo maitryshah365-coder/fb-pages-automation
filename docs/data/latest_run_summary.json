@@ -1,134 +1,146 @@
 {
-  "run_id": "49178144390",
-  "run_number": "1908",
-  "completed_at": "2026-12-13T23:40:32.590670+00:00",
+  "run_id": "49181645826",
+  "run_number": "1886",
+  "completed_at": "2026-12-14T00:09:48.256649+00:00",
   "runner_telemetry": {
-    "ip": "149.40.63.163",
-    "hostname": "unn-149-40-63-163.datapacket.com",
-    "city": "London",
-    "region": "England",
-    "country": "GB",
-    "loc": "51.5085,-0.1257",
-    "org": "AS212238 Datacamp Limited",
-    "postal": "WC2N",
-    "timezone": "Europe/London",
+    "ip": "84.17.35.84",
+    "hostname": "unn-84-17-35-84.cdn77.com",
+    "city": "New York City",
+    "region": "New York",
+    "country": "US",
+    "loc": "40.7143,-74.0060",
+    "org": "AS60068 Datacamp Limited",
+    "postal": "10004",
+    "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
-      "status": "success",
-      "page": "uk6_page_1",
-      "drive_file_id": "1YSkfv0BqzqgItAFrxPwRGCW2kiW9fTuA",
-      "facebook_video_id": "1496595009065981",
-      "filename": "The Dragon That Melted Hearts For The First Time #Shorts..mp4",
-      "post_type": "reel",
-      "page_id": "1183175548215394",
-      "page_config_name": "uk6_page_1",
-      "display_name": "Broken Orchard"
+      "status": "no_content",
+      "page": "page_31",
+      "drive_files_seen": 0,
+      "page_id": "1033900793135926",
+      "page_config_name": "page_31",
+      "display_name": "Cloud berry Lane"
+    },
+    {
+      "status": "failed",
+      "page": "page_32",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "984876688045322",
+      "page_config_name": "page_32",
+      "display_name": "Sunset Mint Post"
+    },
+    {
+      "status": "failed",
+      "page": "page_33",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "928116440385651",
+      "page_config_name": "page_33",
+      "display_name": "Timeless Glimpse"
     },
     {
       "status": "no_content",
-      "page": "uk6_page_2",
+      "page": "page_34",
       "drive_files_seen": 0,
-      "page_id": "1218007361389446",
-      "page_config_name": "uk6_page_2",
-      "display_name": "Hollow Echo"
+      "page_id": "495281633679562",
+      "page_config_name": "page_34",
+      "display_name": "The Entertainment Zone"
     },
     {
-      "status": "success",
-      "page": "uk6_page_3",
-      "drive_file_id": "1LICaTt7qbJJEojAZ9ThiRnBrU-DZf14C",
-      "facebook_video_id": "1464844652383232",
-      "filename": "The Final Obstacle Was Impossible That Shocked Everyone #Shorts..mp4",
-      "post_type": "reel",
-      "page_id": "1168998922967230",
-      "page_config_name": "uk6_page_3",
-      "display_name": "Grabeal"
+      "status": "failed",
+      "page": "page_35",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "461899523680517",
+      "page_config_name": "page_35",
+      "display_name": "House Note"
+    },
+    {
+      "status": "failed",
+      "page": "page_36",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "512339515286069",
+      "page_config_name": "page_36",
+      "display_name": "Wand Wizardry Legend"
     },
     {
       "status": "no_content",
-      "page": "uk6_page_4",
+      "page": "page_37",
       "drive_files_seen": 0,
-      "page_id": "1260883380432217",
-      "page_config_name": "uk6_page_4",
-      "display_name": "Gentle Ruin"
+      "page_id": "481027178422627",
+      "page_config_name": "page_37",
+      "display_name": "Potato Flamingo"
     },
     {
-      "status": "success",
-      "page": "uk6_page_5",
-      "drive_file_id": "17TONcAfY4lFxDMgbqmlbEXHeVsunYRBu",
-      "facebook_video_id": "1718618639865612",
-      "filename": "The Transformation Shocked Everyone Like Never Before #Transformation #BeforeAndAfter #GlowUp #Satisfying #TransformationVideo #Amazing #Viral #Trending #Reels #Shorts..mp4",
-      "post_type": "reel",
-      "page_id": "1230784326779924",
-      "page_config_name": "uk6_page_5",
-      "display_name": "Heavy Whistle"
+      "status": "failed",
+      "page": "page_38",
+      "error": "Failed to list or select files from Drive: The read operation timed out",
+      "page_id": "377394845467706",
+      "page_config_name": "page_38",
+      "display_name": "Wu Tong's Family"
     },
     {
       "status": "no_content",
-      "page": "uk6_page_6",
+      "page": "page_39",
       "drive_files_seen": 0,
-      "page_id": "956709574200068",
-      "page_config_name": "uk6_page_6",
-      "display_name": "Echo Ridge"
+      "page_id": "301441593063746",
+      "page_config_name": "page_39",
+      "display_name": "Prestige Authority"
     },
     {
       "status": "no_content",
-      "page": "uk6_page_7",
+      "page": "page_40",
       "drive_files_seen": 0,
-      "page_id": "682815954920518",
-      "page_config_name": "uk6_page_7",
-      "display_name": "Prestige Syndicate"
+      "page_id": "372905129232715",
+      "page_config_name": "page_40",
+      "display_name": "Sthefany oliveira"
     },
     {
       "status": "no_content",
-      "page": "uk6_page_8",
+      "page": "page_41",
       "drive_files_seen": 0,
-      "page_id": "758260714032115",
-      "page_config_name": "uk6_page_8",
-      "display_name": "Power Doctrine"
+      "page_id": "271543462710279",
+      "page_config_name": "page_41",
+      "display_name": "Iron Republic"
+    },
+    {
+      "status": "failed",
+      "page": "page_42",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "209182608951563",
+      "page_config_name": "page_42",
+      "display_name": "Shadow Executive"
     },
     {
       "status": "no_content",
-      "page": "uk6_page_9",
+      "page": "page_43",
       "drive_files_seen": 0,
-      "page_id": "714841275048147",
-      "page_config_name": "uk6_page_9",
-      "display_name": "Apex Chronicle"
+      "page_id": "241688455685265",
+      "page_config_name": "page_43",
+      "display_name": "Hu1"
     },
     {
       "status": "no_content",
-      "page": "uk6_page_10",
+      "page": "page_44",
       "drive_files_seen": 0,
-      "page_id": "314172255114813",
-      "page_config_name": "uk6_page_10",
-      "display_name": "anymotion"
+      "page_id": "171465126060636",
+      "page_config_name": "page_44",
+      "display_name": "Alpha Dynasty"
     },
     {
-      "status": "success",
-      "page": "uk6_page_11",
-      "drive_file_id": "1j2uBT5fiwuEGEz3sE1aXMmcm94jKzuq_",
-      "facebook_video_id": "2254005019327751",
-      "filename": "The Mystery Historians Still Debate Hidden In Plain Sight #History #AncientHistory #WorldHistory #HistoricalFacts #HistoryFacts #Civilization #Educational #LearnHistory #DidYouKnow #Shorts..mp4",
-      "post_type": "reel",
-      "page_id": "234852513054858",
-      "page_config_name": "uk6_page_11",
-      "display_name": "Mai Cartoon Hoon"
-    },
-    {
-      "status": "no_content",
-      "page": "uk6_page_12",
-      "drive_files_seen": 0,
-      "page_id": "172005056007015",
-      "page_config_name": "uk6_page_12",
-      "display_name": "Cold Ash"
+      "status": "failed",
+      "page": "page_45",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "160240527166280",
+      "page_config_name": "page_45",
+      "display_name": "Path Summer"
     }
   ],
   "stats": {
-    "total": 12,
-    "success": 4,
+    "total": 15,
+    "success": 0,
     "skipped": 8,
-    "failed": 0
+    "failed": 7
   }
 }
