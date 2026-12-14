@@ -1,137 +1,164 @@
 {
-  "run_id": "49181666031",
-  "run_number": "1913",
-  "completed_at": "2026-12-14T00:16:35.246404+00:00",
+  "run_id": "49181655174",
+  "run_number": "1891",
+  "completed_at": "2026-12-14T00:18:20.578789+00:00",
   "runner_telemetry": {
-    "ip": "195.86.5.200",
-    "city": "London",
-    "region": "England",
-    "country": "GB",
-    "loc": "51.5085,-0.1257",
-    "org": "AS9009 M247 Europe SRL",
-    "postal": "WC2N",
-    "timezone": "Europe/London",
+    "ip": "194.54.144.81",
+    "city": "New York City",
+    "region": "New York",
+    "country": "US",
+    "loc": "40.7185,-74.0025",
+    "org": "AS62240 Clouvider Limited",
+    "postal": "10013",
+    "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
       "status": "success",
-      "page": "uk4_page_1",
-      "drive_file_id": "1FRmwlVVLoHbpfyCE6k9vef0cplFmid3o",
-      "facebook_video_id": "1475784767995222",
-      "filename": "This Was Beyond Imagination That Nobody Expected #Cinematic #AIVideo #Storytelling #MovieScene #VisualEffects #AIFilm #Trending #ViralVideo #Reels #Shorts..mp4",
+      "page": "page_188",
+      "drive_file_id": "1QYiW4uAjoemB3RQ3Dtnq7XXfndxHvVEf",
+      "facebook_video_id": "2077826656249925",
+      "filename": "The Mini Civilization Entered Its Hardest Battle #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
       "post_type": "reel",
-      "page_id": "1076375522219372",
-      "page_config_name": "uk4_page_1",
-      "display_name": "Titan Archive"
+      "page_id": "1013730745151056",
+      "page_config_name": "page_188",
+      "display_name": "Lighthouse Loop"
+    },
+    {
+      "status": "success",
+      "page": "page_189",
+      "drive_file_id": "1MwsWJX_aqpuevv6qrICBsd7VUFX9cOId",
+      "facebook_video_id": "909872698852609",
+      "filename": "We all love Dave .mp4",
+      "post_type": "reel",
+      "page_id": "954547437742008",
+      "page_config_name": "page_189",
+      "display_name": "Anderson  Aaron"
+    },
+    {
+      "status": "failed",
+      "page": "page_190",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "773180445889774",
+      "page_config_name": "page_190",
+      "display_name": "James  Jerry"
     },
     {
       "status": "no_content",
-      "page": "uk4_page_2",
+      "page": "page_191",
       "drive_files_seen": 0,
-      "page_id": "997596213442388",
-      "page_config_name": "uk4_page_2",
-      "display_name": "Sovereign Signal"
+      "page_id": "826484233883808",
+      "page_config_name": "page_191",
+      "display_name": "Martinez  Tyler"
     },
     {
       "status": "success",
-      "page": "uk4_page_3",
-      "drive_file_id": "1eVNGuP9mRoKKefDHEDYHM_8p-EoWsYO9",
-      "facebook_video_id": "2937613539956356",
-      "filename": "The Sweetest Sports Moment On The Biggest Stage #BabySports #FutureChampion #Football #Soccer #Sports #CuteBaby #Athlete #SportsLife #ViralVideo #Shorts..mp4",
+      "page": "page_192",
+      "drive_file_id": "1UuNDPE15bVqFwCufpXmQ-l7G1qI_DecV",
+      "facebook_video_id": "1567072078805485",
+      "filename": "打地鼠赢贴纸，打的越多贴纸奖励就越多，这也太能拿捏小朋友了！ #打地鼠玩具 #玩个很新的东西 #儿童玩具 _3.mp4",
       "post_type": "reel",
-      "page_id": "1025542247301378",
-      "page_config_name": "uk4_page_3",
-      "display_name": "Sunny Dusk Stories"
+      "page_id": "852273631305168",
+      "page_config_name": "page_192",
+      "display_name": "price  John"
     },
     {
       "status": "success",
-      "page": "uk4_page_4",
-      "drive_file_id": "18uIKekFkV0liGRS3j8CM5QklvAdALGLS",
-      "facebook_video_id": "1148073001448318",
-      "filename": "This popcorn shoots like a cannon! 🍿#asmr #food #cooking .mp4",
+      "page": "page_193",
+      "drive_file_id": "1ZOWXWxA05gFWXnYbyyzqksplmApaZK97",
+      "facebook_video_id": "1038111272673395",
+      "filename": "#RuralLife #Original #Unexpected #BooAbsurdVideo...mp4",
       "post_type": "reel",
-      "page_id": "981214481738903",
-      "page_config_name": "uk4_page_4",
-      "display_name": "Silver Oak Social"
+      "page_id": "866282973229898",
+      "page_config_name": "page_193",
+      "display_name": "Peterson  Jack"
     },
     {
       "status": "success",
-      "page": "uk4_page_5",
-      "drive_file_id": "1opgdmqR5oa5V6pfV9LjZ42-CzvPpIMM2",
-      "facebook_video_id": "1104140936016432",
-      "filename": "这是什么造型？ #搞笑 #万万没想到 #内容启发分享计划 .mp4",
+      "page": "page_194",
+      "drive_file_id": "1Ck9g8IzbvN36RsGQACEH9L-xrIYfGmPs",
+      "facebook_video_id": "1140607832309324",
+      "filename": "探索田园的美，与大自然融为一体，心灵也得到了滋养。#我的乡村生活 #乡野田间 #故乡的原风景 #田园才是疲惫生活的解药  #shorts .mp4",
       "post_type": "reel",
-      "page_id": "929190903615356",
-      "page_config_name": "uk4_page_5",
-      "display_name": "Mitchell  Gabriel"
+      "page_id": "754813164393077",
+      "page_config_name": "page_194",
+      "display_name": "Watson  Jacob"
+    },
+    {
+      "status": "success",
+      "page": "page_195",
+      "drive_file_id": "1SU3LuzTZLVvcvwgVEQuvtjyDS-cSNhqr",
+      "facebook_video_id": "1484671666363073",
+      "filename": "Amazing video #Shorts #Docter #Tretmante #Spa #Health  (380).mp4",
+      "post_type": "reel",
+      "page_id": "874862069037201",
+      "page_config_name": "page_195",
+      "display_name": "Miller  Louis"
+    },
+    {
+      "status": "success",
+      "page": "page_196",
+      "drive_file_id": "1STAdhAnsK5H1kz1aIdg99Q3OJkcgegNV",
+      "facebook_video_id": "1161752223430428",
+      "filename": "The Forbidden Artifact Has Been Opened #ForbiddenArtifact #AncientSecrets #LostTreasure #WatchTillEnd #Reveal #Shorts #ViralVideo #FYP #HiddenDiscovery #LegendaryFind..mp4",
+      "post_type": "reel",
+      "page_id": "661721827032657",
+      "page_config_name": "page_196",
+      "display_name": "Ascend Collective"
+    },
+    {
+      "status": "success",
+      "page": "page_197",
+      "drive_file_id": "1yad05fBgbS6a1me1EiOXBxkzDgKEO2Z3",
+      "facebook_video_id": "3836851509812366",
+      "filename": "便利店安排～ #便利店零食 #diy便利店系列 .mp4",
+      "post_type": "reel",
+      "page_id": "561105803741890",
+      "page_config_name": "page_197",
+      "display_name": "Moonlit Chronicles"
+    },
+    {
+      "status": "failed",
+      "page": "page_198",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "406899832518042",
+      "page_config_name": "page_198",
+      "display_name": "Bird Beyond"
+    },
+    {
+      "status": "failed",
+      "page": "page_199",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "401091649748910",
+      "page_config_name": "page_199",
+      "display_name": "Land Butter"
     },
     {
       "status": "no_content",
-      "page": "uk4_page_6",
+      "page": "page_200",
       "drive_files_seen": 0,
-      "page_id": "803824339488556",
-      "page_config_name": "uk4_page_6",
-      "display_name": "Smith  Arthur"
+      "page_id": "371083622749739",
+      "page_config_name": "page_200",
+      "display_name": "Diary Inner"
     },
     {
       "status": "success",
-      "page": "uk4_page_7",
-      "drive_file_id": "1RViIVbqztEuzKY1yh5lsi2cIgUk_jcXO",
-      "facebook_video_id": "1840762237196497",
-      "filename": "迷你厨房最小电视机 #迷你厨房 #迷你食玩 #内容启发分享计划 #shorts .mp4",
+      "page": "page_201",
+      "drive_file_id": "1hamxS6GBEa86a-W8BpDoFLl1EkJFtKh3",
+      "facebook_video_id": "2093600608008793",
+      "filename": "Eating Noodles Spicist Special Yummy #mukbang #asmr #shorts .mp4",
       "post_type": "reel",
-      "page_id": "762765990263739",
-      "page_config_name": "uk4_page_7",
-      "display_name": "Robinson  Stephen"
-    },
-    {
-      "status": "no_content",
-      "page": "uk4_page_8",
-      "drive_files_seen": 0,
-      "page_id": "871774779344742",
-      "page_config_name": "uk4_page_8",
-      "display_name": "Powell  Gabriel"
-    },
-    {
-      "status": "success",
-      "page": "uk4_page_9",
-      "drive_file_id": "155KeFpEP27JiPGTO9JQlLlLgv3R5FDgK",
-      "facebook_video_id": "1010869865019427",
-      "filename": "#FastGrowthPlan #FilmPortraitFutureStars #NostalgicSnacks #LikeIncentivePlan #Shorts (504).mp4",
-      "post_type": "reel",
-      "page_id": "746108741929454",
-      "page_config_name": "uk4_page_9",
-      "display_name": "Rodriguez  Scott"
-    },
-    {
-      "status": "success",
-      "page": "uk4_page_10",
-      "drive_file_id": "1rjc2hxS_Z_dqjAX1UkzAWtRE1GCCV4_b",
-      "facebook_video_id": "1160900976296577",
-      "filename": "米皮开袋即食，香辣软糯好吃又实惠！ _22.mp4",
-      "post_type": "reel",
-      "page_id": "818808074651170",
-      "page_config_name": "uk4_page_10",
-      "display_name": "Roberts  Richard"
-    },
-    {
-      "status": "success",
-      "page": "uk4_page_11",
-      "drive_file_id": "1wKFpu6ry1YEo_zRHKkwnArelupiU5bLP",
-      "facebook_video_id": "2170257983855435",
-      "filename": "OMG 🤯I made Grinch#grinch #christmas #plasticinerelax #clay .mp4",
-      "post_type": "reel",
-      "page_id": "417387901468629",
-      "page_config_name": "uk4_page_11",
-      "display_name": "Serendipity Spark"
+      "page_id": "147040598502477",
+      "page_config_name": "page_201",
+      "display_name": "Chuckle Corner"
     }
   ],
   "stats": {
-    "total": 11,
-    "success": 8,
-    "skipped": 3,
-    "failed": 0
+    "total": 14,
+    "success": 9,
+    "skipped": 2,
+    "failed": 3
   }
 }
