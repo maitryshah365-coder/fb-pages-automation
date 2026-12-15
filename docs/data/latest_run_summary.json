@@ -1,145 +1,166 @@
 {
-  "run_id": "49580261214",
-  "run_number": "1924",
-  "completed_at": "2026-12-15T16:07:47.316596+00:00",
+  "run_id": "49597388627",
+  "run_number": "1925",
+  "completed_at": "2026-12-15T17:32:47.845566+00:00",
   "runner_telemetry": {
-    "ip": "146.70.186.190",
+    "ip": "84.17.35.72",
+    "hostname": "unn-84-17-35-72.cdn77.com",
     "city": "New York City",
     "region": "New York",
     "country": "US",
-    "loc": "40.7185,-74.0025",
-    "org": "AS9009 M247 Europe SRL",
-    "postal": "10013",
+    "loc": "40.7143,-74.0060",
+    "org": "AS60068 Datacamp Limited",
+    "postal": "10004",
     "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
-      "status": "no_content",
-      "page": "page_31",
-      "drive_files_seen": 0,
-      "page_id": "1033900793135926",
-      "page_config_name": "page_31",
-      "display_name": "Cloud berry Lane"
+      "status": "success",
+      "page": "page_202",
+      "drive_file_id": "1LR6-AZDLG3qnusn006gwy-Uwu3sEGQmx",
+      "facebook_video_id": "2688432851596114",
+      "filename": "The Problem Solved Nothing #FunnyAnimals #AnimalComedy #Shorts #Reels #ViralVideo #FYP #Trending #ComedyVideo #CuteAnimals._1.mp4",
+      "post_type": "reel",
+      "page_id": "1011505752046767",
+      "page_config_name": "page_202",
+      "display_name": "Bold Mint Vibes"
     },
     {
-      "status": "failed",
-      "page": "page_32",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "984876688045322",
-      "page_config_name": "page_32",
-      "display_name": "Sunset Mint Post"
+      "status": "success",
+      "page": "page_203",
+      "drive_file_id": "15B_0eQD8hE4E7naHR2FrCfaLMWwhiNld",
+      "facebook_video_id": "1120498104337652",
+      "filename": "#剧情闪耀星 _20 #shorts.mp4",
+      "post_type": "reel",
+      "page_id": "1009495342239280",
+      "page_config_name": "page_203",
+      "display_name": "Urban Joy Collective"
     },
     {
-      "status": "failed",
-      "page": "page_33",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "928116440385651",
-      "page_config_name": "page_33",
-      "display_name": "Timeless Glimpse"
-    },
-    {
-      "status": "no_content",
-      "page": "page_34",
-      "drive_files_seen": 0,
-      "page_id": "495281633679562",
-      "page_config_name": "page_34",
-      "display_name": "The Entertainment Zone"
-    },
-    {
-      "status": "failed",
-      "page": "page_35",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "461899523680517",
-      "page_config_name": "page_35",
-      "display_name": "House Note"
-    },
-    {
-      "status": "failed",
-      "page": "page_36",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "512339515286069",
-      "page_config_name": "page_36",
-      "display_name": "Wand Wizardry Legend"
+      "status": "success",
+      "page": "page_204",
+      "drive_file_id": "1MdzGQ5jXGk6wrhdbAbJjeJG4jEjBvHy7",
+      "facebook_video_id": "1592767477242378",
+      "filename": "My Melody VS Kuromi, do you have such younger siblings？ #shorts .mp4",
+      "post_type": "reel",
+      "page_id": "988411587686197",
+      "page_config_name": "page_204",
+      "display_name": "Echo Trail Studio"
     },
     {
       "status": "no_content",
-      "page": "page_37",
+      "page": "page_205",
       "drive_files_seen": 0,
-      "page_id": "481027178422627",
-      "page_config_name": "page_37",
-      "display_name": "Potato Flamingo"
+      "page_id": "1004210909435635",
+      "page_config_name": "page_205",
+      "display_name": "Richardson  Robert"
     },
     {
-      "status": "failed",
-      "page": "page_38",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "377394845467706",
-      "page_config_name": "page_38",
-      "display_name": "Wu Tong's Family"
+      "status": "success",
+      "page": "page_206",
+      "drive_file_id": "1E-EGEBtAxVv0fA15feGiJ7-_8B8dI7Pi",
+      "facebook_video_id": "3058341727837175",
+      "filename": "奇怪了，人呢 _1.mp4",
+      "post_type": "reel",
+      "page_id": "977906555403990",
+      "page_config_name": "page_206",
+      "display_name": "Stewart  Keith"
     },
     {
-      "status": "no_content",
-      "page": "page_39",
-      "drive_files_seen": 0,
-      "page_id": "301441593063746",
-      "page_config_name": "page_39",
-      "display_name": "Prestige Authority"
+      "status": "success",
+      "page": "page_207",
+      "drive_file_id": "1_N6Ep4QHjuGBk-E88tvjqHkbBINWZQjL",
+      "facebook_video_id": "2317507835479971",
+      "filename": "Green spinach pasta dough #pasta #italianfood _1.mp4",
+      "post_type": "reel",
+      "page_id": "883354574851891",
+      "page_config_name": "page_207",
+      "display_name": "Torres  Matthew"
     },
     {
-      "status": "no_content",
-      "page": "page_40",
-      "drive_files_seen": 0,
-      "page_id": "372905129232715",
-      "page_config_name": "page_40",
-      "display_name": "Sthefany oliveira"
+      "status": "success",
+      "page": "page_208",
+      "drive_file_id": "150uFBv0ubGdUi0NVz48_pHZGu83ERLzL",
+      "facebook_video_id": "1704706134660563",
+      "filename": "玩法超丰富的魔球波波乐，真的超好玩，女儿一玩就是大半天，制作出各种丑萌丑萌的小球，特有趣 #魔球啵啵乐  #解压玩具  #益智玩具 _1.mp4",
+      "post_type": "reel",
+      "page_id": "761811347026583",
+      "page_config_name": "page_208",
+      "display_name": "price  Matthew"
     },
     {
-      "status": "no_content",
-      "page": "page_41",
-      "drive_files_seen": 0,
-      "page_id": "271543462710279",
-      "page_config_name": "page_41",
-      "display_name": "Iron Republic"
+      "status": "success",
+      "page": "page_209",
+      "drive_file_id": "1sqSE5y6ktv1wlcP8_9SQoTl-i7__E5nh",
+      "facebook_video_id": "1682548063252181",
+      "filename": "爸爸偷藏私房钱，赶紧上交给妈妈! .mp4",
+      "post_type": "reel",
+      "page_id": "415000781686090",
+      "page_config_name": "page_209",
+      "display_name": "Space House"
     },
     {
-      "status": "failed",
-      "page": "page_42",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "209182608951563",
-      "page_config_name": "page_42",
-      "display_name": "Shadow Executive"
+      "status": "success",
+      "page": "page_210",
+      "drive_file_id": "1iikhVzvwBqDi1PiqHhFuogqAJeu3YpXM",
+      "facebook_video_id": "29901841772834354",
+      "filename": "The Forbidden Artifact Has Been Opened #ForbiddenArtifact #AncientSecrets #LostTreasure #WatchTillEnd #Reveal #Shorts #ViralVideo #FYP #HiddenDiscovery #LegendaryFind..mp4",
+      "post_type": "reel",
+      "page_id": "375153609011898",
+      "page_config_name": "page_210",
+      "display_name": "Prime Authority"
     },
     {
-      "status": "no_content",
-      "page": "page_43",
-      "drive_files_seen": 0,
-      "page_id": "241688455685265",
-      "page_config_name": "page_43",
-      "display_name": "Hu1"
+      "status": "success",
+      "page": "page_211",
+      "drive_file_id": "1yyr0lhc5nRsUM4_XF2qDB1nj9tDdg-07",
+      "facebook_video_id": "1712429297178691",
+      "filename": "The Wild Chose A Different Ending Beyond Expectations #Wildlife #Nature #WildAnimals #AnimalWorld #Survival #NatureLovers #AnimalKingdom #Shorts..mp4",
+      "post_type": "reel",
+      "page_id": "372800862573826",
+      "page_config_name": "page_211",
+      "display_name": "Yourself Creative"
     },
     {
-      "status": "no_content",
-      "page": "page_44",
-      "drive_files_seen": 0,
-      "page_id": "171465126060636",
-      "page_config_name": "page_44",
-      "display_name": "Alpha Dynasty"
+      "status": "success",
+      "page": "page_212",
+      "drive_file_id": "1I73VBo_mIcUlQIW1wGdSVktUKsJ51cFk",
+      "facebook_video_id": "1748285763481736",
+      "filename": "This Knot is So Simple, So Powerful _1.mp4",
+      "post_type": "reel",
+      "page_id": "369649349554622",
+      "page_config_name": "page_212",
+      "display_name": "Promise Your"
     },
     {
-      "status": "failed",
-      "page": "page_45",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "160240527166280",
-      "page_config_name": "page_45",
-      "display_name": "Path Summer"
+      "status": "success",
+      "page": "page_213",
+      "drive_file_id": "15PT57FbdXtNMBLctxFxZ5EX--4wvMqMS",
+      "facebook_video_id": "1182839471116319",
+      "filename": "Spin the chair gets so fun 🙌✨.mp4",
+      "post_type": "reel",
+      "page_id": "351521491370127",
+      "page_config_name": "page_213",
+      "display_name": "Vault Momentum"
+    },
+    {
+      "status": "success",
+      "page": "page_214",
+      "drive_file_id": "1c4xTbGZa5-AGzpdI9hhz6FTTPjfXdGEf",
+      "facebook_video_id": "1427468019225507",
+      "filename": "The Giant Visitor Came Back #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival._1.mp4",
+      "post_type": "reel",
+      "page_id": "301772966352891",
+      "page_config_name": "page_214",
+      "display_name": "Vault Republic"
     }
   ],
   "stats": {
-    "total": 15,
-    "success": 0,
-    "skipped": 8,
-    "failed": 7
+    "total": 13,
+    "success": 12,
+    "skipped": 1,
+    "failed": 0
   }
 }
