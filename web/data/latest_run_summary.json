@@ -1,9 +1,9 @@
 {
-  "run_id": "49723697899",
-  "run_number": "1928",
-  "completed_at": "2026-12-16T05:28:17.440014+00:00",
+  "run_id": "49737261290",
+  "run_number": "1933",
+  "completed_at": "2026-12-16T07:05:45.359463+00:00",
   "runner_telemetry": {
-    "ip": "146.70.186.118",
+    "ip": "146.70.186.150",
     "city": "New York City",
     "region": "New York",
     "country": "US",
@@ -16,148 +16,149 @@
   "dry_run": false,
   "results": [
     {
-      "status": "no_content",
-      "page": "page_16",
-      "drive_files_seen": 0,
-      "page_id": "1069951959531260",
-      "page_config_name": "page_16",
-      "display_name": "Crimson Authority"
-    },
-    {
-      "status": "no_content",
-      "page": "page_17",
-      "drive_files_seen": 0,
-      "page_id": "979493165253123",
-      "page_config_name": "page_17",
-      "display_name": "Heven Made"
+      "status": "success",
+      "page": "page_188",
+      "drive_file_id": "1ZNUJQQmWtK5mfzp96XvAU3cvI8yW0Jvy",
+      "facebook_video_id": "1679893633785606",
+      "filename": "The Mini Civilization Made A Bold Move #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
+      "post_type": "reel",
+      "page_id": "1013730745151056",
+      "page_config_name": "page_188",
+      "display_name": "Lighthouse Loop"
     },
     {
       "status": "success",
-      "page": "page_18",
-      "drive_file_id": "1vX89ErDYuhXX4x8ElHX9NJF8hXRUmsv5",
-      "facebook_video_id": "2180116999258113",
-      "filename": "I Did Not Expect The Ending To Be That Good #Shorts..mp4",
+      "page": "page_189",
+      "drive_file_id": "1y-gveSUGUGEIHtTE7sT2Q73vLbTG_Dhw",
+      "facebook_video_id": "966981399684707",
+      "filename": "We all need a Dave in our life .mp4",
       "post_type": "reel",
-      "page_id": "920161364524597",
-      "page_config_name": "page_18",
-      "display_name": "Evening Wise"
+      "page_id": "954547437742008",
+      "page_config_name": "page_189",
+      "display_name": "Anderson  Aaron"
+    },
+    {
+      "status": "failed",
+      "page": "page_190",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "773180445889774",
+      "page_config_name": "page_190",
+      "display_name": "James  Jerry"
     },
     {
       "status": "no_content",
-      "page": "page_19",
+      "page": "page_191",
       "drive_files_seen": 0,
-      "page_id": "1005402935985498",
-      "page_config_name": "page_19",
-      "display_name": "Glow City Stories"
-    },
-    {
-      "status": "no_content",
-      "page": "page_20",
-      "drive_files_seen": 0,
-      "page_id": "802674512937262",
-      "page_config_name": "page_20",
-      "display_name": "Gonzales Jordan"
-    },
-    {
-      "status": "no_content",
-      "page": "page_21",
-      "drive_files_seen": 0,
-      "page_id": "765106526695498",
-      "page_config_name": "page_21",
-      "display_name": "Gonzales Bradley"
+      "page_id": "826484233883808",
+      "page_config_name": "page_191",
+      "display_name": "Martinez  Tyler"
     },
     {
       "status": "success",
-      "page": "page_22",
-      "drive_file_id": "18hhfO1r-L1rrgMdYfxua5co7oicwo__Z",
-      "facebook_video_id": "1640413737334314",
-      "filename": "saving the mini world Miniature rescue ASMR relaxing that's how God help us #miniworld #mustwatchcartoon #miniature #vir _29.mp4",
+      "page": "page_192",
+      "drive_file_id": "1lzKKbkINDJZGaIDu0bhj0TJqNRPQMax6",
+      "facebook_video_id": "2138283766873358",
+      "filename": "托马斯小火车大冒险，益智闯关，锻炼孩子手眼协调能力！ #超便宜超划算 #动手动脑 _1.mp4",
       "post_type": "reel",
-      "page_id": "568171476378321",
-      "page_config_name": "page_22",
-      "display_name": "The Showdown Hub"
+      "page_id": "852273631305168",
+      "page_config_name": "page_192",
+      "display_name": "price  John"
     },
     {
       "status": "success",
-      "page": "page_23",
-      "drive_file_id": "1XpqBLb0WkEqZl5_CF98-6CANX6EfbZ7R",
-      "facebook_video_id": "1026310276630419",
-      "filename": "When your sibling asks for food 😋 .mp4",
+      "page": "page_193",
+      "drive_file_id": "1EW3e3r1eUiLhpQtVzBnbEOELV8M2yXnB",
+      "facebook_video_id": "2355788221922083",
+      "filename": "#RuralLife #OriginalVideos #Funny #BooAbsurdVideos_.._2.mp4",
       "post_type": "reel",
-      "page_id": "454880037713018",
-      "page_config_name": "page_23",
-      "display_name": "Garden Super"
+      "page_id": "866282973229898",
+      "page_config_name": "page_193",
+      "display_name": "Peterson  Jack"
     },
     {
       "status": "success",
-      "page": "page_24",
-      "drive_file_id": "1aY48eeaBtEzX6QCuRDWv1FE_Q0J9vzYr",
-      "facebook_video_id": "1349379287789585",
-      "filename": "#Shorts #Trend #Trendingnow #Fun #Funny (455).mp4",
+      "page": "page_194",
+      "drive_file_id": "1Q2FQQiqTL62gH8lnq6GSMex2SM_r4KoL",
+      "facebook_video_id": "4114847682142187",
+      "filename": "故乡总是充满神奇的魔力，不管你走多远，离开多久，它都让你魂牵梦萦#乡愁记忆 #田园生活 #田园才是疲惫生活的解药 #身在异乡的你想家了吗 #我的乡村生活  #shorts .mp4",
       "post_type": "reel",
-      "page_id": "368653459672717",
-      "page_config_name": "page_24",
-      "display_name": "Gold encloud Studio"
+      "page_id": "754813164393077",
+      "page_config_name": "page_194",
+      "display_name": "Watson  Jacob"
     },
     {
       "status": "success",
-      "page": "page_25",
-      "drive_file_id": "1jupTroh5O3yzFs_rd4GAdp6_8NgGeZMz",
-      "facebook_video_id": "1127212126984673",
-      "filename": "Super cool giant duck sandals 😋🦆🐸 Super pretty socks 😂❤️🦶🏻 #love #viral#Shortsshorts #trendingshorts .mp4",
+      "page": "page_195",
+      "drive_file_id": "1YFdRRsFan7hpbZ_HXwal_fa1eFAFVHjF",
+      "facebook_video_id": "29596569883342400",
+      "filename": "Amazing video #Shorts #Docter #Tretmante #Spa #Health  (383).mp4",
       "post_type": "reel",
-      "page_id": "359780240556577",
-      "page_config_name": "page_25",
-      "display_name": "Gintube"
-    },
-    {
-      "status": "no_content",
-      "page": "page_26",
-      "drive_files_seen": 0,
-      "page_id": "211294825398492",
-      "page_config_name": "page_26",
-      "display_name": "Sovereign Labs"
-    },
-    {
-      "status": "no_content",
-      "page": "page_27",
-      "drive_files_seen": 0,
-      "page_id": "166448239894078",
-      "page_config_name": "page_27",
-      "display_name": "Prestige Frontier"
+      "page_id": "874862069037201",
+      "page_config_name": "page_195",
+      "display_name": "Miller  Louis"
     },
     {
       "status": "success",
-      "page": "page_28",
-      "drive_file_id": "17JqN9lfPJ17Xk2-m3pmb_C467ZeLE24A",
-      "facebook_video_id": "1938163340893161",
-      "filename": "The Secret Was More Powerful Than Expected #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal..mp4",
+      "page": "page_196",
+      "drive_file_id": "1RO_eoIVbkdMRorTtVUyRE1Ul7FC4dulK",
+      "facebook_video_id": "1831206921465007",
+      "filename": "The Hidden Architecture Is Breathtaking #MysteryBox #HiddenWorld #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #WatchTillEnd #Transformation..mp4",
       "post_type": "reel",
-      "page_id": "176892285514777",
-      "page_config_name": "page_28",
-      "display_name": "Zenith Empire"
+      "page_id": "661721827032657",
+      "page_config_name": "page_196",
+      "display_name": "Ascend Collective"
+    },
+    {
+      "status": "success",
+      "page": "page_197",
+      "drive_file_id": "1KSnjaLUSFwqUgy6nwyxfn8C7Eq4KoE2o",
+      "facebook_video_id": "1862208918247241",
+      "filename": "全红婵同款🐢小乌龟 #微缩 #体彩全民运动挑战赛 #夜光乌龟大队 .mp4",
+      "post_type": "reel",
+      "page_id": "561105803741890",
+      "page_config_name": "page_197",
+      "display_name": "Moonlit Chronicles"
+    },
+    {
+      "status": "failed",
+      "page": "page_198",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "406899832518042",
+      "page_config_name": "page_198",
+      "display_name": "Bird Beyond"
+    },
+    {
+      "status": "failed",
+      "page": "page_199",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "401091649748910",
+      "page_config_name": "page_199",
+      "display_name": "Land Butter"
     },
     {
       "status": "no_content",
-      "page": "page_29",
+      "page": "page_200",
       "drive_files_seen": 0,
-      "page_id": "199046363282913",
-      "page_config_name": "page_29",
-      "display_name": "Crown Voltage"
+      "page_id": "371083622749739",
+      "page_config_name": "page_200",
+      "display_name": "Diary Inner"
     },
     {
-      "status": "no_content",
-      "page": "page_30",
-      "drive_files_seen": 0,
-      "page_id": "169686166222750",
-      "page_config_name": "page_30",
-      "display_name": "Supreme Ledger"
+      "status": "success",
+      "page": "page_201",
+      "drive_file_id": "1Mq6zZoVc78pQG5-c_euFMLS42FW7wnW5",
+      "facebook_video_id": "1140766758866012",
+      "filename": "Eating Noodles Spicy Yummy Asmr Mukbang #shortsvideo .mp4",
+      "post_type": "reel",
+      "page_id": "147040598502477",
+      "page_config_name": "page_201",
+      "display_name": "Chuckle Corner"
     }
   ],
   "stats": {
-    "total": 15,
-    "success": 6,
-    "skipped": 9,
-    "failed": 0
+    "total": 14,
+    "success": 9,
+    "skipped": 2,
+    "failed": 3
   }
 }
