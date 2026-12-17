@@ -1,7 +1,7 @@
 {
-  "run_id": "50134463096",
-  "run_number": "2009",
-  "completed_at": "2026-12-17T19:34:31.649155+00:00",
+  "run_id": "50134474784",
+  "run_number": "2012",
+  "completed_at": "2026-12-17T19:37:19.063652+00:00",
   "runner_telemetry": {
     "ip": "146.70.186.126",
     "city": "New York City",
@@ -17,129 +17,136 @@
   "results": [
     {
       "status": "no_content",
-      "page": "page_31",
+      "page": "page_159",
       "drive_files_seen": 0,
-      "page_id": "1033900793135926",
-      "page_config_name": "page_31",
-      "display_name": "Cloud berry Lane"
+      "page_id": "907450442461718",
+      "page_config_name": "page_159",
+      "display_name": "Neon Life"
     },
     {
-      "status": "failed",
-      "page": "page_32",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "984876688045322",
-      "page_config_name": "page_32",
-      "display_name": "Sunset Mint Post"
-    },
-    {
-      "status": "failed",
-      "page": "page_33",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "928116440385651",
-      "page_config_name": "page_33",
-      "display_name": "Timeless Glimpse"
+      "status": "success",
+      "page": "page_160",
+      "drive_file_id": "14oH7GkhIbYej-61Q0JIu7B2VqTne0F5I",
+      "facebook_video_id": "4548214642065489",
+      "filename": "The Giant World Never Played Fair #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
+      "post_type": "reel",
+      "page_id": "1026390193887535",
+      "page_config_name": "page_160",
+      "display_name": "Ocean Breeze Post"
     },
     {
       "status": "no_content",
-      "page": "page_34",
+      "page": "page_161",
       "drive_files_seen": 0,
-      "page_id": "495281633679562",
-      "page_config_name": "page_34",
-      "display_name": "The Entertainment Zone"
+      "page_id": "922363730970762",
+      "page_config_name": "page_161",
+      "display_name": "Happy River Journal"
+    },
+    {
+      "status": "no_content",
+      "page": "page_162",
+      "drive_files_seen": 0,
+      "page_id": "935873802936980",
+      "page_config_name": "page_162",
+      "display_name": "Echoes of Tomorrow"
+    },
+    {
+      "status": "no_content",
+      "page": "page_163",
+      "drive_files_seen": 0,
+      "page_id": "844271675438705",
+      "page_config_name": "page_163",
+      "display_name": "Gonzales  Terry"
     },
     {
       "status": "failed",
-      "page": "page_35",
+      "page": "page_164",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 6000 (subcode: 1363130, type: OAuthException): There was a problem uploading your video file. Please try again with another file.",
+      "page_id": "863106796879644",
+      "page_config_name": "page_164",
+      "display_name": "Gonzalez  Paul"
+    },
+    {
+      "status": "no_content",
+      "page": "page_165",
+      "drive_files_seen": 0,
+      "page_id": "755804217626888",
+      "page_config_name": "page_165",
+      "display_name": "Remedies The"
+    },
+    {
+      "status": "failed",
+      "page": "page_166",
       "error": "The read operation timed out",
-      "page_id": "461899523680517",
-      "page_config_name": "page_35",
-      "display_name": "House Note"
+      "page_id": "756809930857575",
+      "page_config_name": "page_166",
+      "display_name": "Roberts  Charles"
     },
     {
-      "status": "failed",
-      "page": "page_36",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "512339515286069",
-      "page_config_name": "page_36",
-      "display_name": "Wand Wizardry Legend"
+      "status": "success",
+      "page": "page_168",
+      "drive_file_id": "15EtzhGpTQZlf_t2cLY4Vlde3obzpq4CL",
+      "facebook_video_id": "1732826461730367",
+      "filename": "Jesus welcomes child to heaven with teddy bear #jesus #heaven   #blessings #jesus #strongprayer .mp4",
+      "post_type": "reel",
+      "page_id": "623092600889709",
+      "page_config_name": "page_168",
+      "display_name": "Lively Moments"
     },
     {
-      "status": "no_content",
-      "page": "page_37",
-      "drive_files_seen": 0,
-      "page_id": "481027178422627",
-      "page_config_name": "page_37",
-      "display_name": "Potato Flamingo"
-    },
-    {
-      "status": "failed",
-      "page": "page_38",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "377394845467706",
-      "page_config_name": "page_38",
-      "display_name": "Wu Tong's Family"
-    },
-    {
-      "status": "no_content",
-      "page": "page_39",
-      "drive_files_seen": 0,
-      "page_id": "301441593063746",
-      "page_config_name": "page_39",
-      "display_name": "Prestige Authority"
+      "status": "success",
+      "page": "page_169",
+      "drive_file_id": "1iutsAgaq4ggotQIRKPAo1LTksrz7RWvz",
+      "facebook_video_id": "29714167771574236",
+      "filename": "The two sisters teasing each other is super cute 🌎🌎🍉🍉🌎🌎🍉🍉🌎🌎👨‍🌾👩‍🍳👵👶❤👵#shorts #cute #funny (212).mp4",
+      "post_type": "reel",
+      "page_id": "531842053356648",
+      "page_config_name": "page_169",
+      "display_name": "Laugh Flicks"
     },
     {
       "status": "no_content",
-      "page": "page_40",
+      "page": "page_170",
       "drive_files_seen": 0,
-      "page_id": "372905129232715",
-      "page_config_name": "page_40",
-      "display_name": "Sthefany oliveira"
+      "page_id": "625545143972469",
+      "page_config_name": "page_170",
+      "display_name": "Funny Fizz"
+    },
+    {
+      "status": "success",
+      "page": "page_171",
+      "drive_file_id": "1jxN4k8Rufp823AInf39U-2eZahpFKpWn",
+      "facebook_video_id": "1736409438002030",
+      "filename": "Guess! What color is the clay inside？ (ASMR) .mp4",
+      "post_type": "classic_video",
+      "page_id": "491073987419875",
+      "page_config_name": "page_171",
+      "display_name": "Library Other"
     },
     {
       "status": "no_content",
-      "page": "page_41",
+      "page": "page_172",
       "drive_files_seen": 0,
-      "page_id": "271543462710279",
-      "page_config_name": "page_41",
-      "display_name": "Iron Republic"
+      "page_id": "223564530849556",
+      "page_config_name": "page_172",
+      "display_name": "Empire Frequency"
     },
     {
-      "status": "failed",
-      "page": "page_42",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "209182608951563",
-      "page_config_name": "page_42",
-      "display_name": "Shadow Executive"
-    },
-    {
-      "status": "no_content",
-      "page": "page_43",
-      "drive_files_seen": 0,
-      "page_id": "241688455685265",
-      "page_config_name": "page_43",
-      "display_name": "Hu1"
-    },
-    {
-      "status": "no_content",
-      "page": "page_44",
-      "drive_files_seen": 0,
-      "page_id": "171465126060636",
-      "page_config_name": "page_44",
-      "display_name": "Alpha Dynasty"
-    },
-    {
-      "status": "failed",
-      "page": "page_45",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "160240527166280",
-      "page_config_name": "page_45",
-      "display_name": "Path Summer"
+      "status": "success",
+      "page": "page_173",
+      "drive_file_id": "1kIg8dsMPcgLfDxhU7-L5Yqz3VoIeCr3R",
+      "facebook_video_id": "3066471550364225",
+      "filename": "Surprise color gummy and chocolate candy 🍋🍏🍑🍇🌈 #gummy .mp4",
+      "post_type": "reel",
+      "page_id": "170121316193510",
+      "page_config_name": "page_173",
+      "display_name": "Empire Doctrine"
     }
   ],
   "stats": {
-    "total": 15,
-    "success": 0,
-    "skipped": 8,
-    "failed": 7
+    "total": 14,
+    "success": 5,
+    "skipped": 7,
+    "failed": 2
   }
 }
