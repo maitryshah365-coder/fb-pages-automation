@@ -73,14 +73,14 @@
       "hit_count": 4
     },
     "84.17.35.69": {
-      "flagged_at": "2026-12-08T06:15:02.648369+00:00",
+      "flagged_at": "2026-12-17T02:47:15.111978+00:00",
       "reasons": [
         "Meta Edge Block on https://m.facebook.com: Connection Error: HTTPSConnectionPool(host='www.facebook.com', port=443): Read timed out. (read timeout=6)"
       ],
       "country": "US",
       "city": "New York City",
       "org": "AS60068 Datacamp Limited",
-      "hit_count": 3
+      "hit_count": 4
     },
     "89.187.187.72": {
       "flagged_at": "2026-12-16T05:05:40.203142+00:00",
@@ -263,5 +263,5 @@
       "hit_count": 1
     }
   },
-  "updated_at": "2026-12-16T22:11:04.293748+00:00"
+  "updated_at": "2026-12-17T02:47:15.111960+00:00"
 }
