@@ -1,224 +1,145 @@
 {
-  "run_id": "50134479192",
-  "run_number": "2013",
-  "completed_at": "2026-12-17T19:32:49.999836+00:00",
+  "run_id": "50134463096",
+  "run_number": "2009",
+  "completed_at": "2026-12-17T19:34:31.649155+00:00",
   "runner_telemetry": {
-    "ip": "37.19.199.232",
-    "hostname": "unn-37-19-199-232.datapacket.com",
+    "ip": "146.70.186.126",
     "city": "New York City",
     "region": "New York",
     "country": "US",
-    "loc": "40.6205,-73.9239",
-    "org": "AS212238 Datacamp Limited",
-    "postal": "11234",
+    "loc": "40.7185,-74.0025",
+    "org": "AS9009 M247 Europe SRL",
+    "postal": "10013",
     "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
-      "status": "success",
-      "page": "page_188",
-      "drive_file_id": "1mPP-rs_OoXyE9q2PthQ7-o56vhniN6F8",
-      "facebook_video_id": "1717488150026844",
-      "filename": "The Mini Civilization Was In Danger #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
-      "post_type": "reel",
-      "page_id": "1013730745151056",
-      "page_config_name": "page_188",
-      "display_name": "Lighthouse Loop"
-    },
-    {
-      "status": "success",
-      "page": "page_189",
-      "drive_file_id": "1f1mwY16kEZvS-NU5IqISSTOEmLIvdQHO",
-      "facebook_video_id": "1051265743908508",
-      "filename": "What is your SLIDEBOARD？？？ .mp4",
-      "post_type": "reel",
-      "page_id": "954547437742008",
-      "page_config_name": "page_189",
-      "display_name": "Anderson  Aaron"
+      "status": "no_content",
+      "page": "page_31",
+      "drive_files_seen": 0,
+      "page_id": "1033900793135926",
+      "page_config_name": "page_31",
+      "display_name": "Cloud berry Lane"
     },
     {
       "status": "failed",
-      "page": "page_190",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "773180445889774",
-      "page_config_name": "page_190",
-      "display_name": "James  Jerry"
-    },
-    {
-      "status": "no_content",
-      "page": "uk6_page_2",
-      "drive_files_seen": 0,
-      "page_id": "1218007361389446",
-      "page_config_name": "uk6_page_2",
-      "display_name": "Hollow Echo"
-    },
-    {
-      "status": "success",
-      "page": "page_192",
-      "drive_file_id": "11KfImtRcmJP2NK7FEuVR9bGoF5wDN3ZI",
-      "facebook_video_id": "2078399299544413",
-      "filename": "拉布布纹身贴，每张都是不灵不灵闪的，太好看了！ #可爱纹身 #拉布布 #玩个很新的东西 .mp4",
-      "post_type": "reel",
-      "page_id": "852273631305168",
-      "page_config_name": "page_192",
-      "display_name": "price  John"
-    },
-    {
-      "status": "success",
-      "page": "page_193",
-      "drive_file_id": "1AJDk3CwLD0w4TY8Ebwc0jzf8I3H-tAfc",
-      "facebook_video_id": "2378698949622144",
-      "filename": "#Unexpected #Original #RuralLife #BooAbsurdVideo...mp4",
-      "post_type": "reel",
-      "page_id": "866282973229898",
-      "page_config_name": "page_193",
-      "display_name": "Peterson  Jack"
-    },
-    {
-      "status": "success",
-      "page": "page_194",
-      "drive_file_id": "1FiHU9v9PaeVB1QlOhRMMo47q84ur1bu6",
-      "facebook_video_id": "1178800794543252",
-      "filename": "故乡的每一寸土地，都藏着童年的欢声笑语！#乡村烟火气最抚凡人心 #田园才是疲惫生活的解药 #乡愁记忆 #乡野田间 #远离城市的喧嚣  #shorts .mp4",
-      "post_type": "reel",
-      "page_id": "754813164393077",
-      "page_config_name": "page_194",
-      "display_name": "Watson  Jacob"
-    },
-    {
-      "status": "success",
-      "page": "page_195",
-      "drive_file_id": "1QcF3k774PSTrTz1vdGMaJ_UAVxdJrRPn",
-      "facebook_video_id": "1030849230089875",
-      "filename": "Amazing video #Shorts #Docter #Tretmante #Spa #Health  (391).mp4",
-      "post_type": "classic_video",
-      "page_id": "874862069037201",
-      "page_config_name": "page_195",
-      "display_name": "Miller  Louis"
-    },
-    {
-      "status": "success",
-      "page": "page_196",
-      "drive_file_id": "1ZSkrmC-MB-J6Qkmbf1kQYWnDMNRT6SEu",
-      "facebook_video_id": "1864693437758494",
-      "filename": "The Hidden Masterpiece Finally Appeared #MysteryBox #HiddenWorld #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #WatchTillEnd #Transformation..mp4",
-      "post_type": "reel",
-      "page_id": "661721827032657",
-      "page_config_name": "page_196",
-      "display_name": "Ascend Collective"
-    },
-    {
-      "status": "success",
-      "page": "page_197",
-      "drive_file_id": "1NAnMFVhxhXuAJ-e0GP1OGjNaxPY2qpK0",
-      "facebook_video_id": "1176720961867677",
-      "filename": "发走啦，发走啦，有点舍不得，太好了就🥹 #快成长计划 #文娱百科明日之星 .mp4",
-      "post_type": "reel",
-      "page_id": "561105803741890",
-      "page_config_name": "page_197",
-      "display_name": "Moonlit Chronicles"
+      "page": "page_32",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "984876688045322",
+      "page_config_name": "page_32",
+      "display_name": "Sunset Mint Post"
     },
     {
       "status": "failed",
-      "page": "page_198",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "406899832518042",
-      "page_config_name": "page_198",
-      "display_name": "Bird Beyond"
+      "page": "page_33",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "928116440385651",
+      "page_config_name": "page_33",
+      "display_name": "Timeless Glimpse"
+    },
+    {
+      "status": "no_content",
+      "page": "page_34",
+      "drive_files_seen": 0,
+      "page_id": "495281633679562",
+      "page_config_name": "page_34",
+      "display_name": "The Entertainment Zone"
     },
     {
       "status": "failed",
-      "page": "page_199",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "401091649748910",
-      "page_config_name": "page_199",
-      "display_name": "Land Butter"
+      "page": "page_35",
+      "error": "The read operation timed out",
+      "page_id": "461899523680517",
+      "page_config_name": "page_35",
+      "display_name": "House Note"
+    },
+    {
+      "status": "failed",
+      "page": "page_36",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "512339515286069",
+      "page_config_name": "page_36",
+      "display_name": "Wand Wizardry Legend"
     },
     {
       "status": "no_content",
-      "page": "uk6_page_4",
+      "page": "page_37",
       "drive_files_seen": 0,
-      "page_id": "1260883380432217",
-      "page_config_name": "uk6_page_4",
-      "display_name": "Gentle Ruin"
+      "page_id": "481027178422627",
+      "page_config_name": "page_37",
+      "display_name": "Potato Flamingo"
     },
     {
-      "status": "success",
-      "page": "page_201",
-      "drive_file_id": "1jgDQJw6ZzCbV6XwzM7gZoocjqB4K1bUR",
-      "facebook_video_id": "1119508361122895",
-      "filename": "Meat Chicken Noodles Spicist Flavors Spicy Yummy #asmr #mukbang .mp4",
-      "post_type": "reel",
-      "page_id": "1230784326779924",
-      "page_config_name": "uk6_page_5",
-      "display_name": "Heavy Whistle"
+      "status": "failed",
+      "page": "page_38",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "377394845467706",
+      "page_config_name": "page_38",
+      "display_name": "Wu Tong's Family"
     },
     {
       "status": "no_content",
-      "page": "uk6_page_6",
+      "page": "page_39",
       "drive_files_seen": 0,
-      "page_id": "956709574200068",
-      "page_config_name": "uk6_page_6",
-      "display_name": "Echo Ridge"
+      "page_id": "301441593063746",
+      "page_config_name": "page_39",
+      "display_name": "Prestige Authority"
     },
     {
       "status": "no_content",
-      "page": "uk6_page_7",
+      "page": "page_40",
       "drive_files_seen": 0,
-      "page_id": "682815954920518",
-      "page_config_name": "uk6_page_7",
-      "display_name": "Prestige Syndicate"
+      "page_id": "372905129232715",
+      "page_config_name": "page_40",
+      "display_name": "Sthefany oliveira"
     },
     {
       "status": "no_content",
-      "page": "uk6_page_8",
+      "page": "page_41",
       "drive_files_seen": 0,
-      "page_id": "758260714032115",
-      "page_config_name": "uk6_page_8",
-      "display_name": "Power Doctrine"
+      "page_id": "271543462710279",
+      "page_config_name": "page_41",
+      "display_name": "Iron Republic"
+    },
+    {
+      "status": "failed",
+      "page": "page_42",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "209182608951563",
+      "page_config_name": "page_42",
+      "display_name": "Shadow Executive"
     },
     {
       "status": "no_content",
-      "page": "uk6_page_9",
+      "page": "page_43",
       "drive_files_seen": 0,
-      "page_id": "714841275048147",
-      "page_config_name": "uk6_page_9",
-      "display_name": "Apex Chronicle"
+      "page_id": "241688455685265",
+      "page_config_name": "page_43",
+      "display_name": "Hu1"
     },
     {
       "status": "no_content",
-      "page": "uk6_page_10",
+      "page": "page_44",
       "drive_files_seen": 0,
-      "page_id": "314172255114813",
-      "page_config_name": "uk6_page_10",
-      "display_name": "anymotion"
+      "page_id": "171465126060636",
+      "page_config_name": "page_44",
+      "display_name": "Alpha Dynasty"
     },
     {
-      "status": "success",
-      "page": "uk6_page_11",
-      "drive_file_id": "1jWyqKXJ5uDySYgykmXsDgwMHl-QhC7VP",
-      "facebook_video_id": "1492311182866840",
-      "filename": "The Rise Before The Fall Before It Disappeared #History #AncientHistory #WorldHistory #HistoricalFacts #HistoryFacts #Civilization #Educational #LearnHistory #DidYouKnow #Shorts..mp4",
-      "post_type": "reel",
-      "page_id": "234852513054858",
-      "page_config_name": "uk6_page_11",
-      "display_name": "Mai Cartoon Hoon"
-    },
-    {
-      "status": "no_content",
-      "page": "uk6_page_12",
-      "drive_files_seen": 0,
-      "page_id": "172005056007015",
-      "page_config_name": "uk6_page_12",
-      "display_name": "Cold Ash"
+      "status": "failed",
+      "page": "page_45",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "160240527166280",
+      "page_config_name": "page_45",
+      "display_name": "Path Summer"
     }
   ],
   "stats": {
-    "total": 12,
-    "success": 4,
+    "total": 15,
+    "success": 0,
     "skipped": 8,
-    "failed": 0
+    "failed": 7
   }
 }
