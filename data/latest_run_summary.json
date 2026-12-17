@@ -1,166 +1,166 @@
 {
-  "run_id": "49986657686",
-  "run_number": "1980",
-  "completed_at": "2026-12-17T06:18:43.448454+00:00",
+  "run_id": "50009074815",
+  "run_number": "1982",
+  "completed_at": "2026-12-17T08:48:01.530421+00:00",
   "runner_telemetry": {
-    "ip": "109.204.52.67",
-    "hostname": "unn-109-204-52-67.datapacket.com",
-    "city": "New York City",
-    "region": "New York",
+    "ip": "89.187.187.82",
+    "city": "Los Angeles",
+    "region": "California",
     "country": "US",
-    "loc": "40.7143,-74.0060",
-    "org": "AS212238 Datacamp Limited",
-    "postal": "10004",
-    "timezone": "America/New_York",
+    "loc": "34.0522,-118.2437",
+    "org": "AS60068 Datacamp Limited",
+    "postal": "90013",
+    "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
-      "status": "success",
-      "page": "page_202",
-      "drive_file_id": "1EQIl_t5pHj7cPJJZwQphYRC_HgRsCy09",
-      "facebook_video_id": "941047969001377",
-      "filename": "The Situation Got Personal Fast #FunnyAnimals #AnimalComedy #Shorts #Reels #ViralVideo #FYP #Trending #ComedyVideo #CuteAnimals._1.mp4",
-      "post_type": "reel",
-      "page_id": "1011505752046767",
-      "page_config_name": "page_202",
-      "display_name": "Bold Mint Vibes"
-    },
-    {
-      "status": "success",
-      "page": "page_203",
-      "drive_file_id": "1nXCPZ-MHQzDIRXvziauOX59lFsifQbpw",
-      "facebook_video_id": "3114037885603841",
-      "filename": "#剧情闪耀星 _25 #shorts.mp4",
-      "post_type": "reel",
-      "page_id": "1009495342239280",
-      "page_config_name": "page_203",
-      "display_name": "Urban Joy Collective"
-    },
-    {
-      "status": "success",
-      "page": "page_204",
-      "drive_file_id": "1bwlXDpyr-PgCJG4m5O738ApIncfoECzm",
-      "facebook_video_id": "2394332854689015",
-      "filename": "My Melody was blinded by Cinnamoroll! 😧😧😧 #shorts .mp4",
-      "post_type": "reel",
-      "page_id": "988411587686197",
-      "page_config_name": "page_204",
-      "display_name": "Echo Trail Studio"
+      "status": "no_content",
+      "page": "page_1",
+      "drive_files_seen": 0,
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
     },
     {
       "status": "no_content",
-      "page": "page_205",
+      "page": "page_2",
       "drive_files_seen": 0,
-      "page_id": "1004210909435635",
-      "page_config_name": "page_205",
-      "display_name": "Richardson  Robert"
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
+    },
+    {
+      "status": "no_content",
+      "page": "page_3",
+      "drive_files_seen": 0,
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
+    },
+    {
+      "status": "failed",
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
+    },
+    {
+      "status": "no_content",
+      "page": "page_5",
+      "drive_files_seen": 0,
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
     },
     {
       "status": "success",
-      "page": "page_206",
-      "drive_file_id": "1um_QEoK6LNUsiI4TUHVwT4tiM2JyREFZ",
-      "facebook_video_id": "2102220327096520",
-      "filename": "姑姑被我耍的团团转 .mp4",
+      "page": "page_6",
+      "drive_file_id": "1_fO3PCbHSIjPIAgbSe8jDY36NYDJD-d0",
+      "facebook_video_id": "3050039478677256",
+      "filename": "腕に付いた鍵を狙った結果ww #ネタ #shorts #クレーンゲーム #ufoキャッチャー #ゲーセン #自宅 #clawmachine #arcade .mp4",
       "post_type": "reel",
-      "page_id": "977906555403990",
-      "page_config_name": "page_206",
-      "display_name": "Stewart  Keith"
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
+    },
+    {
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
     },
     {
       "status": "success",
-      "page": "page_207",
-      "drive_file_id": "179RXkG4OLXAKKPAs4FdZUwIG8g59l4A9",
-      "facebook_video_id": "1613848870503854",
-      "filename": "Green spinach tortelloni ruvidi #pasta #ravioli .mp4",
+      "page": "page_8",
+      "drive_file_id": "1ul3pUka-rHy8Q4_MkOzB4s8QUDJIimYi",
+      "facebook_video_id": "2250425492577973",
+      "filename": "This dog Ruins the Challenge 😱😰 __1.mp4",
       "post_type": "reel",
-      "page_id": "883354574851891",
-      "page_config_name": "page_207",
-      "display_name": "Torres  Matthew"
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
     },
     {
       "status": "success",
-      "page": "page_208",
-      "drive_file_id": "1CF9x6hgvSAiHCbJpfyKMLB-8uTRqjSlz",
-      "facebook_video_id": "1870982977268131",
-      "filename": "现在的早教手机也太高级了吧，居然有折叠屏幕的，功能还特别多，孩子玩得都停不下来。 #儿童折叠屏早教  #儿童早教手机 #打开暑假的100种方式 .mp4",
+      "page": "page_9",
+      "drive_file_id": "1yAWpIoHGKANZXPrISUIxYTG0U3CjdDWy",
+      "facebook_video_id": "995609019982016",
+      "filename": "Rat trap⧸Homemade mouse traps are extremely effective #rattrap #mousetrap #animals .mp4",
+      "post_type": "reel",
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
+    },
+    {
+      "status": "success",
+      "page": "page_10",
+      "drive_file_id": "1zFLui8DbpzsWCdGE2bI8gK5vaz4nc6Bq",
+      "facebook_video_id": "1624145029396045",
+      "filename": "sweet treats with this mad dog #asmr _14.mp4",
+      "post_type": "reel",
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
+    },
+    {
+      "status": "success",
+      "page": "page_11",
+      "drive_file_id": "1PAIvWAA6PUqFNeMItujvQWzOpAJP4JSu",
+      "facebook_video_id": "1899066357950948",
+      "filename": "They love sour candy 🍭 .mp4",
+      "post_type": "reel",
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
+    },
+    {
+      "status": "success",
+      "page": "page_12",
+      "drive_file_id": "1ygN7o18rkcyyUU_ijmo6vNP6PX5OpvQy",
+      "facebook_video_id": "1173619722027924",
+      "filename": "🥰 This Baby Is Sweet Comfort #baby #cute #shorts #love .mp4",
+      "post_type": "reel",
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
+    },
+    {
+      "status": "no_content",
+      "page": "page_13",
+      "drive_files_seen": 0,
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
+    },
+    {
+      "status": "no_content",
+      "page": "page_14",
+      "drive_files_seen": 0,
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
+    },
+    {
+      "status": "success",
+      "page": "page_15",
+      "drive_file_id": "1tL-4tZDB1xW-3e2Jwtjq37-wx0V-YVMD",
+      "facebook_video_id": "1157195166942107",
+      "filename": "#快成长计划 #影画演绎未来之星 女贼哪里跑 .mp4",
       "post_type": "classic_video",
-      "page_id": "761811347026583",
-      "page_config_name": "page_208",
-      "display_name": "price  Matthew"
-    },
-    {
-      "status": "success",
-      "page": "page_209",
-      "drive_file_id": "1rkUgfjE4I6WRT2hJtw-U03lBgXVJi3rR",
-      "facebook_video_id": "1670353211800549",
-      "filename": "爸爸咋重男轻女呢，万万没想到啊！ .mp4",
-      "post_type": "reel",
-      "page_id": "415000781686090",
-      "page_config_name": "page_209",
-      "display_name": "Space House"
-    },
-    {
-      "status": "success",
-      "page": "page_210",
-      "drive_file_id": "1P3XtQZfsIC2QeS_NTFccdyPaVLhe8ldG",
-      "facebook_video_id": "1127141643646713",
-      "filename": "The Hidden Discovery Nobody Expected #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal_1..mp4",
-      "post_type": "reel",
-      "page_id": "375153609011898",
-      "page_config_name": "page_210",
-      "display_name": "Prime Authority"
-    },
-    {
-      "status": "success",
-      "page": "page_211",
-      "drive_file_id": "1fKBrSH9ajcUngWEKYOYYY1LQ4o5qP_dR",
-      "facebook_video_id": "3397677583756108",
-      "filename": "The Wild Never Follows The Rules Against All Odds #Wildlife #Nature #WildAnimals #AnimalWorld #Survival #NatureLovers #AnimalKingdom #Shorts..mp4",
-      "post_type": "reel",
-      "page_id": "372800862573826",
-      "page_config_name": "page_211",
-      "display_name": "Yourself Creative"
-    },
-    {
-      "status": "success",
-      "page": "page_212",
-      "drive_file_id": "1vS26j2pVvZ-cMsSqdlR7PJxWXtdeaa-G",
-      "facebook_video_id": "1811595486804451",
-      "filename": "This Knot is So Simple, So Powerful! _2.mp4",
-      "post_type": "reel",
-      "page_id": "369649349554622",
-      "page_config_name": "page_212",
-      "display_name": "Promise Your"
-    },
-    {
-      "status": "success",
-      "page": "page_213",
-      "drive_file_id": "1dCmVbgujAxF4N9ZZAjMQuMfAoPKEATyi",
-      "facebook_video_id": "1438918694991638",
-      "filename": "Stay till the end ♥️♥️.mp4",
-      "post_type": "reel",
-      "page_id": "351521491370127",
-      "page_config_name": "page_213",
-      "display_name": "Vault Momentum"
-    },
-    {
-      "status": "success",
-      "page": "page_214",
-      "drive_file_id": "1Y2zNdxa2nEMdIWD_Blr-zgLJV-cMT3rH",
-      "facebook_video_id": "1903372794346075",
-      "filename": "The Giant World Was Unforgiving #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
-      "post_type": "reel",
-      "page_id": "301772966352891",
-      "page_config_name": "page_214",
-      "display_name": "Vault Republic"
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
-    "total": 13,
-    "success": 12,
-    "skipped": 1,
-    "failed": 0
+    "total": 15,
+    "success": 7,
+    "skipped": 6,
+    "failed": 2
   }
 }
