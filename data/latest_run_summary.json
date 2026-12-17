@@ -1,163 +1,167 @@
 {
-  "run_id": "50111497494",
-  "run_number": "1999",
-  "completed_at": "2026-12-17T17:33:34.087151+00:00",
+  "run_id": "50110503152",
+  "run_number": "1998",
+  "completed_at": "2026-12-17T17:54:48.110853+00:00",
   "runner_telemetry": {
-    "ip": "146.70.186.174",
-    "city": "New York City",
-    "region": "New York",
+    "ip": "138.199.35.10",
+    "hostname": "unn-138-199-35-10.datapacket.com",
+    "city": "Los Angeles",
+    "region": "California",
     "country": "US",
-    "loc": "40.7185,-74.0025",
-    "org": "AS9009 M247 Europe SRL",
-    "postal": "10013",
-    "timezone": "America/New_York",
+    "loc": "34.0522,-118.2437",
+    "org": "AS212238 Datacamp Limited",
+    "postal": "90013",
+    "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
       "status": "no_content",
-      "page": "page_16",
+      "page": "page_1",
       "drive_files_seen": 0,
-      "page_id": "1069951959531260",
-      "page_config_name": "page_16",
-      "display_name": "Crimson Authority"
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
     },
     {
       "status": "no_content",
-      "page": "page_17",
+      "page": "page_2",
       "drive_files_seen": 0,
-      "page_id": "979493165253123",
-      "page_config_name": "page_17",
-      "display_name": "Heven Made"
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
+    },
+    {
+      "status": "no_content",
+      "page": "page_3",
+      "drive_files_seen": 0,
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
+    },
+    {
+      "status": "failed",
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
+    },
+    {
+      "status": "no_content",
+      "page": "page_5",
+      "drive_files_seen": 0,
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
     },
     {
       "status": "success",
-      "page": "page_18",
-      "drive_file_id": "1Ephp2juENMo05kKd3BXcekVRQQFLKGzK",
-      "facebook_video_id": "1699955734875382",
-      "filename": "I Did Not Expect This Much Charm In Seconds #Shorts..mp4",
+      "page": "page_6",
+      "drive_file_id": "140p4BzQ3PYCPzRcQAg9MzzCBVN3ywK1I",
+      "facebook_video_id": "1868691817709699",
+      "filename": "腕をずらしてガイコツを落とすww #shorts #クレーンゲーム #ufoキャッチャー #ゲーセン #clawmachine #arcade .mp4",
       "post_type": "reel",
-      "page_id": "920161364524597",
-      "page_config_name": "page_18",
-      "display_name": "Evening Wise"
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
     },
     {
-      "status": "no_content",
-      "page": "page_19",
-      "drive_files_seen": 0,
-      "page_id": "1005402935985498",
-      "page_config_name": "page_19",
-      "display_name": "Glow City Stories"
-    },
-    {
-      "status": "no_content",
-      "page": "page_20",
-      "drive_files_seen": 0,
-      "page_id": "802674512937262",
-      "page_config_name": "page_20",
-      "display_name": "Gonzales Jordan"
-    },
-    {
-      "status": "no_content",
-      "page": "page_21",
-      "drive_files_seen": 0,
-      "page_id": "765106526695498",
-      "page_config_name": "page_21",
-      "display_name": "Gonzales Bradley"
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
     },
     {
       "status": "success",
-      "page": "page_22",
-      "drive_file_id": "1Fg3qX5NdyF56YyB40lNuko0O0opLruGv",
-      "facebook_video_id": "1208370761884426",
-      "filename": "saving the mini world Miniature rescue ASMR relaxing that's how God help us #miniworld #mustwatchcartoon #miniature #vir _297.mp4",
+      "page": "page_8",
+      "drive_file_id": "1UI0uVxAJEeiS4dQwOLMnSdEJCPkr9dbh",
+      "facebook_video_id": "1025151563481666",
+      "filename": "This dog is Wild 🤣 😰 .mp4",
       "post_type": "reel",
-      "page_id": "568171476378321",
-      "page_config_name": "page_22",
-      "display_name": "The Showdown Hub"
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
     },
     {
       "status": "success",
-      "page": "page_23",
-      "drive_file_id": "1oXWuZNi4Zp6kfYZqpvsycDDEJNvMutA0",
-      "facebook_video_id": "1758968608988615",
-      "filename": "Who Took the Cookie？ 🍪 💀 .mp4",
+      "page": "page_9",
+      "drive_file_id": "1sTfxfp9hN3X79kwoX4aTyPyZ_FgVe-TY",
+      "facebook_video_id": "2406219480149568",
+      "filename": "Rat trap⧸Homemade Mouse Traps Using Plastic Balls #mouse #rattrap .mp4",
       "post_type": "reel",
-      "page_id": "454880037713018",
-      "page_config_name": "page_23",
-      "display_name": "Garden Super"
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
     },
     {
       "status": "success",
-      "page": "page_24",
-      "drive_file_id": "1mXdBG3h7D8Bn1e3-17JYSMHTfhrt2ARs",
-      "facebook_video_id": "1162790423047443",
-      "filename": "#Shorts #Trend #Trendingnow #Fun #Funny (462).mp4",
+      "page": "page_10",
+      "drive_file_id": "1sswgJN4oEBrSWS5BaPIDqFCEcZGcMP88",
+      "facebook_video_id": "1379570420841571",
+      "filename": "sweet treats with this mad dog #asmr _15.mp4",
       "post_type": "reel",
-      "page_id": "368653459672717",
-      "page_config_name": "page_24",
-      "display_name": "Gold encloud Studio"
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
     },
     {
       "status": "success",
-      "page": "page_25",
-      "drive_file_id": "10jOdGEkKieLpQVzuaZoeK6Ld3PdH47bY",
-      "facebook_video_id": "2355778375188606",
-      "filename": "Super cool toe sandals 🦵🏻🦵🏻shark sandals 🦈🐬🐋 #love #slippers #viral#Shorts .mp4",
+      "page": "page_11",
+      "drive_file_id": "16BPDosv_eXAPUbg1Xa5PgK0e8RBDgf1v",
+      "facebook_video_id": "1654153459340081",
+      "filename": "They repaid her kindness 😱🤣🤣 .mp4",
       "post_type": "reel",
-      "page_id": "359780240556577",
-      "page_config_name": "page_25",
-      "display_name": "Gintube"
-    },
-    {
-      "status": "no_content",
-      "page": "page_26",
-      "drive_files_seen": 0,
-      "page_id": "211294825398492",
-      "page_config_name": "page_26",
-      "display_name": "Sovereign Labs"
-    },
-    {
-      "status": "no_content",
-      "page": "page_27",
-      "drive_files_seen": 0,
-      "page_id": "166448239894078",
-      "page_config_name": "page_27",
-      "display_name": "Prestige Frontier"
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
     },
     {
       "status": "success",
-      "page": "page_28",
-      "drive_file_id": "1BgTzINdk6OVQYQvyKfcanHEaePeax39v",
-      "facebook_video_id": "2248888982713569",
-      "filename": "The Secret Was Waiting To Be Found #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal._1.mp4",
+      "page": "page_12",
+      "drive_file_id": "1E_XvCBpW_txzfu7hvGbFJvjGl6noEW1u",
+      "facebook_video_id": "1484676506434234",
+      "filename": "🥰 This Baby Melts Hearts #baby #cute #viral #shorts #aww .mp4",
       "post_type": "reel",
-      "page_id": "176892285514777",
-      "page_config_name": "page_28",
-      "display_name": "Zenith Empire"
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
     },
     {
       "status": "no_content",
-      "page": "page_29",
+      "page": "page_13",
       "drive_files_seen": 0,
-      "page_id": "199046363282913",
-      "page_config_name": "page_29",
-      "display_name": "Crown Voltage"
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
     },
     {
       "status": "no_content",
-      "page": "page_30",
+      "page": "page_14",
       "drive_files_seen": 0,
-      "page_id": "169686166222750",
-      "page_config_name": "page_30",
-      "display_name": "Supreme Ledger"
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
+    },
+    {
+      "status": "success",
+      "page": "page_15",
+      "drive_file_id": "1EXZH_apfarVU7jyRLLXz8kwdxjf8q6O6",
+      "facebook_video_id": "1482130077440013",
+      "filename": "#快成长计划 #影画演绎未来之星 妻子的测试上集 .mp4",
+      "post_type": "reel",
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
     "total": 15,
-    "success": 6,
-    "skipped": 9,
-    "failed": 0
+    "success": 7,
+    "skipped": 6,
+    "failed": 2
   }
 }
