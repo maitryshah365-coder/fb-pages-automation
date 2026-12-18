@@ -1,137 +1,163 @@
 {
-  "run_id": "50191609515",
-  "run_number": "1990",
-  "completed_at": "2026-12-18T00:40:05.179318+00:00",
+  "run_id": "50192430130",
+  "run_number": "2027",
+  "completed_at": "2026-12-18T00:46:04.902562+00:00",
   "runner_telemetry": {
-    "ip": "217.146.83.100",
-    "hostname": "100.83.146.217.baremetal.zare.com",
-    "city": "London",
-    "region": "England",
-    "country": "GB",
-    "loc": "51.5012,-0.0986",
-    "org": "AS25369 Hydra Communications Ltd",
-    "postal": "W1",
-    "timezone": "Europe/London",
+    "ip": "185.193.157.177",
+    "city": "Los Angeles",
+    "region": "California",
+    "country": "US",
+    "loc": "34.0614,-118.2385",
+    "org": "AS62240 Clouvider Limited",
+    "postal": "90012",
+    "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
+      "status": "no_content",
+      "page": "page_1",
+      "drive_files_seen": 0,
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
+    },
+    {
+      "status": "no_content",
+      "page": "page_2",
+      "drive_files_seen": 0,
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
+    },
+    {
+      "status": "no_content",
+      "page": "page_3",
+      "drive_files_seen": 0,
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
+    },
+    {
+      "status": "failed",
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
+    },
+    {
+      "status": "no_content",
+      "page": "page_5",
+      "drive_files_seen": 0,
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
+    },
+    {
       "status": "success",
-      "page": "uk1_page_1",
-      "drive_file_id": "1oMAvRAzNkznnIO96mpY2Fyh1LQktEP_7",
-      "facebook_video_id": "4320984894859002",
-      "filename": "The Friendliest Dragon Ever During A Normal Day #Shorts..mp4",
+      "page": "page_6",
+      "drive_file_id": "1mguRr6gzMuUrQ5D07guWIWGPnBdilwhI",
+      "facebook_video_id": "1865506924649251",
+      "filename": "自販機キャッチャーに挑戦してみたww #shorts #クレーンゲーム #ufoキャッチャー #ゲーセン #clawmachine #arcade .mp4",
       "post_type": "reel",
-      "page_id": "1275440552308410",
-      "page_config_name": "uk1_page_1",
-      "display_name": "Bitter Lullaby"
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
     },
     {
-      "status": "no_content",
-      "page": "uk1_page_2",
-      "drive_files_seen": 0,
-      "page_id": "1094091620443741",
-      "page_config_name": "uk1_page_2",
-      "display_name": "Apex Dominion"
-    },
-    {
-      "status": "no_content",
-      "page": "uk1_page_3",
-      "drive_files_seen": 0,
-      "page_id": "883030611569420",
-      "page_config_name": "uk1_page_3",
-      "display_name": "Apex Narrative"
-    },
-    {
-      "status": "no_content",
-      "page": "uk1_page_4",
-      "drive_files_seen": 0,
-      "page_id": "876743625532242",
-      "page_config_name": "uk1_page_4",
-      "display_name": "Young  Bradley"
-    },
-    {
-      "status": "no_content",
-      "page": "uk1_page_5",
-      "drive_files_seen": 0,
-      "page_id": "954228904442447",
-      "page_config_name": "uk1_page_5",
-      "display_name": "Scott  Dennis"
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
     },
     {
       "status": "success",
-      "page": "uk1_page_6",
-      "drive_file_id": "1o-SuTvB2SoqDzb9D4rAKfDX0cMDojrNA",
-      "facebook_video_id": "1406645301376061",
-      "filename": "狗：我这身份，必须来根好的！#狗子成精了 #萌宠出道计划 #狗狗的心思都写在脸上了 #萌宠成精了 #这狗怎么人模人样的 .mp4",
+      "page": "page_8",
+      "drive_file_id": "1Pp3v2mHv0rm0ltQjFYH9ijoV5SYGtNsm",
+      "facebook_video_id": "1792146455205252",
+      "filename": "This dog Ruins the Challenge 😰 __4.mp4",
       "post_type": "reel",
-      "page_id": "884416694753956",
-      "page_config_name": "uk1_page_6",
-      "display_name": "Wood  Stephen"
-    },
-    {
-      "status": "no_content",
-      "page": "uk1_page_7",
-      "drive_files_seen": 0,
-      "page_id": "766333629906067",
-      "page_config_name": "uk1_page_7",
-      "display_name": "Morgan  Donald"
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
     },
     {
       "status": "success",
-      "page": "uk1_page_8",
-      "drive_file_id": "1SZg-BY-N8l0lcJIh5XnCqkfksk2XFo0r",
-      "facebook_video_id": "30653240934276471",
-      "filename": "没有什么事是办不到的，只要你用心付出练习 #寸拳 #高手在民间 #高手在民间这才是真正的高手 .mp4",
+      "page": "page_9",
+      "drive_file_id": "11U0VZFhYZdSni6Zj44Z7LpmJhihJ4Obp",
+      "facebook_video_id": "1736155387872006",
+      "filename": "Rat trap⧸Homemade Mouse Traps Using Plastic Buckets #rattrap #mouse _1.mp4",
+      "post_type": "reel",
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
+    },
+    {
+      "status": "success",
+      "page": "page_10",
+      "drive_file_id": "1Elt18RhNA8ChmdEHPgU-hJPosvFi2khM",
+      "facebook_video_id": "1674864967453560",
+      "filename": "sweet treats with this mad dog #asmr _17.mp4",
+      "post_type": "reel",
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
+    },
+    {
+      "status": "success",
+      "page": "page_11",
+      "drive_file_id": "1yvy8gtZ67In22UVsUSdV1E7u47vM_Xiz",
+      "facebook_video_id": "1774870864431780",
+      "filename": "They Took His Candy 😂 .mp4",
+      "post_type": "reel",
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
+    },
+    {
+      "status": "no_content",
+      "page": "page_12",
+      "drive_files_seen": 0,
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
+    },
+    {
+      "status": "no_content",
+      "page": "page_13",
+      "drive_files_seen": 0,
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
+    },
+    {
+      "status": "no_content",
+      "page": "page_14",
+      "drive_files_seen": 0,
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
+    },
+    {
+      "status": "success",
+      "page": "page_15",
+      "drive_file_id": "1oVzfv_xY8SRnkQ0VlEacEFVeIVpPA4-H",
+      "facebook_video_id": "1679602453891814",
+      "filename": "#快成长计划 #影画演绎未来之星 机智求救 _2.mp4",
       "post_type": "classic_video",
-      "page_id": "838517782676673",
-      "page_config_name": "uk1_page_8",
-      "display_name": "Rogers  Albert"
-    },
-    {
-      "status": "success",
-      "page": "uk1_page_9",
-      "drive_file_id": "14GeA3nEyGrCX6ptintMFTbIjCFEAlqPd",
-      "facebook_video_id": "1801123857615486",
-      "filename": "跟着抖音在秋天的季节学树枝画，捡根树枝一学就会，家人们快点来试试吧#一学就会系列 #艺术在抖音#树枝画#跟着抖音学画画 #每日一画 #shorts .mp4",
-      "post_type": "reel",
-      "page_id": "860013240524658",
-      "page_config_name": "uk1_page_9",
-      "display_name": "Roberts  Austin"
-    },
-    {
-      "status": "success",
-      "page": "uk1_page_10",
-      "drive_file_id": "1ukIO-s6A8t8tDgb9O5cjfzpcSqjgdB1w",
-      "facebook_video_id": "1940577614056458",
-      "filename": "#Shorts #Dod #Pet #Fun #Trend (386).mp4",
-      "post_type": "reel",
-      "page_id": "802792259592614",
-      "page_config_name": "uk1_page_10",
-      "display_name": "Mitchell  Jack"
-    },
-    {
-      "status": "no_content",
-      "page": "uk1_page_11",
-      "drive_files_seen": 0,
-      "page_id": "439151942618231",
-      "page_config_name": "uk1_page_11",
-      "display_name": "Words Though"
-    },
-    {
-      "status": "no_content",
-      "page": "uk1_page_12",
-      "drive_files_seen": 0,
-      "page_id": "297665506763102",
-      "page_config_name": "uk1_page_12",
-      "display_name": "Quantum Collective"
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
-    "total": 12,
-    "success": 5,
+    "total": 15,
+    "success": 6,
     "skipped": 7,
-    "failed": 0
+    "failed": 2
   }
 }
