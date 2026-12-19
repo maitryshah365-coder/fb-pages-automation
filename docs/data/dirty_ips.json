@@ -73,7 +73,7 @@
       "hit_count": 5
     },
     "84.17.35.69": {
-      "flagged_at": "2026-12-19T17:13:43.631780+00:00",
+      "flagged_at": "2026-12-19T17:18:01.700082+00:00",
       "reasons": [
         "Meta Edge Block on https://m.facebook.com: Connection Error: HTTPSConnectionPool(host='www.facebook.com', port=443): Read timed out. (read timeout=6)"
       ],
@@ -273,5 +273,5 @@
       "hit_count": 1
     }
   },
-  "updated_at": "2026-12-19T17:13:52.449584+00:00"
+  "updated_at": "2026-12-19T17:18:01.700063+00:00"
 }
