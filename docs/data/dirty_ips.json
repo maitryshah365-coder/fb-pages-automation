@@ -73,14 +73,14 @@
       "hit_count": 5
     },
     "84.17.35.69": {
-      "flagged_at": "2026-12-18T05:07:04.017938+00:00",
+      "flagged_at": "2026-12-19T17:13:43.631780+00:00",
       "reasons": [
         "Meta Edge Block on https://m.facebook.com: Connection Error: HTTPSConnectionPool(host='www.facebook.com', port=443): Read timed out. (read timeout=6)"
       ],
       "country": "US",
       "city": "New York City",
       "org": "AS60068 Datacamp Limited",
-      "hit_count": 5
+      "hit_count": 6
     },
     "89.187.187.72": {
       "flagged_at": "2026-12-17T08:34:47.270434+00:00",
@@ -113,14 +113,14 @@
       "hit_count": 12
     },
     "138.199.40.178": {
-      "flagged_at": "2026-12-18T08:42:38.710224+00:00",
+      "flagged_at": "2026-12-19T17:13:52.449600+00:00",
       "reasons": [
         "Country Mismatch: Detected '', expected 'US'"
       ],
       "country": "US",
       "city": "New York City",
       "org": "AS60068 Datacamp Limited",
-      "hit_count": 8
+      "hit_count": 9
     },
     "84.17.35.109": {
       "flagged_at": "2026-12-19T10:30:37.226328+00:00",
@@ -273,5 +273,5 @@
       "hit_count": 1
     }
   },
-  "updated_at": "2026-12-19T16:07:46.072813+00:00"
+  "updated_at": "2026-12-19T17:13:52.449584+00:00"
 }
