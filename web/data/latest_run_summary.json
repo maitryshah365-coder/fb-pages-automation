@@ -1,145 +1,140 @@
 {
-  "run_id": "50735698117",
-  "run_number": "2191",
-  "completed_at": "2026-12-21T05:43:22.711751+00:00",
+  "run_id": "50735703467",
+  "run_number": "2193",
+  "completed_at": "2026-12-21T05:48:40.056856+00:00",
   "runner_telemetry": {
-    "ip": "194.33.45.89",
+    "ip": "138.199.40.175",
+    "hostname": "unn-138-199-40-175.datapacket.com",
     "city": "New York City",
     "region": "New York",
     "country": "US",
-    "loc": "40.7185,-74.0025",
-    "org": "AS62240 Clouvider Limited",
-    "postal": "10013",
+    "loc": "40.6784,-73.9211",
+    "org": "AS60068 Datacamp Limited",
+    "postal": "11233",
     "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
-      "status": "no_content",
-      "page": "page_31",
-      "drive_files_seen": 0,
-      "page_id": "1033900793135926",
-      "page_config_name": "page_31",
-      "display_name": "Cloud berry Lane"
-    },
-    {
-      "status": "failed",
-      "page": "page_32",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "984876688045322",
-      "page_config_name": "page_32",
-      "display_name": "Sunset Mint Post"
-    },
-    {
-      "status": "failed",
-      "page": "page_33",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "928116440385651",
-      "page_config_name": "page_33",
-      "display_name": "Timeless Glimpse"
+      "status": "success",
+      "page": "page_145",
+      "drive_file_id": "15i-LasL2tfJf2Y4uBLYZRZp8FjfffpDa",
+      "facebook_video_id": "3048385262220760",
+      "filename": "wax cracking chocolate bars ASMR ＊filled with slime＊🍫 #asmr #slime #asmrforsleep .mp4..mp4",
+      "post_type": "reel",
+      "page_id": "564341273430022",
+      "page_config_name": "page_145",
+      "display_name": "The Chill Spot"
     },
     {
       "status": "no_content",
-      "page": "page_34",
-      "drive_files_seen": 0,
-      "page_id": "495281633679562",
-      "page_config_name": "page_34",
-      "display_name": "The Entertainment Zone"
-    },
-    {
-      "status": "failed",
-      "page": "page_35",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "461899523680517",
-      "page_config_name": "page_35",
-      "display_name": "House Note"
-    },
-    {
-      "status": "failed",
-      "page": "page_36",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "512339515286069",
-      "page_config_name": "page_36",
-      "display_name": "Wand Wizardry Legend"
+      "page": "page_147",
+      "drive_files_seen": 1,
+      "page_id": "877069835495630",
+      "page_config_name": "page_147",
+      "display_name": "Stellar Vibes"
     },
     {
       "status": "no_content",
-      "page": "page_37",
-      "drive_files_seen": 0,
-      "page_id": "481027178422627",
-      "page_config_name": "page_37",
-      "display_name": "Potato Flamingo"
+      "page": "page_148",
+      "drive_files_seen": 1,
+      "page_id": "615554031639811",
+      "page_config_name": "page_148",
+      "display_name": "Sovereign Collective"
     },
     {
-      "status": "failed",
-      "page": "page_38",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "377394845467706",
-      "page_config_name": "page_38",
-      "display_name": "Wu Tong's Family"
+      "status": "success",
+      "page": "page_149",
+      "drive_file_id": "1XWPou0UNlUGjyd9WF-gZ0xceGEijr1nL",
+      "facebook_video_id": "1487482180247864",
+      "filename": "The Mystery Revealed Its Final Secret #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal_2..mp4",
+      "post_type": "reel",
+      "page_id": "1033250263200686",
+      "page_config_name": "page_149",
+      "display_name": "Silent Grove"
     },
     {
-      "status": "no_content",
-      "page": "page_39",
-      "drive_files_seen": 0,
-      "page_id": "301441593063746",
-      "page_config_name": "page_39",
-      "display_name": "Prestige Authority"
-    },
-    {
-      "status": "no_content",
-      "page": "page_40",
-      "drive_files_seen": 0,
-      "page_id": "372905129232715",
-      "page_config_name": "page_40",
-      "display_name": "Sthefany oliveira"
-    },
-    {
-      "status": "no_content",
-      "page": "page_41",
-      "drive_files_seen": 0,
-      "page_id": "271543462710279",
-      "page_config_name": "page_41",
-      "display_name": "Iron Republic"
-    },
-    {
-      "status": "failed",
-      "page": "page_42",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "209182608951563",
-      "page_config_name": "page_42",
-      "display_name": "Shadow Executive"
+      "status": "success",
+      "page": "page_150",
+      "drive_file_id": "1b8fdM2VzWbTlPevsCdOk6U_ySXrlg7p3",
+      "facebook_video_id": "1051508204664300",
+      "filename": "Pumpkin magic box! 😜✨😁❤️ .mp4",
+      "post_type": "reel",
+      "page_id": "614891248372171",
+      "page_config_name": "page_150",
+      "display_name": "Royal Vanguard"
     },
     {
       "status": "no_content",
-      "page": "page_43",
-      "drive_files_seen": 0,
-      "page_id": "241688455685265",
-      "page_config_name": "page_43",
-      "display_name": "Hu1"
+      "page": "page_151",
+      "drive_files_seen": 1,
+      "page_id": "686470024541027",
+      "page_config_name": "page_151",
+      "display_name": "Royal Frontier"
     },
     {
       "status": "no_content",
-      "page": "page_44",
+      "page": "page_152",
       "drive_files_seen": 0,
-      "page_id": "171465126060636",
-      "page_config_name": "page_44",
-      "display_name": "Alpha Dynasty"
+      "page_id": "424138757454796",
+      "page_config_name": "page_152",
+      "display_name": "Rajat Gupta"
     },
     {
-      "status": "failed",
-      "page": "page_45",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "160240527166280",
-      "page_config_name": "page_45",
-      "display_name": "Path Summer"
+      "status": "no_content",
+      "page": "page_153",
+      "drive_files_seen": 0,
+      "page_id": "976706512196056",
+      "page_config_name": "page_153",
+      "display_name": "Mouth The Hang"
+    },
+    {
+      "status": "success",
+      "page": "page_154",
+      "drive_file_id": "1OKGvNQJPp695xtC6h2ZhplLLFpafq42W",
+      "facebook_video_id": "1644910683609548",
+      "filename": "Satisfying Letter ＂J ＂ Painting for kids ✨️ .mp4",
+      "post_type": "reel",
+      "page_id": "473290599201289",
+      "page_config_name": "page_154",
+      "display_name": "Mojo Day"
+    },
+    {
+      "status": "success",
+      "page": "page_155",
+      "drive_file_id": "1O6VYA1Pl01x7iFs6nP9yMBZdy94R7j_4",
+      "facebook_video_id": "1035746548957886",
+      "filename": "🤩 Smart Appliances, Gadgets For Every Home⧸ Versatile Utensils (Inventions & Ideas) #shorts _185.mp4",
+      "post_type": "reel",
+      "page_id": "340559612467800",
+      "page_config_name": "page_155",
+      "display_name": "Fly Happy"
+    },
+    {
+      "status": "no_content",
+      "page": "page_157",
+      "drive_files_seen": 0,
+      "page_id": "502777659582958",
+      "page_config_name": "page_157",
+      "display_name": "Faro Fact"
+    },
+    {
+      "status": "success",
+      "page": "page_158",
+      "drive_file_id": "1MVZsWaxTD9fYZrK3hUc7pUP2RvwHj8ui",
+      "facebook_video_id": "1542182841146776",
+      "filename": "😝🏛️＂Mona babu hissing fantasy funny moments Mast unique' fun! ✅(NO-994)#viral #funnytoys #video .mp4",
+      "post_type": "reel",
+      "page_id": "855725930966508",
+      "page_config_name": "page_158",
+      "display_name": "Cosmic Mirage"
     }
   ],
   "stats": {
-    "total": 15,
-    "success": 0,
-    "skipped": 8,
-    "failed": 7
+    "total": 12,
+    "success": 6,
+    "skipped": 6,
+    "failed": 0
   }
 }
