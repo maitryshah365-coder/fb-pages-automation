@@ -1,206 +1,145 @@
 {
-  "run_id": "50733555480",
-  "run_number": "2188",
-  "completed_at": "2026-12-21T05:43:45.428275+00:00",
+  "run_id": "50735698117",
+  "run_number": "2191",
+  "completed_at": "2026-12-21T05:43:22.711751+00:00",
   "runner_telemetry": {
-    "ip": "109.204.52.69",
-    "hostname": "unn-109-204-52-69.datapacket.com",
+    "ip": "194.33.45.89",
     "city": "New York City",
     "region": "New York",
     "country": "US",
-    "loc": "40.7143,-74.0060",
-    "org": "AS212238 Datacamp Limited",
-    "postal": "10004",
+    "loc": "40.7185,-74.0025",
+    "org": "AS62240 Clouvider Limited",
+    "postal": "10013",
     "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
-      "status": "success",
-      "page": "page_215",
-      "drive_file_id": "13Yw3bpPxOT2fCj1GPqSzXenu8WGUg2BH",
-      "facebook_video_id": "1197486582810581",
-      "filename": "The Hidden Discovery Nobody Expected #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal_1..mp4",
-      "post_type": "reel",
-      "page_id": "996405356891083",
-      "page_config_name": "page_215",
-      "display_name": "Im notty"
+      "status": "no_content",
+      "page": "page_31",
+      "drive_files_seen": 0,
+      "page_id": "1033900793135926",
+      "page_config_name": "page_31",
+      "display_name": "Cloud berry Lane"
+    },
+    {
+      "status": "failed",
+      "page": "page_32",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "984876688045322",
+      "page_config_name": "page_32",
+      "display_name": "Sunset Mint Post"
+    },
+    {
+      "status": "failed",
+      "page": "page_33",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "928116440385651",
+      "page_config_name": "page_33",
+      "display_name": "Timeless Glimpse"
     },
     {
       "status": "no_content",
-      "page": "page_216",
+      "page": "page_34",
       "drive_files_seen": 0,
-      "page_id": "1026889467171748",
-      "page_config_name": "page_216",
-      "display_name": "Sunny Grove"
+      "page_id": "495281633679562",
+      "page_config_name": "page_34",
+      "display_name": "The Entertainment Zone"
+    },
+    {
+      "status": "failed",
+      "page": "page_35",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "461899523680517",
+      "page_config_name": "page_35",
+      "display_name": "House Note"
+    },
+    {
+      "status": "failed",
+      "page": "page_36",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "512339515286069",
+      "page_config_name": "page_36",
+      "display_name": "Wand Wizardry Legend"
     },
     {
       "status": "no_content",
-      "page": "page_217",
+      "page": "page_37",
       "drive_files_seen": 0,
-      "page_id": "1003468442850164",
-      "page_config_name": "page_217",
-      "display_name": "North Light"
+      "page_id": "481027178422627",
+      "page_config_name": "page_37",
+      "display_name": "Potato Flamingo"
     },
     {
-      "status": "success",
-      "page": "page_218",
-      "drive_file_id": "1gxCD08iYwo76Co5ZAUaUqEtSmFP_7KCh",
-      "facebook_video_id": "1189310693590613",
-      "filename": "#快手热点 穿上解放鞋爬坡都不带虚的，王灿那个坡还要比这个低一点 #王灿  #shorts.mp4",
-      "post_type": "classic_video",
-      "page_id": "952747524593552",
-      "page_config_name": "page_218",
-      "display_name": "Wild berry Wave"
-    },
-    {
-      "status": "success",
-      "page": "page_219",
-      "drive_file_id": "1N5CHPQB6gfAYsdY_qfLUjo21aozI_WLS",
-      "facebook_video_id": "1722110853258959",
-      "filename": "Is this a construction trap #AccidentWarning #WorkplaceSafety #ConstructionSite_2..mp4",
-      "post_type": "reel",
-      "page_id": "866153719912084",
-      "page_config_name": "page_219",
-      "display_name": "Hill  Alexander"
-    },
-    {
-      "status": "success",
-      "page": "page_220",
-      "drive_file_id": "1a-cRUw3aMXfN5UDqepB5sSlrS90HQPcA",
-      "facebook_video_id": "3033022080391557",
-      "filename": "#Robot #IntelligentRobot #RobotGirlfriend #BeautifulRobot #shorts #Trend #Ai (410).mp4",
-      "post_type": "reel",
-      "page_id": "788708754335042",
-      "page_config_name": "page_220",
-      "display_name": "Wilson  Carl"
-    },
-    {
-      "status": "success",
-      "page": "page_221",
-      "drive_file_id": "1p99IE_mFvNuLcPVzN0V7WW0vYTm_W2vm",
-      "facebook_video_id": "1532506755439409",
-      "filename": "#The Mysterious Charm of Bronze Bells #Ethnic Cultural Traditions and Customs #Exploring Mysterious Folk Culture #Shorts #Trend  (412).mp4",
-      "post_type": "reel",
-      "page_id": "772689822603711",
-      "page_config_name": "page_221",
-      "display_name": "Bryant  Mark"
-    },
-    {
-      "status": "success",
-      "page": "page_222",
-      "drive_file_id": "11BqXt74NV9TerwWQ254wNG9w0yohglVg",
-      "facebook_video_id": "1191957663308188",
-      "filename": "#Shorts #Funny #Fun #Games (367).mp4",
-      "post_type": "reel",
-      "page_id": "850337021495810",
-      "page_config_name": "page_222",
-      "display_name": "Jones  Jason"
-    },
-    {
-      "status": "success",
-      "page": "page_223",
-      "drive_file_id": "1qxda08pypIw3UeIJyAQcI37lGaEHaCy0",
-      "facebook_video_id": "1887026042440695",
-      "filename": "#Robot #IntelligentRobot #RobotGirlfriend #BeautifulRobot #shorts #Trend #Ai (1103).mp4",
-      "post_type": "reel",
-      "page_id": "874146345775704",
-      "page_config_name": "page_223",
-      "display_name": "Ramirez  Gary"
-    },
-    {
-      "status": "success",
-      "page": "page_224",
-      "drive_file_id": "145B7YrKzCIh5Kg4Yy4mxf-LNow8WGmYP",
-      "facebook_video_id": "2287221085336511",
-      "filename": "#Make sure to watch until the end! #PositiveEnergy #Shorts #health (403).mp4",
-      "post_type": "reel",
-      "page_id": "781224978415322",
-      "page_config_name": "page_224",
-      "display_name": "Henderson  Samuel"
-    },
-    {
-      "status": "success",
-      "page": "page_225",
-      "drive_file_id": "1XefpfGYqwSDK5tsMqXWcg3Vq6u3Kcw_3",
-      "facebook_video_id": "1855509092885605",
-      "filename": "The COOKIE king.😂#shorts #funny #chefkoudy .mp4",
-      "post_type": "reel",
-      "page_id": "847631365096505",
-      "page_config_name": "page_225",
-      "display_name": "Gray  Carl"
-    },
-    {
-      "status": "success",
-      "page": "page_226",
-      "drive_file_id": "16d7qw9aPbLMyQi1N21HoC4XTkiI19yKz",
-      "facebook_video_id": "1184268437421214",
-      "filename": "Kiwi Perfect Circle IQ ⭕️✍️ .mp4",
-      "post_type": "reel",
-      "page_id": "467050363166917",
-      "page_config_name": "page_226",
-      "display_name": "Spot The"
+      "status": "failed",
+      "page": "page_38",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "377394845467706",
+      "page_config_name": "page_38",
+      "display_name": "Wu Tong's Family"
     },
     {
       "status": "no_content",
-      "page": "page_227",
+      "page": "page_39",
       "drive_files_seen": 0,
-      "page_id": "493924997136507",
-      "page_config_name": "page_227",
-      "display_name": "Thumb News"
+      "page_id": "301441593063746",
+      "page_config_name": "page_39",
+      "display_name": "Prestige Authority"
     },
     {
       "status": "no_content",
-      "page": "page_228",
+      "page": "page_40",
       "drive_files_seen": 0,
-      "page_id": "468003289734078",
-      "page_config_name": "page_228",
-      "display_name": "Vibe Mom"
+      "page_id": "372905129232715",
+      "page_config_name": "page_40",
+      "display_name": "Sthefany oliveira"
     },
     {
       "status": "no_content",
-      "page": "page_229",
+      "page": "page_41",
       "drive_files_seen": 0,
-      "page_id": "505907795933113",
-      "page_config_name": "page_229",
-      "display_name": "Kit Love"
+      "page_id": "271543462710279",
+      "page_config_name": "page_41",
+      "display_name": "Iron Republic"
     },
     {
-      "status": "success",
-      "page": "page_230",
-      "drive_file_id": "1Sp9q_xlbrLR47d-DkzR0KcTBWEgLJrkT",
-      "facebook_video_id": "1377776851041369",
-      "filename": "The Mini Adventure Went Wrong #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
-      "post_type": "reel",
-      "page_id": "407202662477910",
-      "page_config_name": "page_230",
-      "display_name": "Crown Narrative"
-    },
-    {
-      "status": "success",
-      "page": "page_231",
-      "drive_file_id": "1U8eb4Ihm68STtsCiGeVNlWQgnzIENqCb",
-      "facebook_video_id": "1729119368841225",
-      "filename": "The Situation Needed Adult Supervision #FunnyAnimals #AnimalComedy #Shorts #Reels #ViralVideo #FYP #Trending #ComedyVideo #CuteAnimals._1.mp4",
-      "post_type": "reel",
-      "page_id": "367094609819542",
-      "page_config_name": "page_231",
-      "display_name": "Dominion House"
+      "status": "failed",
+      "page": "page_42",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "209182608951563",
+      "page_config_name": "page_42",
+      "display_name": "Shadow Executive"
     },
     {
       "status": "no_content",
-      "page": "page_232",
+      "page": "page_43",
       "drive_files_seen": 0,
-      "page_id": "346049431926024",
-      "page_config_name": "page_232",
-      "display_name": "Grain After"
+      "page_id": "241688455685265",
+      "page_config_name": "page_43",
+      "display_name": "Hu1"
+    },
+    {
+      "status": "no_content",
+      "page": "page_44",
+      "drive_files_seen": 0,
+      "page_id": "171465126060636",
+      "page_config_name": "page_44",
+      "display_name": "Alpha Dynasty"
+    },
+    {
+      "status": "failed",
+      "page": "page_45",
+      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+      "page_id": "160240527166280",
+      "page_config_name": "page_45",
+      "display_name": "Path Summer"
     }
   ],
   "stats": {
-    "total": 18,
-    "success": 12,
-    "skipped": 6,
-    "failed": 0
+    "total": 15,
+    "success": 0,
+    "skipped": 8,
+    "failed": 7
   }
 }
