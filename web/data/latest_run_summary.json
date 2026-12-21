@@ -1,145 +1,133 @@
 {
-  "run_id": "50701565407",
-  "run_number": "2180",
-  "completed_at": "2026-12-21T00:44:39.879383+00:00",
+  "run_id": "50701630933",
+  "run_number": "2080",
+  "completed_at": "2026-12-21T00:51:53.571079+00:00",
   "runner_telemetry": {
-    "ip": "194.54.144.73",
-    "city": "New York City",
-    "region": "New York",
-    "country": "US",
-    "loc": "40.7185,-74.0025",
-    "org": "AS62240 Clouvider Limited",
-    "postal": "10013",
-    "timezone": "America/New_York",
+    "ip": "212.116.231.13",
+    "city": "London",
+    "region": "England",
+    "country": "GB",
+    "loc": "51.5085,-0.1257",
+    "org": "AS209854 Cyberzone S.A.",
+    "postal": "WC2N",
+    "timezone": "Europe/London",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
       "status": "no_content",
-      "page": "page_16",
+      "page": "uk3_page_1",
       "drive_files_seen": 0,
-      "page_id": "1069951959531260",
-      "page_config_name": "page_16",
-      "display_name": "Crimson Authority"
+      "page_id": "1190983047436826",
+      "page_config_name": "uk3_page_1",
+      "display_name": "Shifting Stone"
     },
     {
       "status": "no_content",
-      "page": "page_17",
+      "page": "uk3_page_2",
       "drive_files_seen": 0,
-      "page_id": "979493165253123",
-      "page_config_name": "page_17",
-      "display_name": "Heven Made"
+      "page_id": "1224317344092240",
+      "page_config_name": "uk3_page_2",
+      "display_name": "Heavy Whistle"
     },
     {
-      "status": "failed",
-      "page": "page_18",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "920161364524597",
-      "page_config_name": "page_18",
-      "display_name": "Evening Wise"
+      "status": "success",
+      "page": "uk3_page_3",
+      "drive_file_id": "153bJmJzEmcSa3pLkaC74ROEAQTJ1kvZw",
+      "facebook_video_id": "5185114048382018",
+      "filename": "Victory Starts With Belief Against All Odds #Football #Soccer #FootballStory #FootballLife #Goal #Dream #Champions #Sports #FootballFans #Motivation #Shorts..mp4",
+      "post_type": "reel",
+      "page_id": "1185315564665369",
+      "page_config_name": "uk3_page_3",
+      "display_name": "Lost Glossary"
     },
     {
       "status": "no_content",
-      "page": "page_19",
+      "page": "uk3_page_4",
       "drive_files_seen": 0,
-      "page_id": "1005402935985498",
-      "page_config_name": "page_19",
-      "display_name": "Glow City Stories"
+      "page_id": "960349707172371",
+      "page_config_name": "uk3_page_4",
+      "display_name": "Noble Frequency"
     },
     {
       "status": "no_content",
-      "page": "page_20",
+      "page": "uk3_page_5",
       "drive_files_seen": 0,
-      "page_id": "802674512937262",
-      "page_config_name": "page_20",
-      "display_name": "Gonzales Jordan"
+      "page_id": "1063063230214331",
+      "page_config_name": "uk3_page_5",
+      "display_name": "Prime Syndicate"
     },
     {
       "status": "no_content",
-      "page": "page_21",
+      "page": "uk3_page_6",
       "drive_files_seen": 0,
-      "page_id": "765106526695498",
-      "page_config_name": "page_21",
-      "display_name": "Gonzales Bradley"
-    },
-    {
-      "status": "failed",
-      "page": "page_22",
-      "error": "Authentication/Permission error: [Classic Video Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "568171476378321",
-      "page_config_name": "page_22",
-      "display_name": "The Showdown Hub"
-    },
-    {
-      "status": "failed",
-      "page": "page_23",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "454880037713018",
-      "page_config_name": "page_23",
-      "display_name": "Garden Super"
-    },
-    {
-      "status": "failed",
-      "page": "page_24",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "368653459672717",
-      "page_config_name": "page_24",
-      "display_name": "Gold encloud Studio"
-    },
-    {
-      "status": "failed",
-      "page": "page_25",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "359780240556577",
-      "page_config_name": "page_25",
-      "display_name": "Gintube"
+      "page_id": "1063289593524919",
+      "page_config_name": "uk3_page_6",
+      "display_name": "Empire Catalyst"
     },
     {
       "status": "no_content",
-      "page": "page_26",
+      "page": "uk3_page_7",
       "drive_files_seen": 0,
-      "page_id": "211294825398492",
-      "page_config_name": "page_26",
-      "display_name": "Sovereign Labs"
+      "page_id": "938570059349598",
+      "page_config_name": "uk3_page_7",
+      "display_name": "Obsidian Theory"
+    },
+    {
+      "status": "success",
+      "page": "uk3_page_8",
+      "drive_file_id": "13BlgaB7CHJgokQl46xF9gCnjv-ZEsrK_",
+      "facebook_video_id": "1179179975025817",
+      "filename": "The Story Behind The Ancient Wonder Forever #History #AncientHistory #WorldHistory #HistoricalFacts #HistoryFacts #Civilization #Educational #LearnHistory #DidYouKnow #Shorts..mp4",
+      "post_type": "reel",
+      "page_id": "982581511610694",
+      "page_config_name": "uk3_page_8",
+      "display_name": "Nova District"
+    },
+    {
+      "status": "success",
+      "page": "uk3_page_9",
+      "drive_file_id": "1k_xNh6PmYpT2tTjPxhDJRlbZCNnFGTIr",
+      "facebook_video_id": "1539465644716510",
+      "filename": "This Changed Everything Today #Transformation #BeforeAndAfter #GlowUp #Satisfying #TransformationVideo #Amazing #Viral #Trending #Reels #Shorts..mp4",
+      "post_type": "reel",
+      "page_id": "994921357036127",
+      "page_config_name": "uk3_page_9",
+      "display_name": "New Moon Diaries"
     },
     {
       "status": "no_content",
-      "page": "page_27",
+      "page": "uk3_page_10",
       "drive_files_seen": 0,
-      "page_id": "166448239894078",
-      "page_config_name": "page_27",
-      "display_name": "Prestige Frontier"
+      "page_id": "1039102779276966",
+      "page_config_name": "uk3_page_10",
+      "display_name": "Dream Harbor"
     },
     {
-      "status": "failed",
-      "page": "page_28",
-      "error": "Authentication/Permission error: [Reels Start Phase] Graph API Error 190 (subcode: 459, type: OAuthException): You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
-      "page_id": "176892285514777",
-      "page_config_name": "page_28",
-      "display_name": "Zenith Empire"
-    },
-    {
-      "status": "no_content",
-      "page": "page_29",
-      "drive_files_seen": 0,
-      "page_id": "199046363282913",
-      "page_config_name": "page_29",
-      "display_name": "Crown Voltage"
+      "status": "success",
+      "page": "uk3_page_11",
+      "drive_file_id": "1eTfPtDpcl4G9-Sm_lmUa8JLkcjSqBfsx",
+      "facebook_video_id": "2172493420055586",
+      "filename": "The Hardest Obstacle Yet Today #Shorts..mp4",
+      "post_type": "reel",
+      "page_id": "1023389020850189",
+      "page_config_name": "uk3_page_11",
+      "display_name": "Maple Vision"
     },
     {
       "status": "no_content",
-      "page": "page_30",
+      "page": "uk3_page_12",
       "drive_files_seen": 0,
-      "page_id": "169686166222750",
-      "page_config_name": "page_30",
-      "display_name": "Supreme Ledger"
+      "page_id": "855237054348766",
+      "page_config_name": "uk3_page_12",
+      "display_name": "Perez  Steven"
     }
   ],
   "stats": {
-    "total": 15,
-    "success": 0,
-    "skipped": 9,
-    "failed": 6
+    "total": 12,
+    "success": 4,
+    "skipped": 8,
+    "failed": 0
   }
 }
