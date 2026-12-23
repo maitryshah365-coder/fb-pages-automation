@@ -1,26 +1,27 @@
 {
-  "run_id": "51415629053",
-  "run_number": "2289",
-  "completed_at": "2026-12-23T19:42:14.209110+00:00",
+  "run_id": "51421246723",
+  "run_number": "2293",
+  "completed_at": "2026-12-23T19:58:57.682419+00:00",
   "runner_telemetry": {
-    "ip": "146.70.186.140",
-    "city": "New York City",
-    "region": "New York",
+    "ip": "169.150.203.235",
+    "hostname": "unn-169-150-203-235.datapacket.com",
+    "city": "Los Angeles",
+    "region": "California",
     "country": "US",
-    "loc": "40.7185,-74.0025",
-    "org": "AS9009 M247 Europe SRL",
-    "postal": "10013",
-    "timezone": "America/New_York",
+    "loc": "34.0522,-118.2437",
+    "org": "AS212238 Datacamp Limited",
+    "postal": "90013",
+    "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
       "status": "success",
-      "page": "page_202",
-      "drive_file_id": "1PEOkFw1yHUTVpyUmgwnDU4LekgokZtwo",
-      "facebook_video_id": "1501832172088961",
-      "filename": "This Was A Bold Strategy #FunnyAnimals #AnimalComedy #Shorts #Reels #ViralVideo #FYP #Trending #ComedyVideo #CuteAnimals..mp4",
+      "page": "page_188",
+      "drive_file_id": "1Vxr5LUUHm5GhC6K-RVmDBVKDek2b-ViM",
+      "facebook_video_id": "1177168418227657",
+      "filename": "The Tiny People Were Trapped #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival._1.mp4",
       "post_type": "reel",
       "page_id": "1011505752046767",
       "page_config_name": "page_202",
@@ -28,10 +29,10 @@
     },
     {
       "status": "success",
-      "page": "page_203",
-      "drive_file_id": "1qiYo1VDnjmMJMPvB7XEeLgVwmj_XrGXr",
-      "facebook_video_id": "1851559019267650",
-      "filename": "#剧情闪耀星 对付母老虎，我有的是办法  #shorts.mp4",
+      "page": "page_189",
+      "drive_file_id": "1US1-LkkHT8I7egwoVA5J5mc3WCuVmgJP",
+      "facebook_video_id": "919499054555216",
+      "filename": "Which one is the best？ _2.mp4",
       "post_type": "reel",
       "page_id": "1009495342239280",
       "page_config_name": "page_203",
@@ -52,17 +53,77 @@
       "status": "no_content",
       "page": "page_161",
       "drive_files_seen": 0,
-      "page_id": "922363730970762",
-      "page_config_name": "page_161",
-      "display_name": "Happy River Journal"
+      "page_id": "826484233883808",
+      "page_config_name": "page_191",
+      "display_name": "Martinez  Tyler"
+    },
+    {
+      "status": "success",
+      "page": "page_192",
+      "drive_file_id": "1QFosIkNV2JZGJyFsmE5JCcJJ9kHs4Etj",
+      "facebook_video_id": "1161349346766907",
+      "filename": "换装印章来了，孩子可以根据自己的喜好尽情的创造。 #儿童玩具 #换装 #玩个很新的东西 _2.mp4",
+      "post_type": "classic_video",
+      "page_id": "852273631305168",
+      "page_config_name": "page_192",
+      "display_name": "price  John"
     },
     {
       "status": "no_content",
       "page": "page_162",
       "drive_files_seen": 0,
-      "page_id": "935873802936980",
-      "page_config_name": "page_162",
-      "display_name": "Echoes of Tomorrow"
+      "page_id": "866282973229898",
+      "page_config_name": "page_193",
+      "display_name": "Peterson  Jack"
+    },
+    {
+      "status": "success",
+      "page": "page_195",
+      "drive_file_id": "1-z3cWtQM5WjFBQW9W6-r9-2kb-kc1uA4",
+      "facebook_video_id": "2093569671358981",
+      "filename": "Amazing video #Shorts #Docter #Tretmante #Spa #Health  (416).mp4",
+      "post_type": "reel",
+      "page_id": "874862069037201",
+      "page_config_name": "page_195",
+      "display_name": "Miller  Louis"
+    },
+    {
+      "status": "success",
+      "page": "page_196",
+      "drive_file_id": "1SQh1JRj50S_-qqvyXE0jZkhINcOfFQ6X",
+      "facebook_video_id": "1159531886886686",
+      "filename": "The Hidden Truth Finally Escaped #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal..mp4",
+      "post_type": "reel",
+      "page_id": "661721827032657",
+      "page_config_name": "page_196",
+      "display_name": "Ascend Collective"
+    },
+    {
+      "status": "success",
+      "page": "page_197",
+      "drive_file_id": "1W5z4opukLxR8v60B3pSAITiSzDaMSNqP",
+      "facebook_video_id": "2457350701753484",
+      "filename": "哇～好可爱的小娃娃 #我的手心有惊喜 #手工DIY饰品配件 .mp4",
+      "post_type": "reel",
+      "page_id": "561105803741890",
+      "page_config_name": "page_197",
+      "display_name": "Moonlit Chronicles"
+    },
+    {
+      "status": "failed",
+      "page": "page_198",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "406899832518042",
+      "page_config_name": "page_198",
+      "display_name": "Bird Beyond"
+    },
+    {
+      "status": "failed",
+      "page": "page_199",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "401091649748910",
+      "page_config_name": "page_199",
+      "display_name": "Land Butter"
     },
     {
       "status": "no_content",
@@ -73,122 +134,18 @@
       "display_name": "Gonzales  Terry"
     },
     {
-      "status": "success",
-      "page": "page_207",
-      "drive_file_id": "1X9HSvVw9cQG9rsQJcvvUEIaHSFoNWTQD",
-      "facebook_video_id": "2622193621614114",
-      "filename": "Marble raviolone #pasta #ravioli _1.mp4",
-      "post_type": "reel",
-      "page_id": "863106796879644",
-      "page_config_name": "page_164",
-      "display_name": "Gonzalez  Paul"
-    },
-    {
       "status": "no_content",
-      "page": "page_165",
+      "page": "page_201",
       "drive_files_seen": 0,
-      "page_id": "755804217626888",
-      "page_config_name": "page_165",
-      "display_name": "Remedies The"
-    },
-    {
-      "status": "success",
-      "page": "page_208",
-      "drive_file_id": "1kDDyVsWw3azElmonR9lcLzlUcT6jRCTH",
-      "facebook_video_id": "1189396263464086",
-      "filename": "给孩子一套中华面粉彩泥套装吧，孩子能开心玩大半天，还能体验做美食的乐趣 #手工diy   .mp4",
-      "post_type": "reel",
-      "page_id": "761811347026583",
-      "page_config_name": "page_208",
-      "display_name": "price  Matthew"
-    },
-    {
-      "status": "success",
-      "page": "page_209",
-      "drive_file_id": "19G033DgNcv892Ncq5alD-EARPsvbQk3W",
-      "facebook_video_id": "29831779523124292",
-      "filename": "爸爸捉弄女儿反丢钱！ #funny #萌娃 #comedyfilms #comedy #搞笑 _3.mp4",
-      "post_type": "reel",
-      "page_id": "623092600889709",
-      "page_config_name": "page_168",
-      "display_name": "Lively Moments"
-    },
-    {
-      "status": "success",
-      "page": "page_210",
-      "drive_file_id": "1BH5_1qnnicN_MARkY9DuVFCoA_9OMNlw",
-      "facebook_video_id": "1214137768218300",
-      "filename": "The Hidden Treasure Was A Masterpiece #MysteryBox #HiddenWorld #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #WatchTillEnd #Transformation..mp4",
-      "post_type": "reel",
-      "page_id": "531842053356648",
-      "page_config_name": "page_169",
-      "display_name": "Laugh Flicks"
-    },
-    {
-      "status": "no_content",
-      "page": "page_170",
-      "drive_files_seen": 0,
-      "page_id": "625545143972469",
-      "page_config_name": "page_170",
-      "display_name": "Funny Fizz"
-    },
-    {
-      "status": "success",
-      "page": "page_211",
-      "drive_file_id": "15YBYm4REb59tauQuBtZndoDHgPF9PaV5",
-      "facebook_video_id": "2199501407352947",
-      "filename": "This Was Impossible To Predict In Complete Silence #Wildlife #Nature #WildAnimals #AnimalWorld #Survival #NatureLovers #AnimalKingdom #Shorts..mp4",
-      "post_type": "reel",
-      "page_id": "491073987419875",
-      "page_config_name": "page_171",
-      "display_name": "Library Other"
-    },
-    {
-      "status": "no_content",
-      "page": "page_172",
-      "drive_files_seen": 0,
-      "page_id": "223564530849556",
-      "page_config_name": "page_172",
-      "display_name": "Empire Frequency"
-    },
-    {
-      "status": "success",
-      "page": "page_212",
-      "drive_file_id": "1dSbMubX0skfzsu0D23cr16-zuou-ycjb",
-      "facebook_video_id": "1243187758220992",
-      "filename": "Very Useful Knot .mp4",
-      "post_type": "reel",
-      "page_id": "369649349554622",
-      "page_config_name": "page_212",
-      "display_name": "Promise Your"
-    },
-    {
-      "status": "success",
-      "page": "page_213",
-      "drive_file_id": "1zCk-WeuliXgQfoiArkQrujY2TYrnUvy4",
-      "facebook_video_id": "1679074340364890",
-      "filename": "The prettiest step sisters that are a little 🌶️.mp4",
-      "post_type": "reel",
-      "page_id": "351521491370127",
-      "page_config_name": "page_213",
-      "display_name": "Vault Momentum"
-    },
-    {
-      "status": "success",
-      "page": "page_214",
-      "drive_file_id": "1p8_wMzyToEBU2wtgO6WaexriIxFrhgUV",
-      "facebook_video_id": "4797790020454303",
-      "filename": "The Mini Civilization Was Not Prepared #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
-      "post_type": "reel",
-      "page_id": "301772966352891",
-      "page_config_name": "page_214",
-      "display_name": "Vault Republic"
+      "page_id": "147040598502477",
+      "page_config_name": "page_201",
+      "display_name": "Chuckle Corner"
     }
   ],
   "stats": {
-    "total": 14,
-    "success": 7,
-    "skipped": 7,
-    "failed": 0
+    "total": 13,
+    "success": 6,
+    "skipped": 4,
+    "failed": 3
   }
 }
