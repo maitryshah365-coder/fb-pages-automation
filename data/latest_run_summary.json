@@ -1,139 +1,163 @@
 {
-  "run_id": "51371324412",
-  "run_number": "2263",
-  "completed_at": "2026-12-23T15:58:14.021215+00:00",
+  "run_id": "51371315763",
+  "run_number": "2261",
+  "completed_at": "2026-12-23T15:58:52.884841+00:00",
   "runner_telemetry": {
-    "ip": "91.246.58.171",
-    "city": "New York City",
-    "region": "New York",
+    "ip": "185.193.157.161",
+    "city": "Los Angeles",
+    "region": "California",
     "country": "US",
-    "loc": "40.7185,-74.0025",
+    "loc": "34.0614,-118.2385",
     "org": "AS62240 Clouvider Limited",
-    "postal": "10013",
-    "timezone": "America/New_York",
+    "postal": "90012",
+    "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
-      "status": "success",
-      "page": "page_145",
-      "drive_file_id": "155o2NCd0V7vwzH9cwGiuan_vQTEGTg3A",
-      "facebook_video_id": "1647050486682367",
-      "filename": "wax cracking grapes ASMR ＊squishy vs. clay＊ ~1 vs. 3 layers of wax~ #asmr #squishy #asmrforsleep .mp4..mp4",
-      "post_type": "reel",
-      "page_id": "564341273430022",
-      "page_config_name": "page_145",
-      "display_name": "The Chill Spot"
-    },
-    {
       "status": "no_content",
-      "page": "page_147",
-      "drive_files_seen": 1,
-      "page_id": "877069835495630",
-      "page_config_name": "page_147",
-      "display_name": "Stellar Vibes"
-    },
-    {
-      "status": "no_content",
-      "page": "page_148",
-      "drive_files_seen": 1,
-      "page_id": "615554031639811",
-      "page_config_name": "page_148",
-      "display_name": "Sovereign Collective"
-    },
-    {
-      "status": "success",
-      "page": "page_149",
-      "drive_file_id": "1Oon00pvEbDsk2XGioKicNNrTXiuunOly",
-      "facebook_video_id": "2615075172235268",
-      "filename": "The Mystery Was Waiting To Be Discovered #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal_2..mp4",
-      "post_type": "reel",
-      "page_id": "1033250263200686",
-      "page_config_name": "page_149",
-      "display_name": "Silent Grove"
-    },
-    {
-      "status": "success",
-      "page": "page_150",
-      "drive_file_id": "1fVPJ81NSmTV53v2CWJ03G4ia1FE7Y-pY",
-      "facebook_video_id": "1169008509252860",
-      "filename": "SLIPPERS ORDER 🤣😬😜🥰 .mp4",
-      "post_type": "reel",
-      "page_id": "614891248372171",
-      "page_config_name": "page_150",
-      "display_name": "Royal Vanguard"
-    },
-    {
-      "status": "no_content",
-      "page": "page_151",
-      "drive_files_seen": 1,
-      "page_id": "686470024541027",
-      "page_config_name": "page_151",
-      "display_name": "Royal Frontier"
-    },
-    {
-      "status": "no_content",
-      "page": "page_152",
+      "page": "page_1",
       "drive_files_seen": 0,
-      "page_id": "424138757454796",
-      "page_config_name": "page_152",
-      "display_name": "Rajat Gupta"
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
     },
     {
       "status": "no_content",
-      "page": "page_153",
+      "page": "page_2",
       "drive_files_seen": 0,
-      "page_id": "976706512196056",
-      "page_config_name": "page_153",
-      "display_name": "Mouth The Hang"
-    },
-    {
-      "status": "success",
-      "page": "page_154",
-      "drive_file_id": "1uXrEwkcyuUTyx4c1He5lAYcLVl8LhYum",
-      "facebook_video_id": "1853058569231803",
-      "filename": "satisfying painting with Brush Pens  ？ .mp4",
-      "post_type": "reel",
-      "page_id": "473290599201289",
-      "page_config_name": "page_154",
-      "display_name": "Mojo Day"
-    },
-    {
-      "status": "success",
-      "page": "page_155",
-      "drive_file_id": "1O6mGpVp6QLX3brnlrxoEmriDzDaNKJxE",
-      "facebook_video_id": "1227634696269318",
-      "filename": "🤩 Smart Appliances, Gadgets For Every Home⧸ Versatile Utensils (Inventions & Ideas) #shorts _192.mp4",
-      "post_type": "reel",
-      "page_id": "340559612467800",
-      "page_config_name": "page_155",
-      "display_name": "Fly Happy"
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
     },
     {
       "status": "no_content",
-      "page": "page_157",
+      "page": "page_3",
       "drive_files_seen": 0,
-      "page_id": "502777659582958",
-      "page_config_name": "page_157",
-      "display_name": "Faro Fact"
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
+    },
+    {
+      "status": "failed",
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
+    },
+    {
+      "status": "no_content",
+      "page": "page_5",
+      "drive_files_seen": 0,
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
     },
     {
       "status": "success",
-      "page": "page_158",
-      "drive_file_id": "13Lix_wVjvZOp_PHHK6_XrXzQW46BxR_D",
-      "facebook_video_id": "2235347697083060",
-      "filename": "😱🎉 Secrets： Exploring the Magic Box Pubby Bank! ✨💰 #viral (NO-565) #shorts #yt #shortsfeed .mp4",
+      "page": "page_6",
+      "drive_file_id": "10gaae2QqudqdKqsToSabRBbcw5ZOHTwV",
+      "facebook_video_id": "1211227591875325",
+      "filename": "転がるモンスターボールを狙った結果ww #ネタ #shorts #クレーンゲーム #ufoキャッチャー #ゲーセン #自宅 #clawmachine #arcade #ポケモン #pokemon .mp4",
       "post_type": "reel",
-      "page_id": "855725930966508",
-      "page_config_name": "page_158",
-      "display_name": "Cosmic Mirage"
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
+    },
+    {
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
+    },
+    {
+      "status": "success",
+      "page": "page_8",
+      "drive_file_id": "1M5_FJKkJ3J_1yKVu6Gq5KksU0RZy34Iv",
+      "facebook_video_id": "30332983936391942",
+      "filename": "This dog Ruins the Challenge 😱😰 __3.mp4",
+      "post_type": "reel",
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
+    },
+    {
+      "status": "success",
+      "page": "page_9",
+      "drive_file_id": "1JboQtxqFz_igfGIw7gxx_a4q2DkD28fp",
+      "facebook_video_id": "1705060057735151",
+      "filename": "Rat trap⧸Make an extremely effective homemade mousetrap with a ball #rattrap #mousetrap #pets .mp4",
+      "post_type": "reel",
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
+    },
+    {
+      "status": "success",
+      "page": "page_10",
+      "drive_file_id": "1Uz3FEAI_NFqtYLbGrEDzk8pdtvoSuzKb",
+      "facebook_video_id": "1871980024130932",
+      "filename": "sweet treats with this scary snake #asmr _5.mp4",
+      "post_type": "reel",
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
+    },
+    {
+      "status": "success",
+      "page": "page_11",
+      "drive_file_id": "1QhJlExk6GicyjQy2ISAsBfk2aLIGljQ-",
+      "facebook_video_id": "1959119748586659",
+      "filename": "Who hit the ball first ？ 🥎😆 .mp4",
+      "post_type": "reel",
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
+    },
+    {
+      "status": "no_content",
+      "page": "page_12",
+      "drive_files_seen": 0,
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
+    },
+    {
+      "status": "no_content",
+      "page": "page_13",
+      "drive_files_seen": 0,
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
+    },
+    {
+      "status": "no_content",
+      "page": "page_14",
+      "drive_files_seen": 0,
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
+    },
+    {
+      "status": "success",
+      "page": "page_15",
+      "drive_file_id": "1xnZznyB0Tv31tXeCBtzYsO1hAtW7zXGu",
+      "facebook_video_id": "1824957168589372",
+      "filename": "#快成长计划 #影画演绎未来之星 霸气出手上集 .mp4",
+      "post_type": "reel",
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
-    "total": 12,
+    "total": 15,
     "success": 6,
-    "skipped": 6,
-    "failed": 0
+    "skipped": 7,
+    "failed": 2
   }
 }
