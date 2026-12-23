@@ -37,6 +37,10 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run Real-Time Meta Views & Dashboard Sync
+        env:
+          GDRIVE_SERVICE_ACCOUNT_JSON: ${{ secrets.GDRIVE_SERVICE_ACCOUNT_JSON }}
+          GDRIVE_OWNER_REFRESH_TOKEN: ${{ secrets.GDRIVE_OWNER_REFRESH_TOKEN }}
+          GDRIVE_CLIENT_SECRET_JSON: ${{ secrets.GDRIVE_CLIENT_SECRET_JSON }}
         run: |
           python scripts/sync_dashboard_data.py
 

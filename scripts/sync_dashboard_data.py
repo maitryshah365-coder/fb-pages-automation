@@ -1732,6 +1732,105 @@ def sync_data():
         futures = [executor.submit(fetch_single_page_record, p, idx, curr_telemetry, posted_by_page, runs_by_page) for idx, p in enumerate(pages, 1)]
         page_records = [f.result() for f in futures]
 
+    # LIVE Google Drive Stock Sync (100% real non-trashed, size > 0 video counts — replaces stale hardcoded base!)
+    try:
+        drive_bearer = None
+        owner_tok = os.environ.get("GDRIVE_OWNER_REFRESH_TOKEN") or (
+            open(os.path.join(BASE_DIR, "gdrive_owner.token"), encoding="utf-8").read().strip()
+            if os.path.exists(os.path.join(BASE_DIR, "gdrive_owner.token")) else None
+        )
+        owner_secret_raw = os.environ.get("GDRIVE_CLIENT_SECRET_JSON")
+        if not owner_secret_raw:
+            sp = os.path.join(BASE_DIR, "client_secret.json")
+            if os.path.exists(sp):
+                owner_secret_raw = open(sp, encoding="utf-8").read()
+        if owner_tok and owner_secret_raw:
+            try:
+                sec = json.loads(owner_secret_raw)
+                inst = sec.get("installed") or sec.get("web", sec)
+                tr = requests.post(
+                    "https://oauth2.googleapis.com/token",
+                    data={
+                        "client_id": inst["client_id"],
+                        "client_secret": inst["client_secret"],
+                        "refresh_token": owner_tok,
+                        "grant_type": "refresh_token",
+                    },
+                    timeout=15,
+                )
+                if tr.status_code == 200:
+                    drive_bearer = tr.json().get("access_token")
+            except Exception as e:
+                logger.warning(f"Drive Owner OAuth token refresh error: {e}")
+
+        if not drive_bearer:
+            sa_raw = os.environ.get("GDRIVE_SERVICE_ACCOUNT_JSON")
+            if not sa_raw and os.path.exists(os.path.join(BASE_DIR, "service_account.json")):
+                sa_raw = open(os.path.join(BASE_DIR, "service_account.json"), encoding="utf-8").read()
+            if sa_raw:
+                try:
+                    from google.oauth2 import service_account
+                    from google.auth.transport.requests import Request as GAuthRequest
+                    sa_creds = service_account.Credentials.from_service_account_info(
+                        json.loads(sa_raw), scopes=["https://www.googleapis.com/auth/drive.readonly"]
+                    )
+                    sa_creds.refresh(GAuthRequest())
+                    drive_bearer = sa_creds.token
+                except Exception as e:
+                    logger.warning(f"Drive SA token refresh error: {e}")
+
+        if drive_bearer:
+            folder_ids = sorted({
+                str(p.get("drive_folder_id") or "").strip()
+                for p in page_records
+                if p.get("drive_folder_id") and not str(p.get("drive_folder_id")).startswith("REPLACE_WITH")
+            })
+            print(f"Scanning REAL Google Drive video stock for {len(folder_ids)} unique folders...")
+
+            def _count_folder(fid):
+                q = f"'{fid}' in parents and trashed = false and mimeType contains 'video/'"
+                cnt = 0
+                page_tok = None
+                hdr = {"Authorization": f"Bearer {drive_bearer}"}
+                while True:
+                    params = {
+                        "q": q,
+                        "fields": "nextPageToken,files(id,size)",
+                        "pageSize": 1000,
+                        "supportsAllDrives": "true",
+                        "includeItemsFromAllDrives": "true",
+                    }
+                    if page_tok:
+                        params["pageToken"] = page_tok
+                    resp = requests.get("https://www.googleapis.com/drive/v3/files", headers=hdr, params=params, timeout=15)
+                    if resp.status_code != 200:
+                        return fid, None
+                    body = resp.json()
+                    for f in body.get("files", []):
+                        if int(f.get("size") or 0) > 0:
+                            cnt += 1
+                    page_tok = body.get("nextPageToken")
+                    if not page_tok:
+                        break
+                return fid, cnt
+
+            live_stock_map = {}
+            with ThreadPoolExecutor(max_workers=12) as dex:
+                for fid, cnt in dex.map(_count_folder, folder_ids):
+                    if cnt is not None:
+                        live_stock_map[fid] = cnt
+            updated_cnt = 0
+            for p in page_records:
+                fid = str(p.get("drive_folder_id") or "").strip()
+                if fid in live_stock_map:
+                    p["drive_videos_count"] = live_stock_map[fid]
+                    updated_cnt += 1
+            print(f"Live Google Drive stock synced for {updated_cnt}/{len(page_records)} pages (total real stock: {sum(p.get('drive_videos_count', 0) for p in page_records):,})")
+        else:
+            print("No Google Drive credentials available; retaining cached drive_videos_count.")
+    except Exception as e:
+        logger.warning(f"Live Google Drive stock sync skipped due to error: {e}")
+
     total_portfolio_followers = sum(p.get("followers", 0) for p in page_records)
     total_portfolio_likes = sum((p.get("total_engagement", {}).get("likes", 0) if isinstance(p.get("total_engagement"), dict) else (p.get("total_likes", 0) or 0)) for p in page_records)
     total_today_posted = sum(p.get("today_posts", 0) for p in page_records)
@@ -2008,7 +2107,8 @@ def sync_data():
             "account8_pages_count": len([p for p in page_records if "Kiya" in p.get("account", "") or p.get("account") == "USA Account 8"]),
             "account9_pages_count": len([p for p in page_records if "Prince" in p.get("account", "") or p.get("account") == "USA Account 9"]),
             "account10_pages_count": len([p for p in page_records if "Mummu" in p.get("account", "") or p.get("account") == "USA Account 10"]),
-            "active_pages_count": len(page_records),
+            "active_pages_count": active_target_pages,
+            "on_hold_pages_count": on_hold_count,
             "pending_pages_count": 0,
             "total_followers": total_portfolio_followers,
             "total_likes": total_portfolio_likes,
