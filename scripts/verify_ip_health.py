@@ -209,7 +209,14 @@ def main():
         "reasons": []
     }
 
-    # 3. Country Verification
+    # 3. Hard Block Non-VPN GitHub/Microsoft Azure Datacenter Runner IPs (AS8075)
+    org_lower = (org or "").lower()
+    if "as8075" in org_lower or "microsoft" in org_lower:
+        err = f"Blocked Datacenter/GitHub Runner IP ({ip} / {org}) — MUST use VPN IP!"
+        print(f"❌ [BLOCKED] {err}")
+        report["reasons"].append(err)
+
+    # 4. Country Verification
     if args.require_country:
         req_c = args.require_country.strip().upper()
         if country != req_c:
@@ -219,7 +226,7 @@ def main():
         else:
             print(f"✅ [PASS] Country Verified: Matches target '{req_c}'")
 
-    # 4. Meta Reputation Handshake
+    # 5. Meta Reputation Handshake
     print("⏳ Probing Meta Edge Endpoints for IP reputation...")
     meta_clean, meta_results = check_meta_reputation()
     for u, res in meta_results.items():
@@ -230,14 +237,15 @@ def main():
             print(f"❌ [DIRTY] {err}")
             report["reasons"].append(err)
 
-    # 5. DNSBL Spamhaus / Abuse Check
+    # 6. DNSBL Spamhaus / Abuse Check (HARD REJECT — triggers auto-rotation!)
     if ip != "Unknown":
         print(f"⏳ Checking DNSBL Reputation for {ip}...")
         dns_clean, dns_msg = check_dnsbl_reputation(ip)
         if dns_clean:
             print(f"✅ [PASS] Spam Blacklists: {dns_msg}")
         else:
-            print(f"⚠️ [WARN] Spam Blacklists: {dns_msg}")
+            print(f"❌ [DIRTY] Spam Blacklists: {dns_msg}")
+            report["reasons"].append(dns_msg)
 
     # Final Determination
     if not report["reasons"]:

@@ -145,8 +145,20 @@ def main():
         loc = ", ".join(filter(None, [telemetry.get("city"), telemetry.get("region"), telemetry.get("country")]))
         logger.info(f"Runner Cloud IP: {telemetry.get('ip')} | Location: {loc} | Org: {telemetry.get('org', 'Unknown')}")
 
-    # HARD FAIL-SAFE KILL-SWITCH: Enforce UK Egress if requested
+    # HARD FAIL-SAFE KILL-SWITCH: Block raw GitHub/Microsoft Azure runner IPs when VPN enforcement is active
     require_uk = args.require_uk or os.environ.get("REQUIRE_UK_IP", "").lower() in ["true", "1", "yes"]
+    require_us = args.require_us or os.environ.get("REQUIRE_US_IP", "").lower() in ["true", "1", "yes"]
+    if require_uk or require_us:
+        org_lower = str(telemetry.get("org") or "").lower()
+        if "as8075" in org_lower or "microsoft" in org_lower:
+            logger.critical("==================================================================")
+            logger.critical("🚨 HARD KILL-SWITCH ACTIVATED: RAW GITHUB/AZURE RUNNER IP DETECTED!")
+            logger.critical(f"   IP: {telemetry.get('ip')} | Org: {telemetry.get('org')}")
+            logger.critical("   ABORTING ENTIRE PIPELINE — NEVER UPLOAD FROM GITHUB RUNNER IP.")
+            logger.critical("==================================================================")
+            sys.exit(1)
+
+    # HARD FAIL-SAFE KILL-SWITCH: Enforce UK Egress if requested
     if require_uk:
         detected_country = (telemetry.get("country") or "").strip().upper()
         if detected_country not in ["GB", "UK"]:
@@ -160,7 +172,6 @@ def main():
             logger.info(f"🛡️ UK VERIFICATION CONFIRMED: Egress IP {telemetry.get('ip')} is located in United Kingdom ({telemetry.get('city')}, {detected_country}). Safe to upload!")
 
     # HARD FAIL-SAFE KILL-SWITCH: Enforce US Egress if requested
-    require_us = args.require_us or os.environ.get("REQUIRE_US_IP", "").lower() in ["true", "1", "yes"]
     if require_us:
         detected_country = (telemetry.get("country") or "").strip().upper()
         if detected_country not in ["US", "USA"]:
