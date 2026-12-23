@@ -1,17 +1,16 @@
 {
-  "run_id": "51396528701",
-  "run_number": "2268",
-  "completed_at": "2026-12-23T18:00:20.242266+00:00",
+  "run_id": "51396545797",
+  "run_number": "2272",
+  "completed_at": "2026-12-23T18:05:05.570001+00:00",
   "runner_telemetry": {
-    "ip": "138.199.35.5",
-    "hostname": "unn-138-199-35-5.datapacket.com",
-    "city": "Los Angeles",
-    "region": "California",
+    "ip": "91.246.58.171",
+    "city": "New York City",
+    "region": "New York",
     "country": "US",
-    "loc": "34.0522,-118.2437",
-    "org": "AS212238 Datacamp Limited",
-    "postal": "90013",
-    "timezone": "America/Los_Angeles",
+    "loc": "40.7185,-74.0025",
+    "org": "AS62240 Clouvider Limited",
+    "postal": "10013",
+    "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
@@ -20,145 +19,146 @@
       "status": "no_content",
       "page": "page_1",
       "drive_files_seen": 0,
-      "page_id": "988523547680750",
-      "page_config_name": "page_1",
-      "display_name": "Mix Mood"
-    },
-    {
-      "status": "no_content",
-      "page": "page_2",
-      "drive_files_seen": 0,
-      "page_id": "1040244259164767",
-      "page_config_name": "page_2",
-      "display_name": "Charmy Owen"
-    },
-    {
-      "status": "no_content",
-      "page": "page_3",
-      "drive_files_seen": 0,
-      "page_id": "965629596638624",
-      "page_config_name": "page_3",
-      "display_name": "Silent Peak Social"
-    },
-    {
-      "status": "failed",
-      "page": "page_4",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "956622247541040",
-      "page_config_name": "page_4",
-      "display_name": "Horizon Nest Daily"
-    },
-    {
-      "status": "no_content",
-      "page": "page_5",
-      "drive_files_seen": 0,
-      "page_id": "1034326643100670",
-      "page_config_name": "page_5",
-      "display_name": "Bright Flare Hub"
+      "page_id": "1022731224255296",
+      "page_config_name": "page_174",
+      "display_name": "Sovereign Media"
     },
     {
       "status": "success",
-      "page": "page_6",
-      "drive_file_id": "1e0w_LhK_-mlmyCtXX00TigaR3dS4vbp_",
-      "facebook_video_id": "1697917332011862",
-      "filename": "逃げ回るカヲル君を狙ってみたww #ネタ #shorts #クレーンゲーム #ufoキャッチャー #ゲーセン #自宅 #clawmachine #arcade .mp4",
+      "page": "page_175",
+      "drive_file_id": "1ty0Sv1LcFG7ml5LG52CxSkpuR3giTkjd",
+      "facebook_video_id": "2298539737402719",
+      "filename": "#快成长计划 #影画演绎未来之星 __13 #shorts.mp4",
       "post_type": "reel",
-      "page_id": "924636817403215",
-      "page_config_name": "page_6",
-      "display_name": "LuxeEpic Frames"
-    },
-    {
-      "status": "failed",
-      "page": "page_7",
-      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "795016603693140",
-      "page_config_name": "page_7",
-      "display_name": "Lopez Edward"
+      "page_id": "989439317583958",
+      "page_config_name": "page_175",
+      "display_name": "Urban Vibe Sphere"
     },
     {
       "status": "success",
-      "page": "page_8",
-      "drive_file_id": "1dnoFAuYr9eWLBy37f_egW6gxk1r32e5d",
-      "facebook_video_id": "1637580564358411",
-      "filename": "This Eating Challange Gone Wrong _Cat .mp4",
+      "page": "page_176",
+      "drive_file_id": "1ejCMyULjupl52hIoJ1WTAF0sQWfDVNUN",
+      "facebook_video_id": "2178096262796978",
+      "filename": "Doll Play Set Toys😵🐧🦫Satisfying Unboxing & Review🎧 .mp4",
       "post_type": "reel",
-      "page_id": "637367679454577",
-      "page_config_name": "page_8",
-      "display_name": "Crown Empire"
+      "page_id": "1045331775320210",
+      "page_config_name": "page_176",
+      "display_name": "Ross  Billy"
     },
     {
       "status": "success",
-      "page": "page_9",
-      "drive_file_id": "1O4--HHNmD4YZKa9kK1jsxlEM5jScDRz4",
-      "facebook_video_id": "1177348041940759",
-      "filename": "Rat trap⧸make mouse trap super easy 2025 #rattrap #mousetrap .mp4",
+      "page": "page_177",
+      "drive_file_id": "1qFiq8_kProTSrHK9RlpM8GzC2UqayH_G",
+      "facebook_video_id": "1695885755279136",
+      "filename": "ASMR Unboxing Cocomelon Satisfying With Mimi Toys Videos Nezha #asmr _9.mp4",
       "post_type": "reel",
-      "page_id": "640019675857269",
-      "page_config_name": "page_9",
-      "display_name": "Crafty Champions"
+      "page_id": "923764204162384",
+      "page_config_name": "page_177",
+      "display_name": "Walker  Andrew"
     },
     {
       "status": "success",
-      "page": "page_10",
-      "drive_file_id": "1IcrYPNI-k-m3PykZtfLajaKpiW9UC6id",
-      "facebook_video_id": "1732135008253915",
-      "filename": "sweet treats with this scary snake #asmr _6.mp4",
-      "post_type": "reel",
-      "page_id": "626061003919674",
-      "page_config_name": "page_10",
-      "display_name": "Fun Life"
-    },
-    {
-      "status": "success",
-      "page": "page_11",
-      "drive_file_id": "1Gs-bQtxo-69a3zA1NplTFb-Ek8IX05Gb",
-      "facebook_video_id": "29688731814128207",
-      "filename": "Who started it？ 🎾 .mp4",
-      "post_type": "reel",
-      "page_id": "528360240361556",
-      "page_config_name": "page_11",
-      "display_name": "Dominion Authority"
-    },
-    {
-      "status": "no_content",
-      "page": "page_12",
-      "drive_files_seen": 0,
-      "page_id": "503358542855153",
-      "page_config_name": "page_12",
-      "display_name": "Family Fancy"
-    },
-    {
-      "status": "no_content",
-      "page": "page_13",
-      "drive_files_seen": 0,
-      "page_id": "500794979779192",
-      "page_config_name": "page_13",
-      "display_name": "Me Text"
-    },
-    {
-      "status": "no_content",
-      "page": "page_14",
-      "drive_files_seen": 0,
-      "page_id": "468230386376818",
-      "page_config_name": "page_14",
-      "display_name": "Bot Mask"
-    },
-    {
-      "status": "success",
-      "page": "page_15",
-      "drive_file_id": "11zvwTXn2wQj8J390L_Z0oFH5aKG5lIS8",
-      "facebook_video_id": "1479008757201994",
-      "filename": "#重男轻女 #双标 #扶弟魔 哪有娘家找女婿要钱的道理 .mp4",
+      "page": "page_178",
+      "drive_file_id": "1urEZsO1z44ybOBSKP-L0LBhB0v0Z7h3p",
+      "facebook_video_id": "1491951095736311",
+      "filename": "#SpreadPositiveEnergy #CerebralPalpitation #MyHeartache #shorts #Trend #life #Sad (423).mp4",
       "post_type": "classic_video",
-      "page_id": "106309715659174",
-      "page_config_name": "page_15",
-      "display_name": "Fresh Hive Network"
+      "page_id": "819893267879957",
+      "page_config_name": "page_178",
+      "display_name": "Williams  Joe"
+    },
+    {
+      "status": "success",
+      "page": "page_179",
+      "drive_file_id": "1QAWaKqIeRcCQBtXaf2V-yMS-OyaS2lgJ",
+      "facebook_video_id": "1747206667075781",
+      "filename": "Segredo da Professora ✋🔤 Escreva b e d na sua MÃO! .mp4",
+      "post_type": "reel",
+      "page_id": "872599675931336",
+      "page_config_name": "page_179",
+      "display_name": "Parker  Noah"
+    },
+    {
+      "status": "no_content",
+      "page": "page_180",
+      "drive_files_seen": 0,
+      "page_id": "736206856254000",
+      "page_config_name": "page_180",
+      "display_name": "Royal Authority"
+    },
+    {
+      "status": "success",
+      "page": "page_181",
+      "drive_file_id": "1SVH5HeQ3B_RB0N3DiVdb_USfSFeBvRly",
+      "facebook_video_id": "1202298515597063",
+      "filename": "This Escalated Beautifully #FunnyAnimals #AnimalComedy #Shorts #Reels #ViralVideo #FYP #Trending #ComedyVideo #CuteAnimals..mp4",
+      "post_type": "reel",
+      "page_id": "694992067031965",
+      "page_config_name": "page_181",
+      "display_name": "Platinum Vanguard"
+    },
+    {
+      "status": "success",
+      "page": "page_182",
+      "drive_file_id": "1-xW1VPLFKPU2ueExC5OS-w2HchVEuWFH",
+      "facebook_video_id": "3694085557430941",
+      "filename": "二狗子来胖丫小卖部要退过期的辣条 #童年小卖部  #童年  #搞笑  .mp4",
+      "post_type": "reel",
+      "page_id": "428718320335997",
+      "page_config_name": "page_182",
+      "display_name": "Pixelated Paradox"
+    },
+    {
+      "status": "failed",
+      "page": "page_183",
+      "error": "Bad Request: [Reels Start Phase] Graph API Error 368 (subcode: 1404112, type: OAuthException): For security reasons, your account has limited access to the site for a few days. If you have any questions, please contact our Help Center.",
+      "page_id": "463244156877686",
+      "page_config_name": "page_183",
+      "display_name": "Me Green"
+    },
+    {
+      "status": "success",
+      "page": "page_184",
+      "drive_file_id": "1ovRZp_7jCnha_KgtQhAJCoORF00YyxJV",
+      "facebook_video_id": "4246053772191327",
+      "filename": "Mini Salad🥗😋 #mini #miniature #doll #dolls #dollhouse #shortsviral #trending .mp4",
+      "post_type": "reel",
+      "page_id": "361270960407623",
+      "page_config_name": "page_184",
+      "display_name": "Matter Happy"
+    },
+    {
+      "status": "success",
+      "page": "page_185",
+      "drive_file_id": "18Trw6Mc-LsQSSz80Z9uRcUvfouxswmQ1",
+      "facebook_video_id": "2266711880910788",
+      "filename": "Wow Amazing shorts rope knots⧸#rope #tying #viral 👍👌 .mp4",
+      "post_type": "reel",
+      "page_id": "355240441000799",
+      "page_config_name": "page_185",
+      "display_name": "Craft Life"
+    },
+    {
+      "status": "no_content",
+      "page": "page_186",
+      "drive_files_seen": 0,
+      "page_id": "323858564138203",
+      "page_config_name": "page_186",
+      "display_name": "Dragon Holy"
+    },
+    {
+      "status": "no_content",
+      "page": "page_187",
+      "drive_files_seen": 0,
+      "page_id": "208790838981955",
+      "page_config_name": "page_187",
+      "display_name": "U Tutor"
     }
   ],
   "stats": {
-    "total": 15,
-    "success": 6,
-    "skipped": 7,
-    "failed": 2
+    "total": 14,
+    "success": 9,
+    "skipped": 4,
+    "failed": 1
   }
 }
