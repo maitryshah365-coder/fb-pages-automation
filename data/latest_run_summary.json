@@ -1,17 +1,16 @@
 {
-  "run_id": "51403024015",
-  "run_number": "2134",
-  "completed_at": "2026-12-23T18:30:05.356964+00:00",
+  "run_id": "51402986280",
+  "run_number": "2276",
+  "completed_at": "2026-12-23T18:30:24.258956+00:00",
   "runner_telemetry": {
-    "ip": "154.47.24.67",
-    "hostname": "unn-154-47-24-67.datapacket.com",
-    "city": "London",
-    "region": "England",
-    "country": "GB",
-    "loc": "51.5085,-0.1257",
-    "org": "AS212238 Datacamp Limited",
-    "postal": "WC2N",
-    "timezone": "Europe/London",
+    "ip": "185.193.157.179",
+    "city": "Los Angeles",
+    "region": "California",
+    "country": "US",
+    "loc": "34.0614,-118.2385",
+    "org": "AS62240 Clouvider Limited",
+    "postal": "90012",
+    "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
@@ -20,115 +19,145 @@
       "status": "no_content",
       "page": "uk3_page_1",
       "drive_files_seen": 0,
-      "page_id": "1190983047436826",
-      "page_config_name": "uk3_page_1",
-      "display_name": "Shifting Stone"
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
     },
     {
       "status": "no_content",
-      "page": "uk3_page_2",
+      "page": "page_2",
       "drive_files_seen": 0,
-      "page_id": "1224317344092240",
-      "page_config_name": "uk3_page_2",
-      "display_name": "Heavy Whistle"
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
+    },
+    {
+      "status": "no_content",
+      "page": "page_3",
+      "drive_files_seen": 0,
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
+    },
+    {
+      "status": "failed",
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
+    },
+    {
+      "status": "no_content",
+      "page": "page_5",
+      "drive_files_seen": 0,
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
     },
     {
       "status": "success",
-      "page": "uk3_page_3",
-      "drive_file_id": "1ssy93Lr9kdqL5QLk5hfqSx-o6v0JXoKX",
-      "facebook_video_id": "1538523778167720",
-      "filename": "Victory Starts With Belief Like Never Before #Football #Soccer #FootballStory #FootballLife #Goal #Dream #Champions #Sports #FootballFans #Motivation #Shorts..mp4",
+      "page": "page_6",
+      "drive_file_id": "1apZ9E4RPRkzK9oqSCkEAMbHJ5uXxG08d",
+      "facebook_video_id": "2249648156434783",
+      "filename": "逃げ回るネズミを捕まえて景品をゲットしてみたww #ネタ #shorts #クレーンゲーム #ufoキャッチャー #ゲーセン #自宅 #clawmachine #arcade #iphone .mp4",
       "post_type": "reel",
-      "page_id": "1185315564665369",
-      "page_config_name": "uk3_page_3",
-      "display_name": "Lost Glossary"
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
     },
     {
-      "status": "no_content",
-      "page": "uk3_page_4",
-      "drive_files_seen": 0,
-      "page_id": "960349707172371",
-      "page_config_name": "uk3_page_4",
-      "display_name": "Noble Frequency"
-    },
-    {
-      "status": "no_content",
-      "page": "uk3_page_5",
-      "drive_files_seen": 0,
-      "page_id": "1063063230214331",
-      "page_config_name": "uk3_page_5",
-      "display_name": "Prime Syndicate"
-    },
-    {
-      "status": "no_content",
-      "page": "uk3_page_6",
-      "drive_files_seen": 0,
-      "page_id": "1063289593524919",
-      "page_config_name": "uk3_page_6",
-      "display_name": "Empire Catalyst"
-    },
-    {
-      "status": "no_content",
-      "page": "uk3_page_7",
-      "drive_files_seen": 0,
-      "page_id": "938570059349598",
-      "page_config_name": "uk3_page_7",
-      "display_name": "Obsidian Theory"
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
     },
     {
       "status": "success",
-      "page": "uk3_page_8",
-      "drive_file_id": "1Vm07_29xNnq6nOAmS9GaSZkjNaLT1ecJ",
-      "facebook_video_id": "1145797248272360",
-      "filename": "The Story History Almost Forgot Forever #History #AncientHistory #WorldHistory #HistoricalFacts #HistoryFacts #Civilization #Educational #LearnHistory #DidYouKnow #Shorts..mp4",
+      "page": "page_8",
+      "drive_file_id": "1EpYw4Xanpro8OI7CqRFtysagOgiv5Oa3",
+      "facebook_video_id": "1118919587869103",
+      "filename": "This Dog Was Too Hungry 😳.mp4",
       "post_type": "reel",
-      "page_id": "982581511610694",
-      "page_config_name": "uk3_page_8",
-      "display_name": "Nova District"
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
     },
     {
       "status": "success",
-      "page": "uk3_page_9",
-      "drive_file_id": "1X6XThTjFj96e7uDKlEfr2Y-VR64dq255",
-      "facebook_video_id": "3897779680379091",
-      "filename": "This Evolution Was Unreal In The Most Satisfying Way #Transformation #BeforeAndAfter #GlowUp #Satisfying #TransformationVideo #Amazing #Viral #Trending #Reels #Shorts..mp4",
+      "page": "page_9",
+      "drive_file_id": "1sMp7ssOFyUjxutc5iv3CAfmdzwhFNdlC",
+      "facebook_video_id": "1199988612580087",
+      "filename": "Rat trap⧸make the world's best mousetrap #rattrap #mousetrap .mp4",
       "post_type": "reel",
-      "page_id": "994921357036127",
-      "page_config_name": "uk3_page_9",
-      "display_name": "New Moon Diaries"
-    },
-    {
-      "status": "no_content",
-      "page": "uk3_page_10",
-      "drive_files_seen": 0,
-      "page_id": "1039102779276966",
-      "page_config_name": "uk3_page_10",
-      "display_name": "Dream Harbor"
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
     },
     {
       "status": "success",
-      "page": "uk3_page_11",
-      "drive_file_id": "1VF52GTRIleiFghCkvlA1D8yZGhH2JuPx",
-      "facebook_video_id": "2229647277898153",
-      "filename": "The Hardest Obstacle Yet Without A Second Chance #Shorts..mp4",
+      "page": "page_10",
+      "drive_file_id": "1ThiGl2Pm27xK87JDojIVwjEmdfnxTrto",
+      "facebook_video_id": "1212801638086187",
+      "filename": "sweet treats with this scary snake #asmr _8.mp4",
       "post_type": "reel",
-      "page_id": "1023389020850189",
-      "page_config_name": "uk3_page_11",
-      "display_name": "Maple Vision"
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
+    },
+    {
+      "status": "success",
+      "page": "page_11",
+      "drive_file_id": "1GAkCEURESVv41rnSv5AVwE5NV4awWJMc",
+      "facebook_video_id": "2223219105254489",
+      "filename": "Who started throwing the Labubu？ 👶🏻❤️ .mp4",
+      "post_type": "reel",
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
     },
     {
       "status": "no_content",
-      "page": "uk3_page_12",
+      "page": "page_12",
       "drive_files_seen": 0,
-      "page_id": "855237054348766",
-      "page_config_name": "uk3_page_12",
-      "display_name": "Perez  Steven"
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
+    },
+    {
+      "status": "no_content",
+      "page": "page_13",
+      "drive_files_seen": 0,
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
+    },
+    {
+      "status": "no_content",
+      "page": "page_14",
+      "drive_files_seen": 0,
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
+    },
+    {
+      "status": "success",
+      "page": "page_15",
+      "drive_file_id": "1d9B5DSRql1cuE1I_Wt0QGzbdLfB6s8Eb",
+      "facebook_video_id": "1163375996518591",
+      "filename": "上集 _1.mp4",
+      "post_type": "reel",
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
-    "total": 12,
-    "success": 4,
-    "skipped": 8,
-    "failed": 0
+    "total": 15,
+    "success": 6,
+    "skipped": 7,
+    "failed": 2
   }
 }
