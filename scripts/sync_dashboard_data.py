@@ -242,7 +242,6 @@ FLEET_USA_09_IDS = [
     "1009495342239280",  # Urban Joy Collective
     "988411587686197",   # Echo Trail Studio
     "1004210909435635",  # Richardson Robert
-    "977906555403990",   # Stewart Keith
     "883354574851891",   # Torres Matthew
     "761811347026583",   # price Matthew
     "415000781686090",   # Space House
@@ -281,7 +280,6 @@ FLEET_USA_08_IDS = [
     "826484233883808",   # Martinez Tyler
     "852273631305168",   # price John
     "866282973229898",   # Peterson Jack
-    "754813164393077",   # Watson Jacob
     "874862069037201",   # Miller Louis
     "661721827032657",   # Ascend Collective
     "561105803741890",   # Moonlit Chronicles
@@ -327,6 +325,11 @@ def get_pages_list():
     ]
 
     all_found_by_id = {}
+
+    # Permanently exclude removed pages so cached JSON never resurrects them
+    REMOVED_PAGE_IDS = {"754813164393077", "977906555403990"}
+    for rid in REMOVED_PAGE_IDS:
+        all_found_by_id.pop(rid, None)
 
     for acc in account_configs:
         fpath = acc["file"]
@@ -432,7 +435,7 @@ def get_pages_list():
             merged_p["token_status"] = "active" if bool(tok) else "expired"
             final_pages.append(merged_p)
 
-    return final_pages
+    return [p for p in final_pages if str(p.get("id")) not in REMOVED_PAGE_IDS]
 
 
 def get_current_telemetry():
