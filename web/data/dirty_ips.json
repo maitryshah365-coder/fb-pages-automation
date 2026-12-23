@@ -1,7 +1,7 @@
 {
   "dirty_ips": {
     "185.44.77.63": {
-      "flagged_at": "2026-10-12T21:52:04.333164+00:00",
+      "flagged_at": "2026-12-18T23:56:20.090064+00:00",
       "reasons": [
         "Meta Edge Block on https://graph.facebook.com: Connection Error: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=6)",
         "Meta Edge Block on https://m.facebook.com: Connection Error: HTTPSConnectionPool(host='www.facebook.com', port=443): Read timed out. (read timeout=6)"
@@ -9,7 +9,7 @@
       "country": "GB",
       "city": "London",
       "org": "AS25369 Hydra Communications Ltd",
-      "hit_count": 2
+      "hit_count": 5
     },
     "43.225.189.115": {
       "flagged_at": "2026-10-10T19:14:10.121910+00:00",
@@ -20,7 +20,278 @@
       "city": "Unknown",
       "org": "Unknown",
       "hit_count": 1
+    },
+    "178.239.172.114": {
+      "flagged_at": "2026-11-03T21:34:06.994184+00:00",
+      "reasons": [
+        "Meta Edge Block on https://graph.facebook.com: HTTP 403 Blocked"
+      ],
+      "country": "GB",
+      "city": "London",
+      "org": "AS25369 Hydra Communications Ltd",
+      "hit_count": 2
+    },
+    "103.138.124.44": {
+      "flagged_at": "2026-11-25T18:13:24.431878+00:00",
+      "reasons": [
+        "Meta Edge Block on https://graph.facebook.com: Connection Error: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=6)",
+        "Meta Edge Block on https://m.facebook.com: Connection Error: HTTPSConnectionPool(host='m.facebook.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='m.facebook.com', port=443): Failed to resolve 'm.facebook.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      ],
+      "country": "GB",
+      "city": "Manchester",
+      "org": "AS203020 HostRoyale Technologies Pvt Ltd",
+      "hit_count": 6
+    },
+    "109.204.52.82": {
+      "flagged_at": "2026-12-20T00:55:32.339591+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS212238 Datacamp Limited",
+      "hit_count": 15
+    },
+    "149.50.209.215": {
+      "flagged_at": "2026-12-17T23:52:34.948491+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'GB'"
+      ],
+      "country": "GB",
+      "city": "London",
+      "org": "AS212238 Datacamp Limited",
+      "hit_count": 3
+    },
+    "138.199.40.185": {
+      "flagged_at": "2026-12-23T11:58:00.946464+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS60068 Datacamp Limited",
+      "hit_count": 6
+    },
+    "84.17.35.69": {
+      "flagged_at": "2026-12-22T03:37:00.864889+00:00",
+      "reasons": [
+        "Meta Edge Block on https://m.facebook.com: Connection Error: HTTPSConnectionPool(host='www.facebook.com', port=443): Read timed out. (read timeout=6)"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS60068 Datacamp Limited",
+      "hit_count": 9
+    },
+    "89.187.187.72": {
+      "flagged_at": "2026-12-22T18:05:48.797874+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "Los Angeles",
+      "org": "AS60068 Datacamp Limited",
+      "hit_count": 5
+    },
+    "146.70.186.134": {
+      "flagged_at": "2026-12-19T02:50:08.253758+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS9009 M247 Europe SRL",
+      "hit_count": 13
+    },
+    "138.199.40.183": {
+      "flagged_at": "2026-12-21T21:45:47.779145+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS60068 Datacamp Limited",
+      "hit_count": 13
+    },
+    "138.199.40.178": {
+      "flagged_at": "2026-12-23T03:24:51.113315+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS60068 Datacamp Limited",
+      "hit_count": 10
+    },
+    "84.17.35.109": {
+      "flagged_at": "2026-12-22T11:36:12.826854+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS60068 Datacamp Limited",
+      "hit_count": 13
+    },
+    "146.70.186.166": {
+      "flagged_at": "2026-12-18T19:09:46.200416+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS9009 M247 Europe SRL",
+      "hit_count": 8
+    },
+    "149.102.252.46": {
+      "flagged_at": "2026-12-20T01:35:17.437759+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS212238 Datacamp Limited",
+      "hit_count": 10
+    },
+    "37.19.199.244": {
+      "flagged_at": "2026-12-19T16:07:46.072833+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS212238 Datacamp Limited",
+      "hit_count": 12
+    },
+    "84.17.35.74": {
+      "flagged_at": "2026-12-19T05:17:50.051418+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS60068 Datacamp Limited",
+      "hit_count": 5
+    },
+    "212.116.231.26": {
+      "flagged_at": "2026-12-18T14:42:18.080696+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'GB'"
+      ],
+      "country": "GB",
+      "city": "London",
+      "org": "AS209854 Cyberzone S.A.",
+      "hit_count": 6
+    },
+    "89.187.178.93": {
+      "flagged_at": "2026-12-21T09:54:22.111647+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS60068 Datacamp Limited",
+      "hit_count": 4
+    },
+    "146.70.186.132": {
+      "flagged_at": "2026-12-23T10:51:50.287716+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS9009 M247 Europe SRL",
+      "hit_count": 14
+    },
+    "37.19.199.224": {
+      "flagged_at": "2026-12-23T15:41:53.244144+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS212238 Datacamp Limited",
+      "hit_count": 10
+    },
+    "194.33.45.99": {
+      "flagged_at": "2026-12-23T09:58:43.918732+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS62240 Clouvider Limited",
+      "hit_count": 9
+    },
+    "84.17.35.114": {
+      "flagged_at": "2026-12-21T05:42:00.855841+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS60068 Datacamp Limited",
+      "hit_count": 4
+    },
+    "146.70.186.156": {
+      "flagged_at": "2026-12-20T17:33:56.235465+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS9009 M247 Europe SRL",
+      "hit_count": 10
+    },
+    "138.199.40.163": {
+      "flagged_at": "2026-12-16T21:49:16.834215+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS60068 Datacamp Limited",
+      "hit_count": 4
+    },
+    "138.199.31.233": {
+      "flagged_at": "2026-12-13T23:51:10.210321+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'GB'"
+      ],
+      "country": "",
+      "city": "Unknown",
+      "org": "Unknown",
+      "hit_count": 1
+    },
+    "149.102.252.48": {
+      "flagged_at": "2026-12-23T03:25:00.173748+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "US",
+      "city": "New York City",
+      "org": "AS212238 Datacamp Limited",
+      "hit_count": 2
+    },
+    "91.246.58.137": {
+      "flagged_at": "2026-12-21T21:45:38.607250+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "",
+      "city": "Unknown",
+      "org": "Unknown",
+      "hit_count": 1
+    },
+    "84.17.35.82": {
+      "flagged_at": "2026-12-22T19:45:19.946751+00:00",
+      "reasons": [
+        "Country Mismatch: Detected '', expected 'US'"
+      ],
+      "country": "",
+      "city": "Unknown",
+      "org": "Unknown",
+      "hit_count": 1
     }
   },
-  "updated_at": "2026-10-12T21:52:04.333147+00:00"
+  "updated_at": "2026-12-23T15:41:53.244126+00:00"
 }
