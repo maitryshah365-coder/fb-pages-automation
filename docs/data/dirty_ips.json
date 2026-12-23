@@ -73,14 +73,14 @@
       "hit_count": 7
     },
     "84.17.35.69": {
-      "flagged_at": "2026-12-22T03:37:00.864889+00:00",
+      "flagged_at": "2026-12-23T19:22:05.316909+00:00",
       "reasons": [
         "Meta Edge Block on https://m.facebook.com: Connection Error: HTTPSConnectionPool(host='www.facebook.com', port=443): Read timed out. (read timeout=6)"
       ],
       "country": "US",
       "city": "New York City",
       "org": "AS60068 Datacamp Limited",
-      "hit_count": 9
+      "hit_count": 10
     },
     "89.187.187.72": {
       "flagged_at": "2026-12-22T18:05:48.797874+00:00",
@@ -332,16 +332,16 @@
       "org": "AS212238 Datacamp Limited",
       "hit_count": 1
     },
-    "138.199.29.163": {
-      "flagged_at": "2026-12-23T19:24:18.643666+00:00",
+    "194.33.45.121": {
+      "flagged_at": "2026-12-23T19:21:56.215577+00:00",
       "reasons": [
         "Flagged in DNSBL: zen.spamhaus.org"
       ],
-      "country": "GB",
-      "city": "London",
-      "org": "AS212238 Datacamp Limited",
+      "country": "US",
+      "city": "New York City",
+      "org": "AS62240 Clouvider Limited",
       "hit_count": 1
     }
   },
-  "updated_at": "2026-12-23T19:24:18.643647+00:00"
+  "updated_at": "2026-12-23T19:22:05.316890+00:00"
 }
