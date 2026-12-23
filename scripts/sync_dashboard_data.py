@@ -2058,8 +2058,99 @@ def sync_data():
 
     on_hold_count = len([p for p in page_records if p.get("on_hold")])
     active_target_pages = len([p for p in page_records if not p.get("on_hold")])
+    total_real_stock = sum(p.get("drive_videos_count", 0) for p in page_records)
+
+    # --- SELF-AUDIT & AUTO-CHANGELOG ENGINE (Diff vs Previous Sync Snapshot) ---
+    prev_snapshot_path = os.path.join(BASE_DIR, "docs", "data", "pages_data.json")
+    prev_audit_log_path = os.path.join(BASE_DIR, "docs", "data", "sync_audit_log.json")
+    prev_pf = {}
+    prev_empty_ids = set()
+    prev_bad_tok_ids = set()
+    if os.path.exists(prev_snapshot_path):
+        try:
+            with open(prev_snapshot_path, "r", encoding="utf-8") as fp_prev:
+                old_doc = json.load(fp_prev)
+                prev_pf = old_doc.get("portfolio", {}) or {}
+                for op in old_doc.get("pages", []):
+                    if op.get("on_hold"):
+                        continue
+                    opid = str(op.get("id"))
+                    if (op.get("drive_videos_count") or 0) == 0:
+                        prev_empty_ids.add(opid)
+                    if op.get("token_status") in ("expired", "checkpoint"):
+                        prev_bad_tok_ids.add(opid)
+        except Exception as e:
+            logger.warning(f"Previous snapshot read skipped for audit diff: {e}")
+
+    now_utc_audit = datetime.now(timezone.utc)
+    synced_iso = now_utc_audit.isoformat()
+    active_records = [p for p in page_records if not p.get("on_hold")]
+    empty_drive_pages = [
+        {"id": str(p.get("id")), "name": p.get("name"), "account": p.get("account")}
+        for p in active_records if (p.get("drive_videos_count") or 0) == 0
+    ]
+    token_issues = [
+        {"id": str(p.get("id")), "name": p.get("name"), "account": p.get("account"), "status": p.get("token_status")}
+        for p in active_records if p.get("token_status") in ("expired", "checkpoint")
+    ]
+    cur_empty_ids = {x["id"] for x in empty_drive_pages}
+    cur_bad_tok_ids = {x["id"] for x in token_issues}
+    name_by_id = {str(p.get("id")): p.get("name") for p in active_records}
+    stale_24h_count = 0
+    for p in active_records:
+        lu = str(p.get("last_upload") or "")
+        if not lu:
+            stale_24h_count += 1
+            continue
+        try:
+            dt_lu = datetime.fromisoformat(lu.replace("Z", "+00:00").replace("+0000", "+00:00"))
+            if dt_lu.tzinfo is None:
+                dt_lu = dt_lu.replace(tzinfo=timezone.utc)
+            if (now_utc_audit - dt_lu).total_seconds() > 86400:
+                stale_24h_count += 1
+        except Exception:
+            stale_24h_count += 1
+
+    audit_entry = {
+        "synced_at": synced_iso,
+        "trigger": "github_actions" if os.environ.get("GITHUB_ACTIONS") == "true" else "local",
+        "drive_live_scanned": bool('live_stock_map' in locals() and live_stock_map),
+        "totals": {
+            "active_pages": active_target_pages,
+            "on_hold_pages": on_hold_count,
+            "views": total_views,
+            "followers": total_portfolio_followers,
+            "likes": total_portfolio_likes,
+            "drive_stock": total_real_stock,
+            "uploaded_today": total_today_posted,
+        },
+        "deltas": {
+            "views": total_views - int(prev_pf.get("total_views", total_views) or total_views),
+            "followers": total_portfolio_followers - int(prev_pf.get("total_followers", total_portfolio_followers) or total_portfolio_followers),
+            "likes": total_portfolio_likes - int(prev_pf.get("total_likes", total_portfolio_likes) or total_portfolio_likes),
+            "drive_stock": total_real_stock - int(prev_pf.get("total_stock_videos", total_real_stock) or total_real_stock),
+        },
+        "alerts": {
+            "empty_drive_count": len(empty_drive_pages),
+            "token_issue_count": len(token_issues),
+            "stale_24h_count": stale_24h_count,
+            "newly_empty": [name_by_id.get(i, i) for i in sorted(cur_empty_ids - prev_empty_ids)][:20],
+            "refilled": [name_by_id.get(i, i) for i in sorted(prev_empty_ids - cur_empty_ids)][:20],
+            "newly_broken_tokens": [name_by_id.get(i, i) for i in sorted(cur_bad_tok_ids - prev_bad_tok_ids)][:20],
+            "recovered_tokens": [name_by_id.get(i, i) for i in sorted(prev_bad_tok_ids - cur_bad_tok_ids)][:20],
+        },
+        "empty_drive_pages": empty_drive_pages,
+        "token_issues": token_issues,
+    }
+
     payload = {
-        "synced_at": datetime.now(timezone.utc).isoformat(),
+        "synced_at": synced_iso,
+        "auto_audit": {
+            "synced_at": synced_iso,
+            "drive_live_scanned": audit_entry["drive_live_scanned"],
+            "deltas": audit_entry["deltas"],
+            "alerts": audit_entry["alerts"],
+        },
         "today_summary": {
             "target_total": active_target_pages * 4,
             "uploaded": total_today_posted,
@@ -2166,6 +2257,30 @@ def sync_data():
         with open(suv_file, "w", encoding="utf-8") as out:
             json.dump(server_uploaded_videos[:300], out, separators=(",", ":"), ensure_ascii=False)
         print(f"Saved {suv_file} ({len(server_uploaded_videos[:300])} server uploaded reels)")
+
+    # Persist lightweight rolling 50-entry Self-Audit Changelog (docs/data & web/data)
+    audit_log = []
+    if os.path.exists(prev_audit_log_path):
+        try:
+            with open(prev_audit_log_path, "r", encoding="utf-8") as fa:
+                old_log = json.load(fa)
+                if isinstance(old_log, dict) and isinstance(old_log.get("entries"), list):
+                    audit_log = old_log["entries"]
+        except Exception:
+            audit_log = []
+    audit_log.insert(0, audit_entry)
+    audit_log = audit_log[:50]
+    audit_log_doc = {
+        "updated_at": synced_iso,
+        "total_entries": len(audit_log),
+        "latest": audit_entry,
+        "entries": audit_log,
+    }
+    for folder in ["docs/data", "web/data"]:
+        al_file = os.path.join(BASE_DIR, folder, "sync_audit_log.json")
+        with open(al_file, "w", encoding="utf-8") as out:
+            json.dump(audit_log_doc, out, separators=(",", ":"), ensure_ascii=False)
+        print(f"Saved {al_file} ({len(audit_log)} audit snapshots)")
 
 
 if __name__ == "__main__":

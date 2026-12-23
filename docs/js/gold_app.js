@@ -1011,10 +1011,12 @@ async function initDashboard() {
     selectPage("all");
     updateRadarSlots();
 
-    // Immediately update Google Drive total stock badges in sidebar & mobile drawer on startup
+    // Immediately update Google Drive total stock badges in sidebar & mobile drawer on startup (strictly trusts live 0!)
     if (fullData.pages && Array.isArray(fullData.pages)) {
       const initDriveStock = fullData.pages.reduce((sum, p) => {
-        const count = (p.drive_videos_count !== undefined && p.drive_videos_count > 0) ? p.drive_videos_count : ((typeof DRIVE_CONFIGURED_PAGES !== "undefined" && DRIVE_CONFIGURED_PAGES[String(p.id)]?.videoCount) || 0);
+        const count = (typeof p.drive_videos_count === "number" && p.drive_videos_count >= 0)
+          ? p.drive_videos_count
+          : ((typeof DRIVE_CONFIGURED_PAGES !== "undefined" && DRIVE_CONFIGURED_PAGES[String(p.id)]?.videoCount) || 0);
         return sum + count;
       }, 0);
       const sideDriveBadge = document.getElementById("sideNavDriveCountBadge");
@@ -1031,6 +1033,9 @@ async function initDashboard() {
 
     // Update persistent downside IP runner strip
     updateDownsideIpStrip();
+
+    // Load & render real-time Self-Audit & Change Log strip (tiny <40KB JSON)
+    if (typeof loadAndRenderAutoAuditLog === "function") loadAndRenderAutoAuditLog();
 
     // Live Meta Graph API auto-sync on startup is disabled to keep mobile app fast and prevent battery/data drain.
     console.log("[Dashboard Init] Ready. Auto-sync on startup is disabled. Tap 'Sync Meta API Live' for live data.");
@@ -1123,6 +1128,80 @@ function finishSyncProgressUI(updatedPages, totalPages) {
     }
   }, 1200);
 }
+
+// ----------------- Live Self-Audit & Auto-Changelog Engine -----------------
+let autoAuditLogDoc = null;
+async function loadAndRenderAutoAuditLog() {
+  try {
+    if (typeof fetchWithTimeout !== "function" || typeof document === "undefined") return;
+    const res = await fetchWithTimeout(`data/sync_audit_log.json?v=${Date.now()}`, { cache: "no-store" }, 10000);
+    if (!res || !res.ok) return;
+    const doc = await res.json();
+    if (!doc || !doc.latest) return;
+    autoAuditLogDoc = doc;
+    renderAutoAuditStrip(doc);
+  } catch (e) {}
+}
+window.loadAndRenderAutoAuditLog = loadAndRenderAutoAuditLog;
+
+function renderAutoAuditStrip(doc) {
+  try {
+    if (typeof document === "undefined" || !document.createElement) return;
+    const latest = doc.latest || {};
+    const totals = latest.totals || {};
+    const deltas = latest.deltas || {};
+    const alerts = latest.alerts || {};
+    let bar = document.getElementById("autoAuditLiveBar");
+    if (!bar) {
+      const anchor = document.querySelector(".kpi-grid") || document.getElementById("metricViewsSub")?.closest("section") || document.querySelector("main");
+      if (!anchor || !anchor.parentNode || !anchor.parentNode.insertBefore) return;
+      bar = document.createElement("div");
+      bar.id = "autoAuditLiveBar";
+      bar.style.cssText = "margin:8px 0 12px;padding:10px 12px;border-radius:12px;background:rgba(24,20,10,0.88);border:1px solid rgba(212,175,55,0.38);color:#f5e6b8;font-size:12px;line-height:1.45;";
+      anchor.parentNode.insertBefore(bar, anchor);
+    }
+    const fmtDelta = (n) => {
+      const v = Number(n || 0);
+      return `${v >= 0 ? "+" : ""}${v.toLocaleString()}`;
+    };
+    const dtStr = latest.synced_at ? new Date(latest.synced_at).toLocaleString([], { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }) : "—";
+    const drvIcon = latest.drive_live_scanned ? "🟢" : "🟡";
+    const entries = Array.isArray(doc.entries) ? doc.entries.slice(0, 10) : [];
+    const listHtml = entries.map(en => {
+      const t = en.synced_at ? new Date(en.synced_at).toLocaleString([], { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }) : "-";
+      const d = en.deltas || {};
+      const a = en.alerts || {};
+      const parts = [
+        `Views ${fmtDelta(d.views)}`,
+        `Fol ${fmtDelta(d.followers)}`,
+        `Stock ${fmtDelta(d.drive_stock)}`,
+        `Empty ${a.empty_drive_count ?? 0}`,
+        `TokErr ${a.token_issue_count ?? 0}`
+      ];
+      const extras = [];
+      if ((a.newly_empty || []).length) extras.push(`New Empty: ${a.newly_empty.join(", ")}`);
+      if ((a.refilled || []).length) extras.push(`Refilled: ${a.refilled.join(", ")}`);
+      if ((a.newly_broken_tokens || []).length) extras.push(`Token Broken: ${a.newly_broken_tokens.join(", ")}`);
+      return `<div style="padding:5px 0;border-top:1px solid rgba(212,175,55,0.16);"><b style="color:#ffd86b;">${t}</b> · ${parts.join(" | ")}${extras.length ? `<div style="color:#ffb4a2;font-size:11px;margin-top:2px;">${extras.join(" · ")}</div>` : ""}</div>`;
+    }).join("");
+
+    bar.innerHTML =
+      `<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;">` +
+      `<span><b>⚡ Auto-Audit:</b> ${dtStr} · ${drvIcon} Drive <b>${Number(totals.drive_stock || 0).toLocaleString()}</b> (${fmtDelta(deltas.drive_stock)}) · Views <b>${fmtDelta(deltas.views)}</b> · Fol <b>${fmtDelta(deltas.followers)}</b> · 🔴 Empty <b>${alerts.empty_drive_count ?? 0}</b> · 🔑 TokErr <b>${alerts.token_issue_count ?? 0}</b></span>` +
+      `<button type="button" id="btnToggleAuditLog" style="background:rgba(212,175,55,0.18);border:1px solid rgba(212,175,55,0.45);color:#ffd86b;border-radius:8px;padding:3px 9px;font-size:11px;cursor:pointer;">📋 Changelog (${entries.length})</button>` +
+      `</div>` +
+      `<div id="autoAuditLogList" style="display:none;margin-top:8px;max-height:220px;overflow-y:auto;">${listHtml}</div>`;
+
+    const btn = document.getElementById("btnToggleAuditLog");
+    const list = document.getElementById("autoAuditLogList");
+    if (btn && list) {
+      btn.onclick = () => {
+        list.style.display = list.style.display === "none" ? "block" : "none";
+      };
+    }
+  } catch (e) {}
+}
+window.renderAutoAuditStrip = renderAutoAuditStrip;
 
 // ----------------- Holographic AI Assistant Controller (Raj AI Sentinel) -----------------
 
@@ -6844,6 +6923,7 @@ async function fetchUploadHistory(manualTrigger = false) {
       renderUploadHistoryTable();
       renderImageUploadsTable();
       if (typeof updateImageUploadsHeroCards === "function") updateImageUploadsHeroCards();
+      if (typeof loadAndRenderAutoAuditLog === "function") loadAndRenderAutoAuditLog();
 
       if (manualTrigger) {
         showToast(`✅ Upload History Refreshed: ${records.length} Verified Reels`);
