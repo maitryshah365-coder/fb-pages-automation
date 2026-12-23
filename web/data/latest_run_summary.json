@@ -1,158 +1,163 @@
 {
-  "run_id": "51415621631",
-  "run_number": "2287",
-  "completed_at": "2026-12-23T19:29:49.057678+00:00",
+  "run_id": "51415610160",
+  "run_number": "2284",
+  "completed_at": "2026-12-23T19:32:43.763306+00:00",
   "runner_telemetry": {
-    "ip": "146.70.186.174",
-    "city": "New York City",
-    "region": "New York",
+    "ip": "89.187.187.82",
+    "city": "Los Angeles",
+    "region": "California",
     "country": "US",
-    "loc": "40.7185,-74.0025",
-    "org": "AS9009 M247 Europe SRL",
-    "postal": "10013",
-    "timezone": "America/New_York",
+    "loc": "34.0522,-118.2437",
+    "org": "AS60068 Datacamp Limited",
+    "postal": "90013",
+    "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
       "status": "no_content",
-      "page": "page_159",
+      "page": "page_1",
       "drive_files_seen": 0,
-      "page_id": "907450442461718",
-      "page_config_name": "page_159",
-      "display_name": "Neon Life"
-    },
-    {
-      "status": "success",
-      "page": "page_160",
-      "drive_file_id": "1VtyO9tgtlq0kVdlxtwec_lEIpC8RoahJ",
-      "facebook_video_id": "1181406061255327",
-      "filename": "The Mini Civilization Survived Another Crisis #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
-      "post_type": "reel",
-      "page_id": "1026390193887535",
-      "page_config_name": "page_160",
-      "display_name": "Ocean Breeze Post"
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
     },
     {
       "status": "no_content",
-      "page": "page_161",
+      "page": "page_2",
       "drive_files_seen": 0,
-      "page_id": "922363730970762",
-      "page_config_name": "page_161",
-      "display_name": "Happy River Journal"
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
     },
     {
       "status": "no_content",
-      "page": "page_162",
+      "page": "page_3",
       "drive_files_seen": 0,
-      "page_id": "935873802936980",
-      "page_config_name": "page_162",
-      "display_name": "Echoes of Tomorrow"
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
+    },
+    {
+      "status": "failed",
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
     },
     {
       "status": "no_content",
-      "page": "page_163",
+      "page": "page_5",
       "drive_files_seen": 0,
-      "page_id": "844271675438705",
-      "page_config_name": "page_163",
-      "display_name": "Gonzales  Terry"
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
     },
     {
       "status": "success",
-      "page": "page_164",
-      "drive_file_id": "1vTzsU8a2tgXoH05DDTQF15Rvxiz3Stty",
-      "facebook_video_id": "1485462949761269",
-      "filename": "Cute😱🥰🍭🍫💕  #shorts.mp4",
+      "page": "page_6",
+      "drive_file_id": "1NN-xlf7oUkIaR72JEvk01YNEWlz8vAS7",
+      "facebook_video_id": "948036094966281",
+      "filename": "透明カプセルに埋もれたチェストを狙う #ネタ #shorts #クレーンゲーム #ufoキャッチャー #自宅 #clawmachine #arcade #iphone #マイクラ #minecraft .mp4",
       "post_type": "reel",
-      "page_id": "863106796879644",
-      "page_config_name": "page_164",
-      "display_name": "Gonzalez  Paul"
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
+    },
+    {
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
+    },
+    {
+      "status": "success",
+      "page": "page_8",
+      "drive_file_id": "1i38iO36WDTDzM8gMbyyYSo9k0pOIA83Z",
+      "facebook_video_id": "2230667071185836",
+      "filename": "This Dog Turned Feast to Nothing 😭 .mp4",
+      "post_type": "reel",
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
+    },
+    {
+      "status": "success",
+      "page": "page_9",
+      "drive_file_id": "1f2UkTJNyh5oYC-lr-icX901XzlZJbo1U",
+      "facebook_video_id": "1392683199523152",
+      "filename": "Rat trap⧸Make your own beer cans to make effective mouse traps #rat #pets .mp4",
+      "post_type": "reel",
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
+    },
+    {
+      "status": "success",
+      "page": "page_10",
+      "drive_file_id": "1WeU2VM-UModnm23rFaO1OD7libtKu9NQ",
+      "facebook_video_id": "1714869040431652",
+      "filename": "sweet treats with this scary snake #asmr _9.mp4",
+      "post_type": "reel",
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
+    },
+    {
+      "status": "success",
+      "page": "page_11",
+      "drive_file_id": "1Yyb9G5hnKuOD1KYwbzeyg1Jcqmc_cLYr",
+      "facebook_video_id": "1745211397310018",
+      "filename": "Why Being Kind to the Poor and Helpless Changes Lives 💖 .mp4",
+      "post_type": "reel",
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
     },
     {
       "status": "no_content",
-      "page": "page_165",
+      "page": "page_12",
       "drive_files_seen": 0,
-      "page_id": "755804217626888",
-      "page_config_name": "page_165",
-      "display_name": "Remedies The"
-    },
-    {
-      "status": "success",
-      "page": "page_166",
-      "drive_file_id": "12oXUh1b4q6l5XEf7MWKZnn6csXkhd2Ah",
-      "facebook_video_id": "1485320443051969",
-      "filename": "Traditional Chinese Handmade ｜ Spring Season – The Ultimate Feast of River Snails and Fresh Clams .mp4",
-      "post_type": "classic_video",
-      "page_id": "756809930857575",
-      "page_config_name": "page_166",
-      "display_name": "Roberts  Charles"
-    },
-    {
-      "status": "success",
-      "page": "page_168",
-      "drive_file_id": "1UAdKbIcIGJJkERAQNU1oekVJK6xU6PhC",
-      "facebook_video_id": "2688967198213635",
-      "filename": "Orangutans Rave from bottle surprise #orangutan #vlog #orangutanvlog .mp4",
-      "post_type": "reel",
-      "page_id": "623092600889709",
-      "page_config_name": "page_168",
-      "display_name": "Lively Moments"
-    },
-    {
-      "status": "success",
-      "page": "page_169",
-      "drive_file_id": "1Z1XcIso4GdeaSjNDAT0tlYdR5RxCADxL",
-      "facebook_video_id": "1808111656922577",
-      "filename": "The two sisters teasing each other is super cute 🌎🌎🍉🍉🌎🌎🍉🍉🌎🌎👨‍🌾👩‍🍳👵👶❤👵#shorts #cute #funny (236).mp4",
-      "post_type": "reel",
-      "page_id": "531842053356648",
-      "page_config_name": "page_169",
-      "display_name": "Laugh Flicks"
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
     },
     {
       "status": "no_content",
-      "page": "page_170",
+      "page": "page_13",
       "drive_files_seen": 0,
-      "page_id": "625545143972469",
-      "page_config_name": "page_170",
-      "display_name": "Funny Fizz"
-    },
-    {
-      "status": "success",
-      "page": "page_171",
-      "drive_file_id": "1xvhDEyPuaIM-5EiJlnLibl5bMIzGxge6",
-      "facebook_video_id": "2975098406189505",
-      "filename": "Little cat woman #clayart #creativeclayideas .mp4",
-      "post_type": "reel",
-      "page_id": "491073987419875",
-      "page_config_name": "page_171",
-      "display_name": "Library Other"
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
     },
     {
       "status": "no_content",
-      "page": "page_172",
+      "page": "page_14",
       "drive_files_seen": 0,
-      "page_id": "223564530849556",
-      "page_config_name": "page_172",
-      "display_name": "Empire Frequency"
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
     },
     {
       "status": "success",
-      "page": "page_173",
-      "drive_file_id": "1hsDZQEdsikLV2rnZ3B7T1Q2Evrt-iZao",
-      "facebook_video_id": "1517402210314959",
-      "filename": "Surprise cute gummy ball 🍏🍋🍊🌈 #gummy .mp4",
+      "page": "page_15",
+      "drive_file_id": "12pubjFM46fjezs3nL33I0xxJvm6zF6bu",
+      "facebook_video_id": "1182298977829409",
+      "filename": "上集 _2.mp4",
       "post_type": "reel",
-      "page_id": "170121316193510",
-      "page_config_name": "page_173",
-      "display_name": "Empire Doctrine"
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
-    "total": 14,
-    "success": 7,
+    "total": 15,
+    "success": 6,
     "skipped": 7,
-    "failed": 0
+    "failed": 2
   }
 }
