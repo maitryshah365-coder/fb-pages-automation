@@ -1,165 +1,163 @@
 {
-  "run_id": "51239750930",
-  "run_number": "2249",
-  "completed_at": "2026-12-23T04:17:46.793992+00:00",
+  "run_id": "51289281115",
+  "run_number": "2251",
+  "completed_at": "2026-12-23T09:05:00.005067+00:00",
   "runner_telemetry": {
-    "ip": "146.70.186.206",
-    "city": "New York City",
-    "region": "New York",
+    "ip": "185.193.157.209",
+    "city": "Los Angeles",
+    "region": "California",
     "country": "US",
-    "loc": "40.6205,-73.9239",
-    "org": "AS212238 Datacamp Limited",
-    "postal": "11234",
-    "timezone": "America/New_York",
+    "loc": "34.0614,-118.2385",
+    "org": "AS62240 Clouvider Limited",
+    "postal": "90012",
+    "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
-      "status": "success",
-      "page": "page_202",
-      "drive_file_id": "1-Z7yUIrfOfVXRIUobSjE87DBpkYHl60q",
-      "facebook_video_id": "1703583421343140",
-      "filename": "This Is Getting Expensive #FunnyAnimals #AnimalComedy #Shorts #Reels #ViralVideo #FYP #Trending #ComedyVideo #CuteAnimals..mp4",
-      "post_type": "reel",
-      "page_id": "1011505752046767",
-      "page_config_name": "page_202",
-      "display_name": "Bold Mint Vibes"
-    },
-    {
-      "status": "success",
-      "page": "page_203",
-      "drive_file_id": "1ELT0DVR5JUYWP0G6WlTGpha9jpTtzDuv",
-      "facebook_video_id": "1181878154429630",
-      "filename": "#剧情闪耀星 嫂子又要出去花钱，逗逗她  #shorts.mp4",
-      "post_type": "reel",
-      "page_id": "1009495342239280",
-      "page_config_name": "page_203",
-      "display_name": "Urban Joy Collective"
-    },
-    {
-      "status": "success",
-      "page": "page_204",
-      "drive_file_id": "1SKn1fhz8GaVRRyZw_RTSGBnxnsaEwUhf",
-      "facebook_video_id": "1761979705558011",
-      "filename": "POV： Mom won’t get me the gift I love😭#shorts #funny .mp4",
-      "post_type": "reel",
-      "page_id": "988411587686197",
-      "page_config_name": "page_204",
-      "display_name": "Echo Trail Studio"
+      "status": "no_content",
+      "page": "page_1",
+      "drive_files_seen": 0,
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
     },
     {
       "status": "no_content",
-      "page": "page_205",
+      "page": "page_2",
       "drive_files_seen": 0,
-      "page_id": "1004210909435635",
-      "page_config_name": "page_205",
-      "display_name": "Richardson  Robert"
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
+    },
+    {
+      "status": "no_content",
+      "page": "page_3",
+      "drive_files_seen": 0,
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
+    },
+    {
+      "status": "failed",
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
+    },
+    {
+      "status": "no_content",
+      "page": "page_5",
+      "drive_files_seen": 0,
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
     },
     {
       "status": "success",
-      "page": "page_206",
-      "drive_file_id": "1P8-BcxcmG6yDdpK1ewjISwHermfzKUqO",
-      "facebook_video_id": "29730879359910631",
-      "filename": "我就系个鞋带而已 _2.mp4",
+      "page": "page_6",
+      "drive_file_id": "1ZGbj7xi149gPJDC7A0wfAbXMeGVNs3fZ",
+      "facebook_video_id": "1835947161034596",
+      "filename": "転がして当たりを狙った結果ww #shorts #クレーンゲーム #ufoキャッチャー #ゲーセン #clawmachine #arcade .mp4",
       "post_type": "reel",
-      "page_id": "977906555403990",
-      "page_config_name": "page_206",
-      "display_name": "Stewart  Keith"
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
+    },
+    {
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
     },
     {
       "status": "success",
-      "page": "page_207",
-      "drive_file_id": "14Iheg1c84tM1Vm9OV7HjlQiOfibsCuIM",
-      "facebook_video_id": "2265410734388181",
-      "filename": "Long pocket agnolotti del plin #pasta #ravioli _1.mp4",
+      "page": "page_8",
+      "drive_file_id": "1r2DjrxVoMjo_CnQMvHJhf_ADtGiEl76w",
+      "facebook_video_id": "1846376753105251",
+      "filename": "This dog treats every meal like the Olympics 😂 .mp4",
       "post_type": "reel",
-      "page_id": "883354574851891",
-      "page_config_name": "page_207",
-      "display_name": "Torres  Matthew"
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
     },
     {
       "status": "success",
-      "page": "page_208",
-      "drive_file_id": "12PAE_2E0-V72VzW7zOJg6KMNuSsAmpyS",
-      "facebook_video_id": "1220531520320182",
-      "filename": "红、蓝、黑三色 #热可擦中性笔  ，做笔记、划重点真是太方便了！ #学习用品  #可擦三色笔 .mp4",
+      "page": "page_9",
+      "drive_file_id": "1N0afQeYPLcJ1GbQsE4vZeTEEtmmiDt1w",
+      "facebook_video_id": "1034957919071399",
+      "filename": "Rat trap⧸làm bẫy chuột quay quay #rattrap #mousetrap .mp4",
+      "post_type": "reel",
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
+    },
+    {
+      "status": "success",
+      "page": "page_10",
+      "drive_file_id": "1-KPqt7Te3aoRtvqnA25XfzW-KbroGxMb",
+      "facebook_video_id": "1744523043904193",
+      "filename": "sweet treats with this scary snake #asmr _4.mp4",
+      "post_type": "reel",
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
+    },
+    {
+      "status": "success",
+      "page": "page_11",
+      "drive_file_id": "1WucvFu0rxV1XjP7KiphMAkaPYuzfcxPJ",
+      "facebook_video_id": "3076875379339088",
+      "filename": "Who blinks first？ 🍉😱 .mp4",
+      "post_type": "reel",
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
+    },
+    {
+      "status": "no_content",
+      "page": "page_12",
+      "drive_files_seen": 0,
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
+    },
+    {
+      "status": "no_content",
+      "page": "page_13",
+      "drive_files_seen": 0,
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
+    },
+    {
+      "status": "no_content",
+      "page": "page_14",
+      "drive_files_seen": 0,
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
+    },
+    {
+      "status": "success",
+      "page": "page_15",
+      "drive_file_id": "1Y7bXlI8nhIfeoSnkO493AsMLygRjIYID",
+      "facebook_video_id": "1523726329761055",
+      "filename": "#快成长计划 #影画演绎未来之星 霸气出手 .mp4",
       "post_type": "classic_video",
-      "page_id": "761811347026583",
-      "page_config_name": "page_208",
-      "display_name": "price  Matthew"
-    },
-    {
-      "status": "success",
-      "page": "page_209",
-      "drive_file_id": "11KZzpDVqEhaa8M92DkQMPMrXltOgGB-b",
-      "facebook_video_id": "1094926253616828",
-      "filename": "爸爸想要整蛊妹妹，万万没想到！ .mp4",
-      "post_type": "reel",
-      "page_id": "415000781686090",
-      "page_config_name": "page_209",
-      "display_name": "Space House"
-    },
-    {
-      "status": "success",
-      "page": "page_210",
-      "drive_file_id": "1_n7ioa6tnFGTlwTDJoIRSsB3OT6lY5u8",
-      "facebook_video_id": "1488166799458201",
-      "filename": "The Hidden Surprise Finally Appeared #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal_2..mp4",
-      "post_type": "reel",
-      "page_id": "375153609011898",
-      "page_config_name": "page_210",
-      "display_name": "Prime Authority"
-    },
-    {
-      "status": "success",
-      "page": "page_211",
-      "drive_file_id": "1Nhm5nChZ4ic4vK8nKxRhl_aBI4P2bXLe",
-      "facebook_video_id": "1484051850511537",
-      "filename": "This Was Impossible To Predict Against All Odds #Wildlife #Nature #WildAnimals #AnimalWorld #Survival #NatureLovers #AnimalKingdom #Shorts..mp4",
-      "post_type": "reel",
-      "page_id": "372800862573826",
-      "page_config_name": "page_211",
-      "display_name": "Yourself Creative"
-    },
-    {
-      "status": "success",
-      "page": "page_212",
-      "drive_file_id": "1aYprC4Ud-IgZlxyzy9hk01yBnfdHHS0u",
-      "facebook_video_id": "970201736177277",
-      "filename": "Very Useful Knot - This Works Great .mp4",
-      "post_type": "reel",
-      "page_id": "369649349554622",
-      "page_config_name": "page_212",
-      "display_name": "Promise Your"
-    },
-    {
-      "status": "success",
-      "page": "page_213",
-      "drive_file_id": "1itpIgfQNxVXQSQ_RaHMQWYJC2JP5DnEM",
-      "facebook_video_id": "1978691139964211",
-      "filename": "The funnest game ✨.mp4",
-      "post_type": "reel",
-      "page_id": "351521491370127",
-      "page_config_name": "page_213",
-      "display_name": "Vault Momentum"
-    },
-    {
-      "status": "success",
-      "page": "page_214",
-      "drive_file_id": "1Z-aOsl8ioe7_osuNKADccUOeDLWy3G_W",
-      "facebook_video_id": "1546704957276966",
-      "filename": "The Mini Civilization Survived Against All Odds #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
-      "post_type": "reel",
-      "page_id": "301772966352891",
-      "page_config_name": "page_214",
-      "display_name": "Vault Republic"
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
-    "total": 13,
-    "success": 12,
-    "skipped": 1,
-    "failed": 0
+    "total": 15,
+    "success": 6,
+    "skipped": 7,
+    "failed": 2
   }
 }
