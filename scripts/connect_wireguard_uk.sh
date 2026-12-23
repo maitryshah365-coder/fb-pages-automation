@@ -40,6 +40,7 @@ for ENDPOINT in "${POOL[@]}"; do
     cat << EOF | sudo tee /etc/wireguard/wg0.conf > /dev/null
 [Interface]
 Address = 10.14.0.2/16
+MTU = 1380
 PrivateKey = sLFzckN6irubqb0Qm5E7xzSGnyDHOeFiP3orSn6E6nU=
 DNS = 162.252.172.57, 149.154.159.92
 

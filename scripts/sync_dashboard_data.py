@@ -497,10 +497,31 @@ def fetch_single_page_record(p, idx, curr_telemetry, posted_by_page, runs_by_pag
     pic_url = p.get("pic_url") or f"https://graph.facebook.com/v20.0/{pid}/picture?type=large"
     link = p.get("link") or f"https://www.facebook.com/{pid}"
 
-    # 1. Fetch live page details
-    if token:
+    # 1. Fetch live page details (with real checkpoint/expired/on_hold status detection)
+    acc_name_check = str(p.get("account") or "")
+    is_on_hold = (
+        pid in FLEET_USA_02_IDS
+        or pid in FLEET_USA_03_IDS
+        or "Mia Shah" in acc_name_check
+        or "Radika Patel" in acc_name_check
+    )
+    resolved_token_status = "on_hold" if is_on_hold else ("active" if bool(token) else "expired")
+    resolved_health = "On Hold (Checkpoint)" if is_on_hold else ("Optimal" if bool(token) else "Action Required")
+
+    if token and not is_on_hold:
         try:
             r = requests.get(f"https://graph.facebook.com/v20.0/{pid}", params={"fields": fields, "access_token": token}, timeout=4).json()
+            if "error" in r:
+                err_obj = r["error"] if isinstance(r["error"], dict) else {}
+                err_code = err_obj.get("code")
+                err_msg = str(err_obj.get("message", "")).lower()
+                err_data = str(err_obj.get("error_data", "")).lower()
+                if err_code == 190 and ("checkpoint" in err_msg or "checkpoint" in err_data or "log in to www.facebook.com" in err_msg):
+                    resolved_token_status = "checkpoint"
+                    resolved_health = "Checkpoint Required"
+                elif err_code == 190:
+                    resolved_token_status = "expired"
+                    resolved_health = "Action Required"
             if "name" in r: p_name = r["name"]
             if "followers_count" in r: live_followers = r["followers_count"]
             if "fan_count" in r: live_fans = r["fan_count"]
@@ -517,7 +538,7 @@ def fetch_single_page_record(p, idx, curr_telemetry, posted_by_page, runs_by_pag
     total_page_comments = 0
     existing_videos_map = {str(v.get("id")): v for v in p.get("videos", [])}
 
-    if token:
+    if token and not is_on_hold and resolved_token_status == "active":
         try:
             # 1. Fetch published video_reels with pagination up to 200 reels
             all_raw_reels = []
@@ -667,6 +688,7 @@ def fetch_single_page_record(p, idx, curr_telemetry, posted_by_page, runs_by_pag
     # Merge with SQLite posted videos to guarantee all server-uploaded videos are present
     db_videos = posted_by_page.get(pid, [])
     existing_video_ids = {str(v.get("id")) for v in meta_videos}
+    missing_enrichment_calls = 0
     for db_v in db_videos:
         fb_vid = str(db_v.get("facebook_video_id") or "")
         if fb_vid and fb_vid not in existing_video_ids:
@@ -690,7 +712,9 @@ def fetch_single_page_record(p, idx, curr_telemetry, posted_by_page, runs_by_pag
                 v_comm = old_v.get("comments", 0)
                 v_thumb = old_v.get("thumbnail") or v_thumb
 
-            if token:
+            # Cap per-video Graph API fallback lookups to newest 15 missing reels per page (prevents 15m sync timeouts)
+            if token and not is_on_hold and resolved_token_status == "active" and missing_enrichment_calls < 15:
+                missing_enrichment_calls += 1
                 try:
                     g_res = requests.get(f"https://graph.facebook.com/v20.0/{fb_vid}", params={
                         "fields": "id,views,likes.summary(true),comments.summary(true),picture",
@@ -703,7 +727,7 @@ def fetch_single_page_record(p, idx, curr_telemetry, posted_by_page, runs_by_pag
                 except Exception:
                     pass
 
-            meta_videos.insert(0, {
+            meta_videos.append({
                 "id": fb_vid,
                 "title": db_v.get("title") or "Uploaded Reel",
                 "description": db_v.get("title") or "Server Upload",
@@ -723,6 +747,12 @@ def fetch_single_page_record(p, idx, curr_telemetry, posted_by_page, runs_by_pag
                 "permalink": f"https://www.facebook.com/reel/{fb_vid}",
                 "server_uploaded": True
             })
+
+    # Always sort newest-first so meta_videos[:30] strictly retains the latest 30 uploads (fixes stale videos[0] bug!)
+    meta_videos.sort(
+        key=lambda v: str(v.get("created_time_iso") or v.get("posted_at") or ""),
+        reverse=True
+    )
 
     # Ensure every video has page_name and page_id
     for v in meta_videos:
@@ -785,7 +815,7 @@ def fetch_single_page_record(p, idx, curr_telemetry, posted_by_page, runs_by_pag
         "post_engagements": 0,
         "reel_likes": 0
     }
-    if token:
+    if token and not is_on_hold and resolved_token_status == "active":
         try:
             ins_metrics = "page_video_views,page_views_total,page_daily_follows_unique,page_post_engagements,page_total_actions"
             ins_url = f"https://graph.facebook.com/v20.0/{pid}/insights"
@@ -902,7 +932,7 @@ def fetch_single_page_record(p, idx, curr_telemetry, posted_by_page, runs_by_pag
             "timestamp": ts_val,
             "egress_status": "Verified New York Egress"
         }
-    elif pid in FLEET_UK_06_IDS or "Sweta" in acc_owner or "Sweta" in acc_str:
+    elif pid in FLEET_UK_06_IDS or "Sweta Shah" in acc_owner or "Sweta Shah" in acc_str:
         ip_data = {
             "ip": live_ip,
             "city": "Newport",
@@ -1534,8 +1564,9 @@ def fetch_single_page_record(p, idx, curr_telemetry, posted_by_page, runs_by_pag
         "pic_url": pic_url,
         "link": link,
         "access_token": token,
-        "token_status": "active" if bool(token) else "expired",
-        "health": "Optimal" if bool(token) else "Action Required",
+        "on_hold": is_on_hold,
+        "token_status": resolved_token_status,
+        "health": resolved_health,
         "today_posts": today_posts,
         "live_meta_insights": live_meta_insights,
         "daily_limit": 4,
@@ -1923,13 +1954,16 @@ def sync_data():
         except Exception as err:
             logger.warning(f"Fallback upload_history error: {err}")
 
+    on_hold_count = len([p for p in page_records if p.get("on_hold")])
+    active_target_pages = len([p for p in page_records if not p.get("on_hold")])
     payload = {
         "synced_at": datetime.now(timezone.utc).isoformat(),
         "today_summary": {
-            "target_total": len(page_records) * 4,
+            "target_total": active_target_pages * 4,
             "uploaded": total_today_posted,
-            "remaining": max(0, (len(page_records) * 4) - total_today_posted),
-            "active_pages_count": len(page_records),
+            "remaining": max(0, (active_target_pages * 4) - total_today_posted),
+            "active_pages_count": active_target_pages,
+            "on_hold_pages_count": on_hold_count,
             "total_db_posted": total_db_posted if 'total_db_posted' in locals() else len(upload_history),
             "daily_slots_edt": ["10:00 AM", "03:00 PM", "07:00 PM", "10:00 PM"],
             "account2_offset_minutes": 20,
@@ -1952,8 +1986,6 @@ def sync_data():
         },
         "runner_telemetry": curr_telemetry,
         "latest_run_summary": latest_run_summary,
-        "server_uploaded_videos": server_uploaded_videos,
-        "upload_history": upload_history,
         "portfolio": {
             "total_pages": len(page_records),
             "account1_pages_count": len([p for p in page_records if "Meghal" in p.get("account", "") or p.get("account") == "Account 1"]),
@@ -1963,7 +1995,7 @@ def sync_data():
             "uk_account3_pages_count": len([p for p in page_records if "Mahi" in p.get("account", "") or p.get("account") == "UK Account 3"]),
             "uk_account4_pages_count": len([p for p in page_records if "Nidhi" in p.get("account", "") or p.get("account") == "UK Account 4"]),
             "uk_account5_pages_count": len([p for p in page_records if "Richi" in p.get("account", "") or p.get("account") == "UK Account 5"]),
-            "uk_account6_pages_count": len([p for p in page_records if "Sweta" in p.get("account", "") or p.get("account") == "UK Account 6"]),
+            "uk_account6_pages_count": len([p for p in page_records if "Sweta Shah" in p.get("account", "") or p.get("account") == "UK Account 6"]),
             "uk_account7_pages_count": len([p for p in page_records if "Riya" in p.get("account", "") or p.get("account") == "UK Account 7"]),
             "account3_pages_count": len([p for p in page_records if "Radika" in p.get("account", "") or p.get("account") == "Account 3"]),
             "account4_pages_count": len([p for p in page_records if "Rohini" in p.get("account", "") or p.get("account") == "USA Account 4"]),
@@ -1990,12 +2022,28 @@ def sync_data():
         os.makedirs(os.path.join(BASE_DIR, folder), exist_ok=True)
         out_file = os.path.join(BASE_DIR, folder, "pages_data.json")
         with open(out_file, "w", encoding="utf-8") as out:
-            json.dump(payload, out, indent=2, ensure_ascii=False)
-        print(f"Saved {out_file} ({len(page_records)} pages)")
-        
-        # Dedicated lightweight upload history endpoint for real-time live polling (Full Uncapped Fleet History)
+            json.dump(payload, out, separators=(",", ":"), ensure_ascii=False)
+        print(f"Saved {out_file} ({len(page_records)} pages, compact)")
+
+        # Dedicated lightweight recent upload history endpoint for fast mobile load/polling
         us_count = sum(1 for x in upload_history if x.get("country_code") == "US")
         uk_count = sum(1 for x in upload_history if x.get("country_code") == "GB")
+        recent_history = upload_history[:500]
+        uh_recent_payload = {
+            "updated_at": datetime.now(timezone.utc).isoformat(),
+            "total_records": len(upload_history),
+            "total_db_posted": total_db_posted if 'total_db_posted' in locals() else len(upload_history),
+            "total_us_records": us_count,
+            "total_uk_records": uk_count,
+            "limit": 500,
+            "history": recent_history
+        }
+        uh_recent_file = os.path.join(BASE_DIR, folder, "upload_history_recent.json")
+        with open(uh_recent_file, "w", encoding="utf-8") as out:
+            json.dump(uh_recent_payload, out, separators=(",", ":"), ensure_ascii=False)
+        print(f"Saved {uh_recent_file} (Recent {len(recent_history)} of {len(upload_history)} upload records)")
+
+        # Dedicated full upload history archive endpoint
         uh_payload = {
             "updated_at": datetime.now(timezone.utc).isoformat(),
             "total_records": len(upload_history),
@@ -2007,13 +2055,13 @@ def sync_data():
         }
         uh_file = os.path.join(BASE_DIR, folder, "upload_history.json")
         with open(uh_file, "w", encoding="utf-8") as out:
-            json.dump(uh_payload, out, ensure_ascii=False)
+            json.dump(uh_payload, out, separators=(",", ":"), ensure_ascii=False)
         print(f"Saved {uh_file} (Full {len(upload_history)} upload records)")
 
         # Dedicated endpoint for server uploaded reels
         suv_file = os.path.join(BASE_DIR, folder, "server_uploaded_videos.json")
         with open(suv_file, "w", encoding="utf-8") as out:
-            json.dump(server_uploaded_videos[:300], out, indent=2, ensure_ascii=False)
+            json.dump(server_uploaded_videos[:300], out, separators=(",", ":"), ensure_ascii=False)
         print(f"Saved {suv_file} ({len(server_uploaded_videos[:300])} server uploaded reels)")
 
 

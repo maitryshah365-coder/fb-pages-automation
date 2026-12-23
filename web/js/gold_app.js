@@ -935,20 +935,16 @@ async function initDashboard() {
       }
     } catch(e) {}
 
-    const [resPages, resSummary, resServerVideos, resHistory] = await Promise.all([
+    const [resPages, resSummary, resServerVideos] = await Promise.all([
       fetchSmartData("data/pages_data.json").catch(() => null),
       fetch("data/latest_run_summary.json?_t=" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null),
-      fetch("data/server_uploaded_videos.json?_t=" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null),
-      fetch("data/upload_history.json?_t=" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null)
+      fetch("data/server_uploaded_videos.json?_t=" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null)
     ]);
 
-    if (resHistory && Array.isArray(resHistory.history)) {
-      uploadHistoryData = resHistory.history;
-      const totalBadge = document.getElementById("historyTotalCountBadge");
-      if (totalBadge) totalBadge.innerText = uploadHistoryData.length;
-    }
-
     fullData = resPages || {};
+    if (!resPages || !Array.isArray(fullData.pages) || fullData.pages.length === 0) {
+      showToast("⚠️ Unable to load fleet data. Tap 'Sync Meta API Live' to retry.");
+    }
     if (fullData.pages && Array.isArray(fullData.pages)) {
       fullData.pages = enforceStrictFleetSorting(fullData.pages);
     }
@@ -1213,14 +1209,14 @@ async function syncLiveMetaGraph(isManual = false) {
     try {
       let freshData = null;
       try {
-        const freshRes = await fetchWithTimeout(`data/pages_data.json?v=${syncTimestamp}`, { cache: "no-store" }, 8000);
+        const freshRes = await fetchWithTimeout(`data/pages_data.json?v=${syncTimestamp}`, { cache: "no-store" }, 25000);
         if (freshRes && freshRes.ok) freshData = await freshRes.json();
       } catch (e) {}
 
       if (!freshData) {
         const rawPagesUrl = `https://raw.githubusercontent.com/maitryshah365-coder/fb-pages-automation/main/docs/data/pages_data.json?v=${syncTimestamp}`;
         try {
-          const rawRes = await fetchWithTimeout(rawPagesUrl, { cache: "no-store" }, 10000);
+          const rawRes = await fetchWithTimeout(rawPagesUrl, { cache: "no-store" }, 25000);
           if (rawRes && rawRes.ok) freshData = await rawRes.json();
         } catch (e) {}
       }
@@ -1237,30 +1233,38 @@ async function syncLiveMetaGraph(isManual = false) {
 
     updateSyncProgressUI(30, "Fetching Upload History & Run Summary...");
 
-    // 1b. Force fresh fetch of upload_history.json & latest_run_summary.json (prioritizing live raw GitHub)
+    // 1b. Force fresh fetch of lightweight upload_history_recent.json & latest_run_summary.json
     try {
       let histJson = null;
       let sumJson = null;
 
-      const rawHistUrl = `https://raw.githubusercontent.com/maitryshah365-coder/fb-pages-automation/main/docs/data/upload_history.json?v=${syncTimestamp}`;
-      const rawSumUrl = `https://raw.githubusercontent.com/maitryshah365-coder/fb-pages-automation/main/docs/data/latest_run_summary.json?v=${syncTimestamp}`;
-
       try {
-        const [rh, rs] = await Promise.all([
-          fetchWithTimeout(rawHistUrl, { cache: "no-store" }, 5000),
-          fetchWithTimeout(rawSumUrl, { cache: "no-store" }, 5000)
+        const [histRes, sumRes] = await Promise.all([
+          fetchWithTimeout(`data/upload_history_recent.json?v=${syncTimestamp}`, { cache: "no-store" }, 15000),
+          fetchWithTimeout(`data/latest_run_summary.json?v=${syncTimestamp}`, { cache: "no-store" }, 15000)
         ]);
-        if (rh.ok) histJson = await rh.json();
-        if (rs.ok) sumJson = await rs.json();
+        if (histRes && histRes.ok) histJson = await histRes.json();
+        if (sumRes && sumRes.ok) sumJson = await sumRes.json();
       } catch (e) {}
 
       if (!histJson || !sumJson) {
-        const [histRes, sumRes] = await Promise.all([
-          fetchWithTimeout(`data/upload_history.json?v=${syncTimestamp}`, { cache: "no-store" }, 5000),
-          fetchWithTimeout(`data/latest_run_summary.json?v=${syncTimestamp}`, { cache: "no-store" }, 5000)
-        ]);
-        if (!histJson && histRes.ok) histJson = await histRes.json();
-        if (!sumJson && sumRes.ok) sumJson = await sumRes.json();
+        const rawHistUrl = `https://raw.githubusercontent.com/maitryshah365-coder/fb-pages-automation/main/docs/data/upload_history_recent.json?v=${syncTimestamp}`;
+        const rawSumUrl = `https://raw.githubusercontent.com/maitryshah365-coder/fb-pages-automation/main/docs/data/latest_run_summary.json?v=${syncTimestamp}`;
+        try {
+          const [rh, rs] = await Promise.all([
+            !histJson ? fetchWithTimeout(rawHistUrl, { cache: "no-store" }, 15000) : Promise.resolve(null),
+            !sumJson ? fetchWithTimeout(rawSumUrl, { cache: "no-store" }, 15000) : Promise.resolve(null)
+          ]);
+          if (rh && rh.ok) histJson = await rh.json();
+          if (rs && rs.ok) sumJson = await rs.json();
+        } catch (e) {}
+      }
+
+      if (!histJson) {
+        try {
+          const fallbackHist = await fetchWithTimeout(`data/upload_history.json?v=${syncTimestamp}`, { cache: "no-store" }, 20000);
+          if (fallbackHist && fallbackHist.ok) histJson = await fallbackHist.json();
+        } catch (e) {}
       }
 
       if (histJson && Array.isArray(histJson.history)) {
@@ -6733,10 +6737,12 @@ function initUploadHistoryEngine() {
     fetchUploadHistory(false);
   }, 1500);
 
-  // Auto-refresh upload history every 30 seconds from live automation runner
+  // Auto-refresh upload history every 5 minutes (prevents 2.5 GB/hr mobile polling & freezes)
   setInterval(() => {
-    fetchUploadHistory(false);
-  }, 30000);
+    if (document.visibilityState === "visible" && !isLiveSyncing) {
+      fetchUploadHistory(false);
+    }
+  }, 300000);
 
   // Also auto-refresh when user returns to tab
   document.addEventListener("visibilitychange", () => {
@@ -6771,20 +6777,30 @@ async function fetchUploadHistory(manualTrigger = false) {
     const timestamp = Date.now();
     let json = null;
 
-    // 1. Fetch direct endpoint first (GitHub Pages / local workspace - 100% verified live data)
+    // 1. Fetch lightweight recent endpoint first (GitHub Pages - instant mobile load)
     try {
-      const res = await fetch(`data/upload_history.json?v=${timestamp}`, { cache: "no-store" });
-      if (res.ok) {
+      const res = await fetchWithTimeout(`data/upload_history_recent.json?v=${timestamp}`, { cache: "no-store" }, 15000);
+      if (res && res.ok) {
         json = await res.json();
       }
     } catch (e) {}
 
-    // 2. Fallback to raw GitHub if needed
+    // 2. Fallback to full upload_history.json on GitHub Pages (only if recent endpoint missing)
     if (!json) {
       try {
-        const rawUrl = `https://raw.githubusercontent.com/maitryshah365-coder/fb-pages-automation/main/docs/data/upload_history.json?v=${timestamp}`;
-        const rawRes = await fetch(rawUrl, { cache: "no-store" });
-        if (rawRes.ok) {
+        const resFull = await fetchWithTimeout(`data/upload_history.json?v=${timestamp}`, { cache: "no-store" }, 25000);
+        if (resFull && resFull.ok) {
+          json = await resFull.json();
+        }
+      } catch (e) {}
+    }
+
+    // 3. Fallback to raw GitHub recent endpoint if needed
+    if (!json) {
+      try {
+        const rawUrl = `https://raw.githubusercontent.com/maitryshah365-coder/fb-pages-automation/main/docs/data/upload_history_recent.json?v=${timestamp}`;
+        const rawRes = await fetchWithTimeout(rawUrl, { cache: "no-store" }, 20000);
+        if (rawRes && rawRes.ok) {
           json = await rawRes.json();
         }
       } catch (e) {}
@@ -6795,8 +6811,7 @@ async function fetchUploadHistory(manualTrigger = false) {
       const prevCount = uploadHistoryData.length;
       uploadHistoryData = records;
 
-      // Dynamic count badges for All, USA, UK, Today
-      const totalCount = records.length;
+      // Dynamic count badges for All, USA, UK, Today (use full server totals when loading lightweight recent feed)
       let usCount = 0;
       let ukCount = 0;
       let todayCount = 0;
@@ -6812,14 +6827,18 @@ async function fetchUploadHistory(manualTrigger = false) {
         }
       }
 
+      const totalCount = json.total_records || json.total_db_posted || records.length;
+      const displayUsCount = (typeof json.total_us_records === "number" && json.total_us_records >= usCount) ? json.total_us_records : usCount;
+      const displayUkCount = (typeof json.total_uk_records === "number" && json.total_uk_records >= ukCount) ? json.total_uk_records : ukCount;
+
       const totalBadge = document.getElementById("historyTotalCountBadge");
       if (totalBadge) totalBadge.innerText = totalCount.toLocaleString();
 
       const usBadge = document.getElementById("historyUSCountBadge");
-      if (usBadge) usBadge.innerText = usCount.toLocaleString();
+      if (usBadge) usBadge.innerText = displayUsCount.toLocaleString();
 
       const ukBadge = document.getElementById("historyUKCountBadge");
-      if (ukBadge) ukBadge.innerText = ukCount.toLocaleString();
+      if (ukBadge) ukBadge.innerText = displayUkCount.toLocaleString();
 
       const todayBadge = document.getElementById("historyTodayCountBadge");
       if (todayBadge) todayBadge.innerText = todayCount.toLocaleString();

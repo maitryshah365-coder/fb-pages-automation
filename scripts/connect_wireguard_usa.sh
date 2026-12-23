@@ -40,6 +40,11 @@ elif [[ "$TARGET_LOC_LOWER" == *"rohini"* ]] || [[ "$TARGET_LOC_LOWER" == *"acco
     TARGET_PUBKEY="rhuoCmHdyYrh0zW3J0YXZK4aN3It7DD26TXlACuWnwU="
     TARGET_REGION_DESC="New York, New York [Account 4 - Rohini Dutt]"
     TARGET_CITY="New York"
+elif [[ "$TARGET_LOC_LOWER" == *"sejal"* ]] || [[ "$TARGET_LOC_LOWER" == *"account_5"* ]] || [[ "$TARGET_LOC_LOWER" == *"usa5"* ]]; then
+    TARGET_ENDPOINT="us-nyc.prod.surfshark.com:51820"
+    TARGET_PUBKEY="rhuoCmHdyYrh0zW3J0YXZK4aN3It7DD26TXlACuWnwU="
+    TARGET_REGION_DESC="New York / US East Gateway [Account 5 - Sejal Soni]"
+    TARGET_CITY="New York"
 elif [[ "$TARGET_LOC_LOWER" == *"kalpesh"* ]] || [[ "$TARGET_LOC_LOWER" == *"account_6"* ]] || [[ "$TARGET_LOC_LOWER" == *"usa6"* ]]; then
     TARGET_ENDPOINT="us-nyc.prod.surfshark.com:51820"
     TARGET_PUBKEY="rhuoCmHdyYrh0zW3J0YXZK4aN3It7DD26TXlACuWnwU="
@@ -73,13 +78,28 @@ else
     TARGET_CITY=""
 fi
 
+# Verified fallback gateway pool (prevents single-endpoint handshake failure from aborting entire slot)
+ALT_ENDPOINT="us-lax.prod.surfshark.com:51820"
+ALT_PUBKEY="m+L7BVQWDwU2TxjfspMRLkRctvmo7fOkd+eVk6KC5lM="
+if [ "$TARGET_ENDPOINT" = "us-lax.prod.surfshark.com:51820" ]; then
+    ALT_ENDPOINT="us-nyc.prod.surfshark.com:51820"
+    ALT_PUBKEY="rhuoCmHdyYrh0zW3J0YXZK4aN3It7DD26TXlACuWnwU="
+fi
+
 MAX_ATTEMPTS=4
 ATTEMPT=1
 CONNECT_SUCCESS=false
 
 while [ $ATTEMPT -le $MAX_ATTEMPTS ]; do
+    CUR_ENDPOINT="$TARGET_ENDPOINT"
+    CUR_PUBKEY="$TARGET_PUBKEY"
+    if [ $ATTEMPT -ge 3 ]; then
+        CUR_ENDPOINT="$ALT_ENDPOINT"
+        CUR_PUBKEY="$ALT_PUBKEY"
+        echo "🔄 Rotating to verified US fallback gateway: $CUR_ENDPOINT"
+    fi
     echo "----------------------------------------------------------"
-    echo "📡 Attempt $ATTEMPT of $MAX_ATTEMPTS: Connecting to $TARGET_ENDPOINT"
+    echo "📡 Attempt $ATTEMPT of $MAX_ATTEMPTS: Connecting to $CUR_ENDPOINT"
     echo "   Profile Intent: $TARGET_REGION_DESC"
     echo "----------------------------------------------------------"
 
@@ -90,21 +110,22 @@ while [ $ATTEMPT -le $MAX_ATTEMPTS ]; do
     cat << EOF | sudo tee /etc/wireguard/wg0.conf > /dev/null
 [Interface]
 Address = 10.14.0.2/16
+MTU = 1380
 PrivateKey = sLFzckN6irubqb0Qm5E7xzSGnyDHOeFiP3orSn6E6nU=
 DNS = 162.252.172.57, 149.154.159.92
 
 [Peer]
-PublicKey = $TARGET_PUBKEY
+PublicKey = $CUR_PUBKEY
 AllowedIPs = 0.0.0.0/0
-Endpoint = $TARGET_ENDPOINT
+Endpoint = $CUR_ENDPOINT
 PersistentKeepalive = 25
 EOF
 
     sudo chmod 600 /etc/wireguard/wg0.conf
 
-    echo "Bringing up WireGuard wg0..."
+    echo "Bringing up WireGuard wg0 (MTU 1380)..."
     if ! sudo wg-quick up wg0; then
-        echo "⚠️ Failed to start WireGuard on $TARGET_ENDPOINT, retrying..."
+        echo "⚠️ Failed to start WireGuard on $CUR_ENDPOINT, retrying..."
         ATTEMPT=$((ATTEMPT + 1))
         sleep 2
         continue

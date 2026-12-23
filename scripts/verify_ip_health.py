@@ -122,11 +122,12 @@ def save_json_cache(filepath, data):
         os.makedirs(os.path.dirname(filepath), exist_ok=True)
         with open(filepath, "w", encoding="utf-8") as f:
             json.dump(data, f, indent=2, ensure_ascii=False)
-        # Also sync to docs/data for live web dashboard visibility
-        docs_copy = os.path.join("docs", filepath)
-        os.makedirs(os.path.dirname(docs_copy), exist_ok=True)
-        with open(docs_copy, "w", encoding="utf-8") as df:
-            json.dump(data, df, indent=2, ensure_ascii=False)
+        # Also sync to docs/data and web/data for live web dashboard visibility
+        for root_dir in ("docs", "web"):
+            mirror_copy = os.path.join(root_dir, filepath)
+            os.makedirs(os.path.dirname(mirror_copy), exist_ok=True)
+            with open(mirror_copy, "w", encoding="utf-8") as df:
+                json.dump(data, df, indent=2, ensure_ascii=False)
     except Exception as e:
         print(f"⚠️ [WARN] Failed to write IP cache to {filepath}: {e}")
 

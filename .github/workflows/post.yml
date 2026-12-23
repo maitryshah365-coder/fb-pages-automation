@@ -30,8 +30,9 @@ on:
   # Staggered offsets ending in 7: 20-min gaps (Zero Collisions & Off-Peak Anti-Drop)
   schedule:
     - cron: "7 2,11,16,21 * * *"   # Account 1 (Meghal Chauhan - Pages 1-15)
-    - cron: "27 2,11,16,21 * * *"  # Account 2 (Mia Shah - Pages 16-30)
-    - cron: "47 2,11,16,21 * * *"  # Account 3 (Radika Patel - Pages 31-45)
+    # ON HOLD (Checkpoint Code 190 - migrating pages to another ID):
+    # - cron: "27 2,11,16,21 * * *"  # Account 2 (Mia Shah - Pages 16-30)
+    # - cron: "47 2,11,16,21 * * *"  # Account 3 (Radika Patel - Pages 31-45)
     - cron: "7 3,12,17,22 * * *"   # Account 4 (Rohini Dutt - Pages 46-60)
     - cron: "27 3,12,17,22 * * *"  # Account 5 (Sejal Soni - Pages 144-158)
     - cron: "47 3,12,17,22 * * *"  # Account 6 (Kalpesh Shah - Pages 159-173)

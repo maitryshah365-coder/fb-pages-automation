@@ -59,18 +59,18 @@ print(f"\nEvaluating recent uploads (Cutoff: {cutoff_4h})...\n")
 
 dispatches = []
 
-# USA Accounts mapping
+# USA Accounts mapping (Mia Shah & Radika Patel ON HOLD due to Checkpoint Code 190)
 usa_accounts = [
     {"name": "Meghal Chauhan (USA)", "flag": "usa1", "workflow": "post.yml"},
-    {"name": "Mia Shah (USA)", "flag": "usa2", "workflow": "post.yml"},
-    {"name": "Radika Patel (USA)", "flag": "usa3", "workflow": "post.yml"},
+    {"name": "Mia Shah (USA)", "flag": "usa2", "workflow": "post.yml", "on_hold": True},
+    {"name": "Radika Patel (USA)", "flag": "usa3", "workflow": "post.yml", "on_hold": True},
     {"name": "Rohini Dutt (USA)", "flag": "usa4", "workflow": "post.yml"},
     {"name": "Sejal Soni (USA)", "flag": "usa5", "workflow": "post.yml"},
     {"name": "Kalpesh Shah (USA)", "flag": "usa6", "workflow": "post.yml"},
     {"name": "Henny Panchal (USA)", "flag": "usa7", "workflow": "post.yml"},
-        {"name": "Kiya Taily (USA)", "flag": "usa8", "workflow": "post.yml"},
-        {"name": "Prince Shah (USA)", "flag": "usa9", "workflow": "post.yml"},
-        {"name": "Sweta Mummu (USA)", "flag": "usa10", "workflow": "post.yml"},
+    {"name": "Kiya Taily (USA)", "flag": "usa8", "workflow": "post.yml"},
+    {"name": "Prince Shah (USA)", "flag": "usa9", "workflow": "post.yml"},
+    {"name": "Sweta Mummu (USA)", "flag": "usa10", "workflow": "post.yml"},
 ]
 
 # UK Accounts mapping
@@ -86,6 +86,9 @@ uk_accounts = [
 
 def check_account_status(acc_info, is_usa):
     name = acc_info["name"]
+    if acc_info.get("on_hold"):
+        print(f"[{name}] ⏸️ ON HOLD (Checkpoint Code 190 - migrating pages). Skipping watchdog dispatch.")
+        return
     pids = account_pages.get(name, [])
     if not pids:
         # Match by partial string
@@ -122,12 +125,12 @@ def check_account_status(acc_info, is_usa):
         # Check if current hour should have had an upload
         should_run = False
         if is_usa:
-            # USA slots windows: [2,3,4], [11,12,13], [16,17,18], [21,22,23]
-            if current_hour in [3, 4, 5, 12, 13, 14, 17, 18, 19, 22, 23, 0]:
+            # USA slots windows: [2,3,4], [11,12,13], [16,17,18], [21,22,23] (plus +2h catch-up grace for GH cron delays)
+            if current_hour in [3, 4, 5, 6, 12, 13, 14, 15, 17, 18, 19, 20, 22, 23, 0, 1]:
                 should_run = True
         else:
-            # UK slots windows: [7,8,9], [12,13,14], [17,18,19], [21,22,23]
-            if current_hour in [8, 9, 10, 13, 14, 15, 18, 19, 20, 22, 23, 0]:
+            # UK slots windows: [7,8,9], [12,13,14], [17,18,19], [21,22,23] (plus +2h catch-up grace for GH cron delays)
+            if current_hour in [8, 9, 10, 11, 13, 14, 15, 16, 18, 19, 20, 22, 23, 0, 1]:
                 should_run = True
 
         if should_run:

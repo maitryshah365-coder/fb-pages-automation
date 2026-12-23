@@ -18,7 +18,7 @@ jobs:
   sync:
     name: Sync Live Meta Graph API Views & Dashboard
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
 
     steps:
       - name: Checkout Repository
