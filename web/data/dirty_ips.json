@@ -321,7 +321,17 @@
       "city": "Unknown",
       "org": "Unknown",
       "hit_count": 1
+    },
+    "217.146.83.115": {
+      "flagged_at": "2026-12-23T18:16:55.704876+00:00",
+      "reasons": [
+        "Flagged in DNSBL: zen.spamhaus.org"
+      ],
+      "country": "GB",
+      "city": "London",
+      "org": "AS25369 Hydra Communications Ltd",
+      "hit_count": 1
     }
   },
-  "updated_at": "2026-12-23T17:47:01.424073+00:00"
+  "updated_at": "2026-12-23T18:16:55.704852+00:00"
 }
