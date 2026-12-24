@@ -463,16 +463,16 @@
       "org": "AS62240 Clouvider Limited",
       "hit_count": 1
     },
-    "195.86.5.3": {
-      "flagged_at": "2026-12-24T22:21:18.137407+00:00",
+    "141.98.100.20": {
+      "flagged_at": "2026-12-24T22:33:47.368656+00:00",
       "reasons": [
         "Flagged in DNSBL: zen.spamhaus.org"
       ],
       "country": "GB",
       "city": "London",
-      "org": "AS212238 Datacamp Limited",
+      "org": "AS9009 M247 Europe SRL",
       "hit_count": 1
     }
   },
-  "updated_at": "2026-12-24T22:21:18.137384+00:00"
+  "updated_at": "2026-12-24T22:33:47.368636+00:00"
 }
