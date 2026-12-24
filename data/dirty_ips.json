@@ -472,7 +472,17 @@
       "city": "London",
       "org": "AS9009 M247 Europe SRL",
       "hit_count": 1
+    },
+    "138.199.29.173": {
+      "flagged_at": "2026-12-24T22:55:17.735981+00:00",
+      "reasons": [
+        "Flagged in DNSBL: zen.spamhaus.org"
+      ],
+      "country": "GB",
+      "city": "London",
+      "org": "AS212238 Datacamp Limited",
+      "hit_count": 1
     }
   },
-  "updated_at": "2026-12-24T22:33:47.368636+00:00"
+  "updated_at": "2026-12-24T22:55:17.735959+00:00"
 }
