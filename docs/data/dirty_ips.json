@@ -473,16 +473,16 @@
       "org": "AS9009 M247 Europe SRL",
       "hit_count": 1
     },
-    "178.238.10.33": {
-      "flagged_at": "2026-12-24T23:08:54.965829+00:00",
+    "45.149.173.227": {
+      "flagged_at": "2026-12-24T23:09:27.632171+00:00",
       "reasons": [
-        "Flagged in DNSBL: zen.spamhaus.org"
+        "Country Mismatch: Detected '', expected 'US'"
       ],
-      "country": "GB",
-      "city": "London",
-      "org": "AS62240 Clouvider Limited",
+      "country": "",
+      "city": "Unknown",
+      "org": "Unknown",
       "hit_count": 1
     }
   },
-  "updated_at": "2026-12-24T23:08:18.329299+00:00"
+  "updated_at": "2026-12-24T23:09:27.632147+00:00"
 }
