@@ -1,14 +1,14 @@
 {
-  "run_id": "51835949260",
-  "run_number": "2367",
-  "completed_at": "2026-12-25T19:45:00.452637+00:00",
+  "run_id": "51836473532",
+  "run_number": "2368",
+  "completed_at": "2026-12-25T19:54:37.575783+00:00",
   "runner_telemetry": {
-    "ip": "91.246.58.177",
+    "ip": "146.70.186.156",
     "city": "New York City",
     "region": "New York",
     "country": "US",
     "loc": "40.7185,-74.0025",
-    "org": "AS62240 Clouvider Limited",
+    "org": "AS9009 M247 Europe SRL",
     "postal": "10013",
     "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
@@ -17,131 +17,135 @@
   "results": [
     {
       "status": "success",
-      "page": "page_188",
-      "drive_file_id": "1-iFl7u6AlikSsf344KwMkUmZ_MR4Tt3F",
-      "facebook_video_id": "3073979869605964",
-      "filename": "The Tiny World Needed A Miracle #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
+      "page": "page_202",
+      "drive_file_id": "1DM6PwQ-XLDrxIx_tWAnOCVUtrQeZg6zr",
+      "facebook_video_id": "1495332511982757",
+      "filename": "This Was An Ambitious Failure #FunnyAnimals #AnimalComedy #Shorts #Reels #ViralVideo #FYP #Trending #ComedyVideo #CuteAnimals._1.mp4",
       "post_type": "reel",
-      "page_id": "1013730745151056",
-      "page_config_name": "page_188",
-      "display_name": "Lighthouse Loop"
+      "page_id": "1011505752046767",
+      "page_config_name": "page_202",
+      "display_name": "Bold Mint Vibes"
     },
     {
       "status": "success",
-      "page": "page_189",
-      "drive_file_id": "1jI_zR6RuyZAGz-74-HKjCvoQb1tR3QVz",
-      "facebook_video_id": "1704019324596159",
-      "filename": "Your SlideBoard if？？？ .mp4",
+      "page": "page_203",
+      "drive_file_id": "1GIgTpbvPHe1up5D6sdgMB3u4v3NwSPuf",
+      "facebook_video_id": "1238619462154787",
+      "filename": "#剧情闪耀星 怎么感觉怪怪的  #shorts.mp4",
       "post_type": "reel",
-      "page_id": "954547437742008",
-      "page_config_name": "page_189",
-      "display_name": "Anderson  Aaron"
+      "page_id": "1009495342239280",
+      "page_config_name": "page_203",
+      "display_name": "Urban Joy Collective"
     },
     {
-      "status": "failed",
-      "page": "page_190",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "773180445889774",
-      "page_config_name": "page_190",
-      "display_name": "James  Jerry"
+      "status": "success",
+      "page": "page_204",
+      "drive_file_id": "1ZwoRyMQCCNz4jKxPEltym7RLBeu8vghR",
+      "facebook_video_id": "2168738864528940",
+      "filename": "Rumi Hello Kitty vs Mira Hello Kitty, who will win？🏆#shorts #sanrio #kpop .mp4",
+      "post_type": "reel",
+      "page_id": "988411587686197",
+      "page_config_name": "page_204",
+      "display_name": "Echo Trail Studio"
     },
     {
       "status": "no_content",
-      "page": "page_191",
+      "page": "page_205",
       "drive_files_seen": 0,
-      "page_id": "826484233883808",
-      "page_config_name": "page_191",
-      "display_name": "Martinez  Tyler"
+      "page_id": "1004210909435635",
+      "page_config_name": "page_205",
+      "display_name": "Richardson  Robert"
+    },
+    {
+      "status": "skipped",
+      "page": "page_207",
+      "reason": "disabled",
+      "page_id": "883354574851891",
+      "page_config_name": "page_207",
+      "display_name": "Torres  Matthew"
     },
     {
       "status": "success",
-      "page": "page_192",
-      "drive_file_id": "1WbMEPIHh_AB_lJBvIIHyCFpLURcOzmVC",
-      "facebook_video_id": "1034570809720880",
-      "filename": "新一代冰雪公主化妆包来了~ 圣诞送给女儿真的太合适了 #圣诞礼物 #宝妈带娃 #冰雪公主 #送女儿的礼物 .mp4",
-      "post_type": "reel",
-      "page_id": "852273631305168",
-      "page_config_name": "page_192",
-      "display_name": "price  John"
-    },
-    {
-      "status": "no_content",
-      "page": "page_193",
-      "drive_files_seen": 0,
-      "page_id": "866282973229898",
-      "page_config_name": "page_193",
-      "display_name": "Peterson  Jack"
+      "page": "page_208",
+      "drive_file_id": "1k6Gp0rRPpRSOmbhV7z2LdBI7_QmeIfKH",
+      "facebook_video_id": "2291809004699236",
+      "filename": "自从有了跳舞毯，手机和电视都不香了，每天10分钟相当于跳绳1000个，全家还能一起运动。 #运动  #儿童运动  #在家运动   .mp4",
+      "post_type": "classic_video",
+      "page_id": "761811347026583",
+      "page_config_name": "page_208",
+      "display_name": "price  Matthew"
     },
     {
       "status": "success",
-      "page": "page_195",
-      "drive_file_id": "1V6orzmVvoA32t7BOCqveiWuhnOTtEd0Z",
-      "facebook_video_id": "1157122773771921",
-      "filename": "Amazing video #Shorts #Docter #Tretmante #Spa #Health  (426).mp4",
+      "page": "page_209",
+      "drive_file_id": "1JCQmgzUGzPKAVpDh6k0b6t4npWcWfxSG",
+      "facebook_video_id": "1882405732976888",
+      "filename": "爸爸沉迷看手机，给闺女穿衣服成这样了！ .mp4",
       "post_type": "reel",
-      "page_id": "874862069037201",
-      "page_config_name": "page_195",
-      "display_name": "Miller  Louis"
+      "page_id": "415000781686090",
+      "page_config_name": "page_209",
+      "display_name": "Space House"
     },
     {
       "status": "success",
-      "page": "page_196",
-      "drive_file_id": "1HsGCBXlkWJU3wrRqtRTk13IXF-FmapeU",
-      "facebook_video_id": "29496997183290405",
-      "filename": "The Hidden World Was Real All Along #MysteryBox #HiddenWorld #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #WatchTillEnd #Transformation..mp4",
+      "page": "page_210",
+      "drive_file_id": "1jiBt5SKtELZVw9tBF3WM3TviN8A8yGfY",
+      "facebook_video_id": "1901065027585705",
+      "filename": "The Hidden World Finally Opened #MysteryBox #HiddenWorld #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #WatchTillEnd #Transformation..mp4",
       "post_type": "reel",
-      "page_id": "661721827032657",
-      "page_config_name": "page_196",
-      "display_name": "Ascend Collective"
+      "page_id": "375153609011898",
+      "page_config_name": "page_210",
+      "display_name": "Prime Authority"
     },
     {
       "status": "success",
-      "page": "page_197",
-      "drive_file_id": "1BeuOxxEIwz1g9m3bAIw6qQmFlZcInzin",
-      "facebook_video_id": "2233637120870691",
-      "filename": "夜光兔兔， #爆款热卖中 #创意手工diy .mp4",
+      "page": "page_211",
+      "drive_file_id": "1sCioBY6FeIbBq2UT8mwHiFCf-Zjagx98",
+      "facebook_video_id": "1721010859527446",
+      "filename": "What Happened Next Shocked Everyone When Nobody Was Watching #Wildlife #Nature #WildAnimals #AnimalWorld #Survival #NatureLovers #AnimalKingdom #Shorts..mp4",
       "post_type": "reel",
-      "page_id": "561105803741890",
-      "page_config_name": "page_197",
-      "display_name": "Moonlit Chronicles"
+      "page_id": "372800862573826",
+      "page_config_name": "page_211",
+      "display_name": "Yourself Creative"
     },
     {
-      "status": "failed",
-      "page": "page_198",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "406899832518042",
-      "page_config_name": "page_198",
-      "display_name": "Bird Beyond"
+      "status": "success",
+      "page": "page_212",
+      "drive_file_id": "1bL01Bc8X1HlmAp2voGqsWplQsaK9hqr1",
+      "facebook_video_id": "1485190926461659",
+      "filename": "Woow Smart protection from a plastic bottle. _1.mp4",
+      "post_type": "reel",
+      "page_id": "369649349554622",
+      "page_config_name": "page_212",
+      "display_name": "Promise Your"
     },
     {
-      "status": "failed",
-      "page": "page_199",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
-      "page_id": "401091649748910",
-      "page_config_name": "page_199",
-      "display_name": "Land Butter"
+      "status": "success",
+      "page": "page_213",
+      "drive_file_id": "1VVT9Rjp_GedXubF4hTd1ZljD-fKxB3Fx",
+      "facebook_video_id": "1703174358009319",
+      "filename": "This game is so fun ✨🙌.mp4",
+      "post_type": "reel",
+      "page_id": "351521491370127",
+      "page_config_name": "page_213",
+      "display_name": "Vault Momentum"
     },
     {
-      "status": "no_content",
-      "page": "page_200",
-      "drive_files_seen": 0,
-      "page_id": "371083622749739",
-      "page_config_name": "page_200",
-      "display_name": "Diary Inner"
-    },
-    {
-      "status": "no_content",
-      "page": "page_201",
-      "drive_files_seen": 0,
-      "page_id": "147040598502477",
-      "page_config_name": "page_201",
-      "display_name": "Chuckle Corner"
+      "status": "success",
+      "page": "page_214",
+      "drive_file_id": "11EtAddHRHQvXOVB9vgCa5lyi2VSnnt3e",
+      "facebook_video_id": "4709738092574560",
+      "filename": "The Mini World Is Under Attack #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival._1.mp4",
+      "post_type": "reel",
+      "page_id": "301772966352891",
+      "page_config_name": "page_214",
+      "display_name": "Vault Republic"
     }
   ],
   "stats": {
-    "total": 13,
-    "success": 6,
-    "skipped": 4,
-    "failed": 3
+    "total": 12,
+    "success": 10,
+    "skipped": 2,
+    "failed": 0
   }
 }
