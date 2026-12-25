@@ -1,9 +1,9 @@
 {
-  "run_id": "51733634344",
-  "run_number": "2348",
-  "completed_at": "2026-12-25T06:12:32.692991+00:00",
+  "run_id": "51735801340",
+  "run_number": "2349",
+  "completed_at": "2026-12-25T06:21:21.510824+00:00",
   "runner_telemetry": {
-    "ip": "89.187.187.79",
+    "ip": "89.187.187.84",
     "city": "Los Angeles",
     "region": "California",
     "country": "US",
@@ -16,190 +16,148 @@
   "dry_run": false,
   "results": [
     {
-      "status": "success",
-      "page": "page_215",
-      "drive_file_id": "1zOK9rIm2wQsq3MSvWkbGobXaDselczk1",
-      "facebook_video_id": "1192604156680383",
-      "filename": "The Hidden Relic Of A Lost Civilization #LostCivilization #AncientRelic #WatchTillEnd #Reveal #Shorts #ViralVideo #FYP #History #HiddenDiscovery..mp4",
-      "post_type": "reel",
-      "page_id": "996405356891083",
-      "page_config_name": "page_215",
-      "display_name": "Im notty"
+      "status": "no_content",
+      "page": "page_1",
+      "drive_files_seen": 0,
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
     },
     {
       "status": "no_content",
-      "page": "page_216",
+      "page": "page_2",
       "drive_files_seen": 0,
-      "page_id": "1026889467171748",
-      "page_config_name": "page_216",
-      "display_name": "Sunny Grove"
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
     },
     {
       "status": "no_content",
-      "page": "page_217",
+      "page": "page_3",
       "drive_files_seen": 0,
-      "page_id": "1003468442850164",
-      "page_config_name": "page_217",
-      "display_name": "North Light"
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
+    },
+    {
+      "status": "failed",
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
+    },
+    {
+      "status": "no_content",
+      "page": "page_5",
+      "drive_files_seen": 0,
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
     },
     {
       "status": "success",
-      "page": "page_218",
-      "drive_file_id": "1WHCgersS-6gKiiksw4wB4eqxQvsCHD2K",
-      "facebook_video_id": "2765453210536301",
-      "filename": "#快手热点 这就叫做英俊潇洒！帅不帅你们说得算！ #人才哥  #shorts.mp4",
+      "page": "page_6",
+      "drive_file_id": "1lkhGO4_jf5NS8QG2MVTADh9sueEnS5Kz",
+      "facebook_video_id": "1816992492738044",
+      "filename": "金属探知機で隠された鍵を探すww #ネタ #shorts #クレーンゲーム #ufoキャッチャー #自宅 #clawmachine #arcade #iphone #マイクラ #minecraft .mp4",
       "post_type": "reel",
-      "page_id": "952747524593552",
-      "page_config_name": "page_218",
-      "display_name": "Wild berry Wave"
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
+    },
+    {
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
     },
     {
       "status": "success",
-      "page": "page_219",
-      "drive_file_id": "1ZtJlV0XkSxVLTZlKJzzFihN5FvicupXA",
-      "facebook_video_id": "1180157147838677",
-      "filename": "Is this the arm strength of a high-altitude electrician #AccidentWarning #HighAltitudeWork #Electrician #SmartSafetyHarness_5..mp4",
+      "page": "page_8",
+      "drive_file_id": "1-1ufwfYg8yjzXPSM2QMyv4tYBgtr88Z-",
+      "facebook_video_id": "1350900730495808",
+      "filename": "watch end dog  vs dog food challenge🤔#foodchallenge #food#challenge .mp4",
       "post_type": "reel",
-      "page_id": "866153719912084",
-      "page_config_name": "page_219",
-      "display_name": "Hill  Alexander"
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
     },
     {
       "status": "success",
-      "page": "page_220",
-      "drive_file_id": "1z1bmYWxFKQFau9Gi-Olw2W6RfAoDd1TM",
-      "facebook_video_id": "1144845261692859",
-      "filename": "#Robot #IntelligentRobot #RobotGirlfriend #BeautifulRobot #shorts #Trend #Ai (422).mp4",
+      "page": "page_9",
+      "drive_file_id": "1bOMb68IuAMeKJIgb8ieKPkGUi7GVWBru",
+      "facebook_video_id": "29489338814057089",
+      "filename": "Rat trap⧸Mouse trap with scrap plastic barrel #rat #mouse .mp4",
       "post_type": "reel",
-      "page_id": "788708754335042",
-      "page_config_name": "page_220",
-      "display_name": "Wilson  Carl"
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
     },
     {
       "status": "success",
-      "page": "page_221",
-      "drive_file_id": "19AzXWVa6l7n2ocKmMolzCgADdHP-nYH9",
-      "facebook_video_id": "1627424899150670",
-      "filename": "#The Mysterious Charm of Bronze Bells #Ethnic Cultural Traditions and Customs #Exploring Mysterious Folk Culture #Shorts #Trend  (426).mp4",
+      "page": "page_10",
+      "drive_file_id": "1UUzmrGHx4pVcgvES7BBxNAXRw-GF5iU4",
+      "facebook_video_id": "1838105490732148",
+      "filename": "sweet treats with this sleeping granny #asmr _8.mp4",
       "post_type": "reel",
-      "page_id": "772689822603711",
-      "page_config_name": "page_221",
-      "display_name": "Bryant  Mark"
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
     },
     {
       "status": "success",
-      "page": "page_222",
-      "drive_file_id": "19aJ_tPfJYX1o-6xRRVX00hdoTHcu7w9Q",
-      "facebook_video_id": "1888458532307664",
-      "filename": "#Shorts #Funny #Fun #Games (380).mp4",
+      "page": "page_11",
+      "drive_file_id": "1DTSnR0fP2Rn3i4GAsjw2R5fhx7Ve23c5",
+      "facebook_video_id": "3450392075267912",
+      "filename": "Wrong Scissors 😂 .mp4",
       "post_type": "reel",
-      "page_id": "850337021495810",
-      "page_config_name": "page_222",
-      "display_name": "Jones  Jason"
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
+    },
+    {
+      "status": "no_content",
+      "page": "page_12",
+      "drive_files_seen": 0,
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
+    },
+    {
+      "status": "no_content",
+      "page": "page_13",
+      "drive_files_seen": 0,
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
+    },
+    {
+      "status": "no_content",
+      "page": "page_14",
+      "drive_files_seen": 0,
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
     },
     {
       "status": "success",
-      "page": "page_223",
-      "drive_file_id": "150KF3lRrMECP9fIxwytLF_qUaWfNfL2b",
-      "facebook_video_id": "1855221738863838",
-      "filename": "#Robot #IntelligentRobot #RobotGirlfriend #BeautifulRobot #shorts #Trend #Ai (1115).mp4",
-      "post_type": "reel",
-      "page_id": "874146345775704",
-      "page_config_name": "page_223",
-      "display_name": "Ramirez  Gary"
-    },
-    {
-      "status": "success",
-      "page": "page_224",
-      "drive_file_id": "1JO8_Llk36d07UtaLID3kOuQe-5DCQs77",
-      "facebook_video_id": "2388829491873883",
-      "filename": "#Make sure to watch until the end! #PositiveEnergy #Shorts #health (415).mp4",
+      "page": "page_15",
+      "drive_file_id": "1BLllhhLHGMwMMv4SUGL5rLTRwHrw3pv-",
+      "facebook_video_id": "3110918222592711",
+      "filename": "可恶的后妈太凶了 #影画演绎未来之星 #快成长计划 .mp4",
       "post_type": "classic_video",
-      "page_id": "781224978415322",
-      "page_config_name": "page_224",
-      "display_name": "Henderson  Samuel"
-    },
-    {
-      "status": "success",
-      "page": "page_225",
-      "drive_file_id": "10fJxksU26XUnTRWzhiJ5pZx7VCnPWBdh",
-      "facebook_video_id": "3834029523422157",
-      "filename": "The turkey CHASE😳! #challenge #family #viral .mp4",
-      "post_type": "reel",
-      "page_id": "847631365096505",
-      "page_config_name": "page_225",
-      "display_name": "Gray  Carl"
-    },
-    {
-      "status": "success",
-      "page": "page_226",
-      "drive_file_id": "1HdripITzR19FhW-R-NGT9Q_oXj2SRXwT",
-      "facebook_video_id": "1506211138268639",
-      "filename": "Kpop Darts Drill IQ .mp4",
-      "post_type": "reel",
-      "page_id": "467050363166917",
-      "page_config_name": "page_226",
-      "display_name": "Spot The"
-    },
-    {
-      "status": "no_content",
-      "page": "page_227",
-      "drive_files_seen": 0,
-      "page_id": "493924997136507",
-      "page_config_name": "page_227",
-      "display_name": "Thumb News"
-    },
-    {
-      "status": "no_content",
-      "page": "page_228",
-      "drive_files_seen": 0,
-      "page_id": "468003289734078",
-      "page_config_name": "page_228",
-      "display_name": "Vibe Mom"
-    },
-    {
-      "status": "no_content",
-      "page": "page_229",
-      "drive_files_seen": 0,
-      "page_id": "505907795933113",
-      "page_config_name": "page_229",
-      "display_name": "Kit Love"
-    },
-    {
-      "status": "success",
-      "page": "page_230",
-      "drive_file_id": "1xbMnZWxkTsutbHtdD288A2jTKn5dNPHV",
-      "facebook_video_id": "1725853555926320",
-      "filename": "The Mini Civilization Survived Another Crisis #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
-      "post_type": "reel",
-      "page_id": "407202662477910",
-      "page_config_name": "page_230",
-      "display_name": "Crown Narrative"
-    },
-    {
-      "status": "success",
-      "page": "page_231",
-      "drive_file_id": "1c7rvEJMBvknLGHBM5KW2Kr0Y7-oTYvAN",
-      "facebook_video_id": "2427368071425740",
-      "filename": "This Dog Needs Supervision #FunnyDog #GoldenRetriever #DogComedy #Shorts #Reels #ViralVideo #FYP #CuteDogs #Trending #DogLife..mp4",
-      "post_type": "reel",
-      "page_id": "367094609819542",
-      "page_config_name": "page_231",
-      "display_name": "Dominion House"
-    },
-    {
-      "status": "no_content",
-      "page": "page_232",
-      "drive_files_seen": 0,
-      "page_id": "346049431926024",
-      "page_config_name": "page_232",
-      "display_name": "Grain After"
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
-    "total": 18,
-    "success": 12,
-    "skipped": 6,
-    "failed": 0
+    "total": 15,
+    "success": 6,
+    "skipped": 7,
+    "failed": 2
   }
 }
