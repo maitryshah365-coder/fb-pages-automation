@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 """
 Pre-Flight IP Health & Meta Reputation Auditor
-Verifies IP geolocation, checks against Meta edge challenges,
-and ensures egress IP is 100% clean and unflagged before uploading.
+Verifies IP geolocation and checks against Meta edge challenges.
+Avoids false-positive permanent blacklisting from rate-limited geo APIs
+or SMTP-only DNS blacklists (e.g. Spamhaus PBL on shared egress ranges).
 """
 
+import os
 import sys
 import json
-import argparse
-import requests
 import socket
+import argparse
+from datetime import datetime, timezone
+import requests
 
 if hasattr(sys.stdout, "reconfigure"):
     try:
@@ -18,75 +21,104 @@ if hasattr(sys.stdout, "reconfigure"):
     except Exception:
         pass
 
+DIRTY_IPS_FILE = "data/dirty_ips.json"
+CLEAN_IPS_FILE = "data/clean_ips.json"
+
+
 def get_telemetry():
-    """Fetches public IP telemetry from redundant endpoints."""
-    endpoints = [
-        "https://ipinfo.io/json",
-        "https://ipapi.co/json",
-        "https://api.ipify.org?format=json"
+    """Fetches public IP telemetry with multi-provider fallback."""
+    providers = [
+        ("https://ipinfo.io/json", lambda d: {
+            "ip": d.get("ip", ""),
+            "city": d.get("city", ""),
+            "region": d.get("region", ""),
+            "country": (d.get("country") or "").strip().upper(),
+            "org": d.get("org", ""),
+        }),
+        ("https://freeipapi.com/api/json", lambda d: {
+            "ip": d.get("ipAddress", ""),
+            "city": d.get("cityName", ""),
+            "region": d.get("regionName", ""),
+            "country": (d.get("countryCode") or d.get("country") or "").strip().upper(),
+            "org": d.get("isp") or d.get("asnOrganization") or "Unknown",
+        }),
+        ("https://ipapi.co/json", lambda d: {
+            "ip": d.get("ip", ""),
+            "city": d.get("city", ""),
+            "region": d.get("region", ""),
+            "country": (d.get("country") or "").strip().upper(),
+            "org": d.get("org", ""),
+        }),
+        ("https://ifconfig.co/json", lambda d: {
+            "ip": d.get("ip", ""),
+            "city": d.get("city", ""),
+            "region": d.get("region_name", ""),
+            "country": (d.get("country_iso") or "").strip().upper(),
+            "org": d.get("asn_org", ""),
+        }),
     ]
-    for url in endpoints:
+    partial = {}
+    for url, parser in providers:
         try:
-            resp = requests.get(url, timeout=5)
+            resp = requests.get(url, timeout=6, headers={"User-Agent": "curl/8.0"})
             if resp.status_code == 200:
-                data = resp.json()
-                if "ip" in data:
-                    return data
+                parsed = parser(resp.json())
+                if parsed.get("ip") and parsed.get("country"):
+                    return parsed
+                if parsed.get("ip") and not partial:
+                    partial = parsed
         except Exception:
             continue
-    return {}
+    return partial
+
 
 def check_meta_reputation():
     """
     Sends handshake pings to Meta endpoints to verify the IP
-    is not shadow-banned, captcha-challenged, or blocked by Cloudflare/Meta edge.
+    is not blocked by Cloudflare/Meta edge or security checkpoints.
     """
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "en-US,en;q=0.9",
     }
-    
+
     meta_urls = [
         "https://graph.facebook.com",
-        "https://m.facebook.com"
+        "https://m.facebook.com",
     ]
-    
+
     results = {}
     for url in meta_urls:
         try:
-            res = requests.get(url, headers=headers, timeout=6, allow_redirects=True)
+            res = requests.get(url, headers=headers, timeout=8, allow_redirects=True)
             status = res.status_code
             content = res.text.lower()
-            
-            # Signs of dirty IP: Cloudflare 403, Meta Security Check, Bot Challenge
+
             if status in [403, 429]:
-                results[url] = {"clean": False, "status": status, "reason": f"HTTP {status} Blocked"}
+                results[url] = {"clean": False, "hard_block": True, "status": status, "reason": f"HTTP {status} Blocked"}
             elif "security check" in content or "bot challenge" in content or "unusual traffic" in content:
-                results[url] = {"clean": False, "status": status, "reason": "Meta Security Checkpoint Triggered"}
+                results[url] = {"clean": False, "hard_block": True, "status": status, "reason": "Meta Security Checkpoint Triggered"}
             else:
-                results[url] = {"clean": True, "status": status, "reason": "Clean Response"}
+                results[url] = {"clean": True, "hard_block": False, "status": status, "reason": "Clean Response"}
         except requests.exceptions.RequestException as e:
-            results[url] = {"clean": False, "status": 0, "reason": f"Connection Error: {e}"}
-            
+            results[url] = {"clean": False, "hard_block": False, "status": 0, "reason": f"Connection Error: {e}"}
+
     is_all_clean = all(r["clean"] for r in results.values())
     return is_all_clean, results
 
+
 def check_dnsbl_reputation(ip):
-    """Checks IP against popular DNS blacklists."""
+    """Informational DNSBL check (warnings only — SMTP lists often flag clean shared NAT egress)."""
     try:
-        parts = ip.split('.')
+        parts = ip.split(".")
         if len(parts) != 4:
             return True, "Skipped (non-IPv4)"
-        reversed_ip = '.'.join(reversed(parts))
+        reversed_ip = ".".join(reversed(parts))
     except Exception:
         return True, "Skipped"
 
-    blacklists = [
-        "zen.spamhaus.org",
-        "bl.spamcop.net"
-    ]
-    
+    blacklists = ["zen.spamhaus.org", "bl.spamcop.net"]
     flagged = []
     for bl in blacklists:
         query = f"{reversed_ip}.{bl}"
@@ -99,14 +131,9 @@ def check_dnsbl_reputation(ip):
             pass
 
     if flagged:
-        return False, f"Flagged in DNSBL: {', '.join(flagged)}"
+        return False, f"Listed in SMTP DNSBL (info only): {', '.join(flagged)}"
     return True, "Clean (Not listed in Spamhaus/Spamcop)"
 
-import os
-from datetime import datetime, timezone
-
-DIRTY_IPS_FILE = "data/dirty_ips.json"
-CLEAN_IPS_FILE = "data/clean_ips.json"
 
 def load_json_cache(filepath):
     if os.path.exists(filepath):
@@ -117,12 +144,12 @@ def load_json_cache(filepath):
             return {}
     return {}
 
+
 def save_json_cache(filepath, data):
     try:
         os.makedirs(os.path.dirname(filepath), exist_ok=True)
         with open(filepath, "w", encoding="utf-8") as f:
             json.dump(data, f, indent=2, ensure_ascii=False)
-        # Also sync to docs/data and web/data for live web dashboard visibility
         for root_dir in ("docs", "web"):
             mirror_copy = os.path.join(root_dir, filepath)
             os.makedirs(os.path.dirname(mirror_copy), exist_ok=True)
@@ -130,6 +157,7 @@ def save_json_cache(filepath, data):
                 json.dump(data, df, indent=2, ensure_ascii=False)
     except Exception as e:
         print(f"⚠️ [WARN] Failed to write IP cache to {filepath}: {e}")
+
 
 def record_dirty_ip(ip, reasons, country, city, org):
     cache = load_json_cache(DIRTY_IPS_FILE)
@@ -142,9 +170,10 @@ def record_dirty_ip(ip, reasons, country, city, org):
         "country": country,
         "city": city,
         "org": org,
-        "hit_count": cache["dirty_ips"].get(ip, {}).get("hit_count", 0) + 1
+        "hit_count": cache["dirty_ips"].get(ip, {}).get("hit_count", 0) + 1,
     }
     save_json_cache(DIRTY_IPS_FILE, cache)
+
 
 def record_clean_ip(ip, country, city, org):
     cache = load_json_cache(CLEAN_IPS_FILE)
@@ -156,9 +185,10 @@ def record_clean_ip(ip, country, city, org):
         "country": country,
         "city": city,
         "org": org,
-        "success_count": cache["clean_ips"].get(ip, {}).get("success_count", 0) + 1
+        "success_count": cache["clean_ips"].get(ip, {}).get("success_count", 0) + 1,
     }
     save_json_cache(CLEAN_IPS_FILE, cache)
+
 
 def main():
     parser = argparse.ArgumentParser(description="Pre-Flight IP Health & Reputation Auditor")
@@ -171,7 +201,6 @@ def main():
     print("🔍 PRE-FLIGHT IP HEALTH & META REPUTATION AUDITOR")
     print("==================================================================")
 
-    # 1. Telemetry
     telemetry = get_telemetry()
     ip = telemetry.get("ip", "Unknown")
     city = telemetry.get("city", "Unknown")
@@ -184,21 +213,20 @@ def main():
     print(f"📍 Network/ISP:      {org}")
     print("------------------------------------------------------------------")
 
-    # 2. FAST CACHE CHECK: Is this IP already in our Persistent Dirty Blacklist?
+    # Fast cache check: ONLY honor genuine Meta edge blocks (HTTP 403/429 or Security Checkpoint)
     dirty_cache = load_json_cache(DIRTY_IPS_FILE).get("dirty_ips", {})
     if ip in dirty_cache:
         bad_info = dirty_cache[ip]
-        flagged_date = bad_info.get("flagged_at", "recently")
-        prior_reasons = bad_info.get("reasons", ["Unknown reason"])
-        hits = bad_info.get("hit_count", 1) + 1
-        record_dirty_ip(ip, prior_reasons, country, city, org)
-        print("🚨 [INSTANT CACHE HIT] IP IS ON OUR DIRTY BLACKLIST!")
-        print(f"   • Previously flagged at: {flagged_date}")
-        print(f"   • Prior failure reasons: {prior_reasons}")
-        print(f"   • Hit count: {hits}")
-        print("⚡ Skipping redundant network tests — immediate auto-rotation triggered!")
-        print("==================================================================")
-        sys.exit(1)
+        prior_reasons = bad_info.get("reasons", [])
+        is_real_block = any(
+            ("403" in r or "429" in r or "checkpoint" in r.lower())
+            for r in prior_reasons
+        )
+        if is_real_block:
+            record_dirty_ip(ip, prior_reasons, country, city, org)
+            print("🚨 [CACHE HIT] IP has a confirmed Meta edge block!")
+            print(f"   • Prior failure reasons: {prior_reasons}")
+            sys.exit(1)
 
     report = {
         "ip": ip,
@@ -206,29 +234,35 @@ def main():
         "country": country,
         "org": org,
         "passed": False,
-        "reasons": []
+        "reasons": [],
+        "warnings": [],
     }
+    has_hard_meta_block = False
 
-    # 3. Hard Block Non-VPN GitHub/Microsoft Azure Datacenter Runner IPs (AS8075)
+    # Hard block raw GitHub/Azure runner IPs
     org_lower = (org or "").lower()
     if "as8075" in org_lower or "microsoft" in org_lower:
-        err = f"Blocked Datacenter/GitHub Runner IP ({ip} / {org}) — MUST use VPN IP!"
+        err = f"Blocked Datacenter/GitHub Runner IP ({ip} / {org})"
         print(f"❌ [BLOCKED] {err}")
         report["reasons"].append(err)
 
-    # 4. Country Verification
+    # Country verification (do NOT permanently blacklist on transient empty geo lookup)
     if args.require_country:
         req_c = args.require_country.strip().upper()
-        if country != req_c:
+        if not country:
+            err = f"Transient geo lookup failure (empty country) for {ip}"
+            print(f"⚠️ [RETRY] {err}")
+            report["reasons"].append(err)
+        elif country != req_c:
             err = f"Country Mismatch: Detected '{country}', expected '{req_c}'"
             print(f"❌ [FAIL] {err}")
             report["reasons"].append(err)
         else:
             print(f"✅ [PASS] Country Verified: Matches target '{req_c}'")
 
-    # 5. Meta Reputation Handshake
+    # Meta Edge Reputation Handshake (authoritative signal!)
     print("⏳ Probing Meta Edge Endpoints for IP reputation...")
-    meta_clean, meta_results = check_meta_reputation()
+    _, meta_results = check_meta_reputation()
     for u, res in meta_results.items():
         if res["clean"]:
             print(f"✅ [PASS] {u} -> Status {res['status']} ({res['reason']})")
@@ -236,36 +270,47 @@ def main():
             err = f"Meta Edge Block on {u}: {res['reason']}"
             print(f"❌ [DIRTY] {err}")
             report["reasons"].append(err)
+            if res.get("hard_block"):
+                has_hard_meta_block = True
 
-    # 6. DNSBL Spamhaus / Abuse Check (HARD REJECT — triggers auto-rotation!)
+    # DNSBL check is informational ONLY (SMTP blacklists commonly flag clean shared NAT IPs)
     if ip != "Unknown":
-        print(f"⏳ Checking DNSBL Reputation for {ip}...")
+        print(f"⏳ Checking DNSBL Reputation (informational) for {ip}...")
         dns_clean, dns_msg = check_dnsbl_reputation(ip)
         if dns_clean:
             print(f"✅ [PASS] Spam Blacklists: {dns_msg}")
         else:
-            print(f"❌ [DIRTY] Spam Blacklists: {dns_msg}")
-            report["reasons"].append(dns_msg)
+            print(f"⚠️ [WARN] {dns_msg} — NOT blocking because Meta endpoints decide reachability.")
+            report["warnings"].append(dns_msg)
 
-    # Final Determination
+    if args.output_json:
+        try:
+            with open(args.output_json, "w", encoding="utf-8") as fp:
+                json.dump(report, fp, indent=2)
+        except Exception:
+            pass
+
     if not report["reasons"]:
         report["passed"] = True
         record_clean_ip(ip, country, city, org)
         print("==================================================================")
         print("🎉 STATUS: 100% HEALTHY & CLEAN IP! SAFE TO PROCEED WITH UPLOADS.")
-        print("💾 Recorded into Clean IP Trust Cache.")
         print("==================================================================")
         sys.exit(0)
+
+    report["passed"] = False
+    if has_hard_meta_block and ip != "Unknown":
+        record_dirty_ip(ip, [r for r in report["reasons"] if "Meta Edge Block" in r], country, city, org)
+        print(f"💾 Recorded confirmed Meta-blocked IP {ip} to {DIRTY_IPS_FILE}")
     else:
-        report["passed"] = False
-        record_dirty_ip(ip, report["reasons"], country, city, org)
-        print("==================================================================")
-        print("🚨 STATUS: IP FAILED HEALTH AUDIT! AUTO-ROTATION REQUIRED.")
-        for r in report["reasons"]:
-            print(f"   • {r}")
-        print(f"💾 Added {ip} to persistent dirty blacklist ({DIRTY_IPS_FILE})")
-        print("==================================================================")
-        sys.exit(1)
+        print(f"ℹ️ Not blacklisting {ip} permanently (no confirmed Meta 403/429/checkpoint block).")
+    print("==================================================================")
+    print("🚨 STATUS: IP FAILED HEALTH AUDIT! AUTO-ROTATION REQUIRED.")
+    for r in report["reasons"]:
+        print(f"   • {r}")
+    print("==================================================================")
+    sys.exit(1)
+
 
 if __name__ == "__main__":
     main()

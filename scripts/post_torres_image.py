@@ -76,6 +76,8 @@ def load_page_config() -> Dict[str, Any]:
         
     for p in cfg.get("pages", []):
         if str(p.get("page_id")) == TARGET_PAGE_ID or "torres" in p.get("display_name", "").lower():
+            if not p.get("enabled", True) and os.environ.get("TORRES_RESUME_OVERRIDE") != "RESUME":
+                raise RuntimeError(f"Page {TARGET_PAGE_ID} ({TARGET_PAGE_NAME}) is currently ON HOLD (enabled: false). Aborting image upload.")
             return {
                 "page_id": str(p["page_id"]),
                 "display_name": p.get("display_name", TARGET_PAGE_NAME),

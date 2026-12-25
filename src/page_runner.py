@@ -77,10 +77,10 @@ class PageRunner:
 
         db_run_id = self.db.start_run(page_id, run_id=run_uuid, runner_telemetry=self.runner_telemetry)
 
-        # 1. Enforce daily limit guard
+        # 1. Enforce daily limit guard (SQLite DB first — fast local check)
         today_posts = self.db.get_today_upload_count(page_id)
         if today_posts >= page.daily_limit:
-            msg = f"Daily limit reached ({today_posts}/{page.daily_limit} posts today). Skipping."
+            msg = f"Daily limit reached ({today_posts}/{page.daily_limit} posts today in DB). Skipping."
             logger.info(f"[{page_name}] {msg}")
             self.db.finish_run(db_run_id, status="skipped", error_message=msg, runner_telemetry=self.runner_telemetry)
             return {"status": "skipped", "page": page_name, "reason": msg}
@@ -93,6 +93,24 @@ class PageRunner:
             self.db.finish_run(db_run_id, status="failed", error_message=err, runner_telemetry=self.runner_telemetry)
             self.notifier.send_failure(page_name, None, err)
             return {"status": "failed", "page": page_name, "error": err}
+
+        # 2b. Authoritative live Meta Graph API daily cap check (prevents >daily_limit even after DB races)
+        if not self.dry_run and access_token:
+            try:
+                fb_guard_client = FacebookClient(page_access_token=access_token)
+                meta_today_posts = fb_guard_client.get_today_published_video_count(page_id)
+                if meta_today_posts >= page.daily_limit:
+                    msg = (
+                        f"Daily limit reached on live Meta Graph API "
+                        f"({meta_today_posts}/{page.daily_limit} unique videos today UTC, DB={today_posts}). Skipping."
+                    )
+                    logger.info(f"[{page_name}] 🛡️ {msg}")
+                    self.db.finish_run(db_run_id, status="skipped", error_message=msg, runner_telemetry=self.runner_telemetry)
+                    return {"status": "skipped", "page": page_name, "reason": msg}
+                if meta_today_posts > today_posts:
+                    logger.info(f"[{page_name}] Live Meta count ({meta_today_posts}) > DB count ({today_posts}); still under limit {page.daily_limit}.")
+            except Exception as guard_err:
+                logger.warning(f"[{page_name}] Meta live cap check skipped due to transient error: {guard_err}")
 
         # 3. Find next unposted video in Drive
         if not page.drive_folder_id or "REPLACE" in page.drive_folder_id:

@@ -54,7 +54,8 @@ pages:
 - page_id: '883354574851891'
   name: page_207
   display_name: Torres  Matthew
-  enabled: true
+  enabled: false
+  hold_reason: "Paused per owner request (2026-12-25) - do not upload until explicitly resumed"
   drive_folder_id: 16bXczJ2Wu8wX_GDe5vpzwDHNhyyu2plx
   image_drive_folder_id: 1AzUT8dYrM-prxF72E7ONi8zOof0hsHlT
   daily_limit: 4

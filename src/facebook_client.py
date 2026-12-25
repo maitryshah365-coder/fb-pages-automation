@@ -256,3 +256,33 @@ class FacebookClient:
         if res.ok:
             return res.json().get("data", [])
         return []
+
+    def get_today_published_video_count(self, page_id: str) -> int:
+        """
+        Queries live Meta Graph API for UNIQUE videos/reels published TODAY (UTC) on this Page.
+        Used as the authoritative hard-cap guard so a page can NEVER exceed daily_limit (e.g. 4/day),
+        even if local SQLite state was temporarily missing rows.
+        Returns 0 on read error (fail-open so a transient read timeout does not block valid posts).
+        """
+        from datetime import datetime, timezone
+        today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        seen_ids = set()
+        for edge in ("video_reels", "videos"):
+            try:
+                url = f"{self.base_url}/{page_id}/{edge}"
+                params = {
+                    "fields": "id,created_time",
+                    "limit": 25,
+                    "access_token": self.page_access_token,
+                }
+                res = requests.get(url, params=params, timeout=15)
+                if not res.ok:
+                    continue
+                for item in res.json().get("data", []):
+                    vid = str(item.get("id") or "")
+                    created = str(item.get("created_time") or "")
+                    if vid and created.startswith(today_utc):
+                        seen_ids.add(vid)
+            except Exception as e:
+                logger.warning(f"[{page_id}] Could not read /{edge} for today cap check: {e}")
+        return len(seen_ids)
