@@ -1,205 +1,160 @@
 {
-  "run_id": "51903883688",
-  "run_number": "2382",
-  "completed_at": "2026-12-26T06:07:00.772025+00:00",
+  "run_id": "51905109133",
+  "run_number": "2383",
+  "completed_at": "2026-12-26T06:09:14.134963+00:00",
   "runner_telemetry": {
-    "ip": "91.246.58.177",
-    "city": "New York City",
-    "region": "New York",
+    "ip": "185.193.156.147",
+    "city": "Los Angeles",
+    "region": "California",
     "country": "US",
-    "loc": "40.7185,-74.0025",
+    "loc": "34.0614,-118.2385",
     "org": "AS62240 Clouvider Limited",
-    "postal": "10013",
-    "timezone": "America/New_York",
+    "postal": "90012",
+    "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
-      "status": "success",
-      "page": "page_215",
-      "drive_file_id": "1e59zVShPLhExYWmCeQMBIqIgM_yL-pte",
-      "facebook_video_id": "1165626989684940",
-      "filename": "The Hidden Secret Nobody Found #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal..mp4",
-      "post_type": "reel",
-      "page_id": "996405356891083",
-      "page_config_name": "page_215",
-      "display_name": "Im notty"
+      "status": "no_content",
+      "page": "page_1",
+      "drive_files_seen": 0,
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
     },
     {
       "status": "no_content",
-      "page": "page_216",
+      "page": "page_2",
       "drive_files_seen": 0,
-      "page_id": "1026889467171748",
-      "page_config_name": "page_216",
-      "display_name": "Sunny Grove"
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
     },
     {
       "status": "no_content",
-      "page": "page_217",
+      "page": "page_3",
       "drive_files_seen": 0,
-      "page_id": "1003468442850164",
-      "page_config_name": "page_217",
-      "display_name": "North Light"
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
     },
     {
-      "status": "success",
-      "page": "page_218",
-      "drive_file_id": "1RLiE1TetK9M2KMsBO9jqvc6aa91Cr8L1",
-      "facebook_video_id": "1722928862951223",
-      "filename": "#快手热点 这是我表弟家😂，屏幕前的哥哥姐姐们帮老弟点个小红心吧！谢谢大家  #shorts.mp4",
-      "post_type": "reel",
-      "page_id": "952747524593552",
-      "page_config_name": "page_218",
-      "display_name": "Wild berry Wave"
-    },
-    {
-      "status": "success",
-      "page": "page_219",
-      "drive_file_id": "1NftoYLGwCJeheasKovnVIAnkqkHApPtg",
-      "facebook_video_id": "1470217838430284",
-      "filename": "Loadingunloading accident warning #AccidentAlert #SmartSafetyBelt #WorkplaceSafety #WorkplaceSafety_1..mp4",
-      "post_type": "reel",
-      "page_id": "866153719912084",
-      "page_config_name": "page_219",
-      "display_name": "Hill  Alexander"
-    },
-    {
-      "status": "success",
-      "page": "page_220",
-      "drive_file_id": "1skRWdYgU03Pbup8HTVaXhX11HLDltrGW",
-      "facebook_video_id": "2184855035467367",
-      "filename": "#Robot #IntelligentRobot #RobotGirlfriend #BeautifulRobot #shorts #Trend #Ai (426).mp4",
-      "post_type": "reel",
-      "page_id": "788708754335042",
-      "page_config_name": "page_220",
-      "display_name": "Wilson  Carl"
-    },
-    {
-      "status": "success",
-      "page": "page_221",
-      "drive_file_id": "1G5lOdJVvTpoUibc_nWB4Vu13YPNsZRbj",
-      "facebook_video_id": "1729255401916573",
-      "filename": "#The Mysterious Charm of Bronze Bells #Ethnic Cultural Traditions and Customs #Exploring Mysterious Folk Culture #Shorts #Trend  (430).mp4",
-      "post_type": "reel",
-      "page_id": "772689822603711",
-      "page_config_name": "page_221",
-      "display_name": "Bryant  Mark"
-    },
-    {
-      "status": "success",
-      "page": "page_222",
-      "drive_file_id": "1W6wx4UrsDfbfzuXamhLrvriWFNadre9E",
-      "facebook_video_id": "1172224515693108",
-      "filename": "#Shorts #Funny #Fun #Games (384).mp4",
-      "post_type": "reel",
-      "page_id": "850337021495810",
-      "page_config_name": "page_222",
-      "display_name": "Jones  Jason"
-    },
-    {
-      "status": "success",
-      "page": "page_223",
-      "drive_file_id": "1c_aK6Ue63Lccv6xz2CMsuSi3RTIW-5yJ",
-      "facebook_video_id": "29470822695923122",
-      "filename": "#Robot #IntelligentRobot #RobotGirlfriend #BeautifulRobot #shorts #Trend #Ai (1119).mp4",
-      "post_type": "reel",
-      "page_id": "874146345775704",
-      "page_config_name": "page_223",
-      "display_name": "Ramirez  Gary"
-    },
-    {
-      "status": "success",
-      "page": "page_224",
-      "drive_file_id": "1UMJUTJ_qI2wV8FTOlJN__yA9llAEXhnM",
-      "facebook_video_id": "1517724600308964",
-      "filename": "#Make sure to watch until the end! #PositiveEnergy #Shorts #health (419).mp4",
-      "post_type": "reel",
-      "page_id": "781224978415322",
-      "page_config_name": "page_224",
-      "display_name": "Henderson  Samuel"
-    },
-    {
-      "status": "success",
-      "page": "page_225",
-      "drive_file_id": "12wobb0fueoeH3zmN1JWa1JpTtjmMWcbz",
-      "facebook_video_id": "1699399094962509",
-      "filename": "There’s a T. rex in my yard!!! .mp4",
-      "post_type": "reel",
-      "page_id": "847631365096505",
-      "page_config_name": "page_225",
-      "display_name": "Gray  Carl"
-    },
-    {
-      "status": "success",
-      "page": "page_226",
-      "drive_file_id": "1YQsCFm4JCd_XCNbD2UdQfXFsY6xAW82D",
-      "facebook_video_id": "3320302558358125",
-      "filename": "Kpop Demon Hunters Road .mp4",
-      "post_type": "reel",
-      "page_id": "467050363166917",
-      "page_config_name": "page_226",
-      "display_name": "Spot The"
+      "status": "failed",
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
     },
     {
       "status": "no_content",
-      "page": "page_227",
+      "page": "page_5",
       "drive_files_seen": 0,
-      "page_id": "493924997136507",
-      "page_config_name": "page_227",
-      "display_name": "Thumb News"
-    },
-    {
-      "status": "no_content",
-      "page": "page_228",
-      "drive_files_seen": 0,
-      "page_id": "468003289734078",
-      "page_config_name": "page_228",
-      "display_name": "Vibe Mom"
-    },
-    {
-      "status": "no_content",
-      "page": "page_229",
-      "drive_files_seen": 0,
-      "page_id": "505907795933113",
-      "page_config_name": "page_229",
-      "display_name": "Kit Love"
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
     },
     {
       "status": "success",
-      "page": "page_230",
-      "drive_file_id": "1fEyV_zrHhmaCJkPVvWLTMLyUc3BCBErM",
-      "facebook_video_id": "1173507475291483",
-      "filename": "The Mini Civilization Was Not Prepared #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival._1.mp4",
+      "page": "page_6",
+      "drive_file_id": "1rjjwqdag6IWik6VDnetHvllQIM8hQdCl",
+      "facebook_video_id": "1790346562479210",
+      "filename": "金庫の暗証番号を狙って挑戦した結果ww #ネタ #shorts #クレーンゲーム #ufoキャッチャー #ゲーセン #自宅 #clawmachine #arcade .mp4",
       "post_type": "reel",
-      "page_id": "407202662477910",
-      "page_config_name": "page_230",
-      "display_name": "Crown Narrative"
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
+    },
+    {
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
     },
     {
       "status": "success",
-      "page": "page_231",
-      "drive_file_id": "1hmv2fyQzFb4MQo3N_EASWrRmp_EYFmME",
-      "facebook_video_id": "2261061984824736",
-      "filename": "This Escalated Beautifully #FunnyAnimals #AnimalComedy #Shorts #Reels #ViralVideo #FYP #Trending #ComedyVideo #CuteAnimals..mp4",
+      "page": "page_8",
+      "drive_file_id": "1PGw6HdVBOcb9oAQexNbA5k7iNWs-3hT7",
+      "facebook_video_id": "2171865733720122",
+      "filename": "Wait Till the End 😱 _ Pet vs Human Challenge .mp4",
       "post_type": "reel",
-      "page_id": "367094609819542",
-      "page_config_name": "page_231",
-      "display_name": "Dominion House"
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
+    },
+    {
+      "status": "success",
+      "page": "page_9",
+      "drive_file_id": "15Alc1kGvmxFwYGohz8z0pakg6GNpFLhL",
+      "facebook_video_id": "1183115594299305",
+      "filename": "Rat trap⧸my mouse trap idea with plastic jar #rattrap #mousetrap .mp4",
+      "post_type": "reel",
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
+    },
+    {
+      "status": "success",
+      "page": "page_10",
+      "drive_file_id": "1zONgTioUqDOIuA5PJIW2QhlvXwINwHil",
+      "facebook_video_id": "3073055529702993",
+      "filename": "😍 Kawaii Makeup Kit for young girls ｜ makeup set toys #toys #makeup _2.mp4",
+      "post_type": "reel",
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
     },
     {
       "status": "no_content",
-      "page": "page_232",
+      "page": "page_11",
       "drive_files_seen": 0,
-      "page_id": "346049431926024",
-      "page_config_name": "page_232",
-      "display_name": "Grain After"
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
+    },
+    {
+      "status": "no_content",
+      "page": "page_12",
+      "drive_files_seen": 0,
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
+    },
+    {
+      "status": "no_content",
+      "page": "page_13",
+      "drive_files_seen": 0,
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
+    },
+    {
+      "status": "no_content",
+      "page": "page_14",
+      "drive_files_seen": 0,
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
+    },
+    {
+      "status": "success",
+      "page": "page_15",
+      "drive_file_id": "1P-euRh8czSMGUta-XRyKwgaow5y19q12",
+      "facebook_video_id": "2087643648561936",
+      "filename": "惩恶扬善 #正能量 人贩子 .mp4",
+      "post_type": "classic_video",
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
-    "total": 18,
-    "success": 12,
-    "skipped": 6,
-    "failed": 0
+    "total": 15,
+    "success": 5,
+    "skipped": 8,
+    "failed": 2
   }
 }
