@@ -1,15 +1,15 @@
 {
-  "run_id": "52026973509",
-  "run_number": "2408",
-  "completed_at": "2026-12-27T00:06:03.037163+00:00",
+  "run_id": "52026969286",
+  "run_number": "2406",
+  "completed_at": "2026-12-27T00:06:32.388094+00:00",
   "runner_telemetry": {
-    "ip": "89.187.187.74",
-    "hostname": "unn-89-187-187-74.cdn77.com",
+    "ip": "169.150.203.202",
+    "hostname": "unn-169-150-203-202.datapacket.com",
     "city": "Los Angeles",
     "region": "California",
     "country": "US",
     "loc": "34.0522,-118.2437",
-    "org": "AS60068 Datacamp Limited",
+    "org": "AS212238 Datacamp Limited",
     "postal": "90013",
     "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
@@ -17,124 +17,142 @@
   "dry_run": false,
   "results": [
     {
-      "status": "success",
-      "page": "page_145",
-      "drive_file_id": "1gBHBV0CwvGnJdqmRvTd5a2yLFrp7SC7X",
-      "facebook_video_id": "2692403717878438",
-      "filename": "XL butter squishies asmr🧈 #asmr #squishy #asmrforsleep .mp4..mp4",
-      "post_type": "reel",
-      "page_id": "564341273430022",
-      "page_config_name": "page_145",
-      "display_name": "The Chill Spot"
-    },
-    {
       "status": "no_content",
-      "page": "page_147",
-      "drive_files_seen": 1,
-      "page_id": "877069835495630",
-      "page_config_name": "page_147",
-      "display_name": "Stellar Vibes"
-    },
-    {
-      "status": "no_content",
-      "page": "page_148",
-      "drive_files_seen": 1,
-      "page_id": "615554031639811",
-      "page_config_name": "page_148",
-      "display_name": "Sovereign Collective"
-    },
-    {
-      "status": "success",
-      "page": "page_149",
-      "drive_file_id": "1O9j_FIpQScxavQXv_S3EcnkTEt0ZuSo4",
-      "facebook_video_id": "3084953395230343",
-      "filename": "The Reveal Was Beyond Imagination #MysteryBox #WaitForIt #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #BoxOpening #UnexpectedReveal_1..mp4",
-      "post_type": "reel",
-      "page_id": "1033250263200686",
-      "page_config_name": "page_149",
-      "display_name": "Silent Grove"
-    },
-    {
-      "status": "success",
-      "page": "page_150",
-      "drive_file_id": "177Kp3ZhpTTaZYjE5d8CUOojfD_a73-bD",
-      "facebook_video_id": "1873971074798756",
-      "filename": "Team 🍕 or Team 🍔？ 💪😋🥰 .mp4",
-      "post_type": "reel",
-      "page_id": "614891248372171",
-      "page_config_name": "page_150",
-      "display_name": "Royal Vanguard"
-    },
-    {
-      "status": "no_content",
-      "page": "page_151",
-      "drive_files_seen": 1,
-      "page_id": "686470024541027",
-      "page_config_name": "page_151",
-      "display_name": "Royal Frontier"
-    },
-    {
-      "status": "no_content",
-      "page": "page_152",
+      "page": "page_1",
       "drive_files_seen": 0,
-      "page_id": "424138757454796",
-      "page_config_name": "page_152",
-      "display_name": "Rajat Gupta"
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
     },
     {
       "status": "no_content",
-      "page": "page_153",
+      "page": "page_2",
       "drive_files_seen": 0,
-      "page_id": "976706512196056",
-      "page_config_name": "page_153",
-      "display_name": "Mouth The Hang"
-    },
-    {
-      "status": "success",
-      "page": "page_154",
-      "drive_file_id": "1Ut5kI54H5ZhPXMOKvNeAWEx3yEuyevnf",
-      "facebook_video_id": "1650210553800659",
-      "filename": "Simple Drawing Trick Anyone Can Do ! art for kids #kidsart #kidsdrawing #art _1.mp4",
-      "post_type": "reel",
-      "page_id": "473290599201289",
-      "page_config_name": "page_154",
-      "display_name": "Mojo Day"
-    },
-    {
-      "status": "success",
-      "page": "page_155",
-      "drive_file_id": "1OGpugE5RMvupofU2p_7bSttnJzXBqHq0",
-      "facebook_video_id": "1841062110492258",
-      "filename": "🤩 Smart Appliances, Gadgets For Every Home⧸ Versatile Utensils (Inventions & Ideas) #shorts _210.mp4",
-      "post_type": "reel",
-      "page_id": "340559612467800",
-      "page_config_name": "page_155",
-      "display_name": "Fly Happy"
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
     },
     {
       "status": "no_content",
-      "page": "page_157",
+      "page": "page_3",
       "drive_files_seen": 0,
-      "page_id": "502777659582958",
-      "page_config_name": "page_157",
-      "display_name": "Faro Fact"
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
+    },
+    {
+      "status": "failed",
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
+    },
+    {
+      "status": "no_content",
+      "page": "page_5",
+      "drive_files_seen": 0,
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
+    },
+    {
+      "status": "skipped",
+      "page": "page_6",
+      "reason": "Daily limit reached (4/4 posts today in DB). Skipping.",
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
+    },
+    {
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
     },
     {
       "status": "success",
-      "page": "page_158",
-      "drive_file_id": "1yeFYnDT8FvzimQCX_6EfId_Vx_vJVO_4",
-      "facebook_video_id": "1692219872449502",
-      "filename": "🤑🪙Cute Pubby Food Bank Toy ｜ Fun Feeding Moment💯🎁(NO-903)#viral #youtube .mp4",
+      "page": "page_8",
+      "drive_file_id": "1KozLS9wDP8B-SgvFisRLanWH8BRE66jP",
+      "facebook_video_id": "1208080934984930",
+      "filename": "Tiny Chihuahua HUMILIATES Giant Cane Corso & Man 😱🐶🔥 #funny #funnydogs #pets #dograce .mp4",
       "post_type": "reel",
-      "page_id": "855725930966508",
-      "page_config_name": "page_158",
-      "display_name": "Cosmic Mirage"
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
+    },
+    {
+      "status": "success",
+      "page": "page_9",
+      "drive_file_id": "1q9-8JAQNHJgHrM8Yi-o0MlNKZk7sFAgb",
+      "facebook_video_id": "1939075877270104",
+      "filename": "Rat trap⧸New mouse trap method #rat #rattrap #mousetrap .mp4",
+      "post_type": "reel",
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
+    },
+    {
+      "status": "success",
+      "page": "page_10",
+      "drive_file_id": "1LQiabuF9i8YSQfAUbCNjzacGkLUpnIiO",
+      "facebook_video_id": "30913640291558166",
+      "filename": "😍 Kawaii Makeup Kit for young girls ｜ makeup set toys #toys #makeup _5.mp4",
+      "post_type": "reel",
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
+    },
+    {
+      "status": "no_content",
+      "page": "page_11",
+      "drive_files_seen": 0,
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
+    },
+    {
+      "status": "no_content",
+      "page": "page_12",
+      "drive_files_seen": 0,
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
+    },
+    {
+      "status": "no_content",
+      "page": "page_13",
+      "drive_files_seen": 0,
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
+    },
+    {
+      "status": "no_content",
+      "page": "page_14",
+      "drive_files_seen": 0,
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
+    },
+    {
+      "status": "success",
+      "page": "page_15",
+      "drive_file_id": "1QsVsYWXP_gpUolyhqIsyrOevePjlQ15b",
+      "facebook_video_id": "1709529120832640",
+      "filename": "撞见弟弟出轨现场，婚姻不易 且行且珍惜 .mp4",
+      "post_type": "classic_video",
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
-    "total": 12,
-    "success": 6,
-    "skipped": 6,
-    "failed": 0
+    "total": 15,
+    "success": 4,
+    "skipped": 9,
+    "failed": 2
   }
 }
