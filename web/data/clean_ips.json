@@ -624,11 +624,11 @@
       "success_count": 7
     },
     "178.239.163.64": {
-      "last_verified_at": "2026-12-16T02:56:45.402556+00:00",
+      "last_verified_at": "2026-12-28T01:55:15.990818+00:00",
       "country": "GB",
       "city": "London",
       "org": "AS25369 Hydra Communications Ltd",
-      "success_count": 8
+      "success_count": 9
     },
     "149.50.209.56": {
       "last_verified_at": "2026-12-02T11:51:24.693450+00:00",
@@ -1303,11 +1303,11 @@
       "success_count": 3
     },
     "212.116.231.8": {
-      "last_verified_at": "2026-12-28T02:03:53.436057+00:00",
+      "last_verified_at": "2026-11-07T01:32:51.056656+00:00",
       "country": "GB",
       "city": "London",
       "org": "AS209854 Cyberzone S.A.",
-      "success_count": 3
+      "success_count": 2
     },
     "195.86.5.25": {
       "last_verified_at": "2026-12-08T19:50:09.265336+00:00",
@@ -3387,7 +3387,14 @@
       "city": "London",
       "org": "AS25369 Hydra Communications Ltd",
       "success_count": 1
+    },
+    "213.166.86.72": {
+      "last_verified_at": "2026-12-28T02:12:30.972550+00:00",
+      "country": "GB",
+      "city": "London",
+      "org": "AS25369 Hydra Communications Ltd",
+      "success_count": 1
     }
   },
-  "updated_at": "2026-12-28T02:03:53.436036+00:00"
+  "updated_at": "2026-12-28T02:12:30.972529+00:00"
 }
