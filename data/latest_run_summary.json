@@ -1,159 +1,144 @@
 {
-  "run_id": "52582300293",
-  "run_number": "2484",
-  "completed_at": "2026-12-29T18:29:34.361121+00:00",
+  "run_id": "52582309458",
+  "run_number": "2486",
+  "completed_at": "2026-12-29T18:30:50.049033+00:00",
   "runner_telemetry": {
-    "ip": "138.199.40.185",
-    "hostname": "unn-138-199-40-185.datapacket.com",
+    "ip": "146.70.186.140",
     "city": "New York City",
     "region": "New York",
     "country": "US",
-    "loc": "40.6784,-73.9211",
-    "org": "AS60068 Datacamp Limited",
-    "postal": "11233",
+    "loc": "40.7185,-74.0025",
+    "org": "AS9009 M247 Europe SRL",
+    "postal": "10013",
     "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
-      "status": "no_content",
-      "page": "page_159",
-      "drive_files_seen": 0,
-      "page_id": "907450442461718",
-      "page_config_name": "page_159",
-      "display_name": "Neon Life"
-    },
-    {
       "status": "success",
-      "page": "page_160",
-      "drive_file_id": "1iFqp9Q_sVBT73beZu5A3WjcnR1ObZAkL",
-      "facebook_video_id": "1499220814875086",
-      "filename": "The Tiny Escape Failed #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
+      "page": "page_188",
+      "drive_file_id": "1vGdr7x6n_HarsN6Qf7zM8q4v8F7pl1uu",
+      "facebook_video_id": "1493043038931590",
+      "filename": "This Tiny World Had No Escape Plan #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
       "post_type": "reel",
-      "page_id": "1026390193887535",
-      "page_config_name": "page_160",
-      "display_name": "Ocean Breeze Post"
+      "page_id": "1013730745151056",
+      "page_config_name": "page_188",
+      "display_name": "Lighthouse Loop"
     },
     {
       "status": "no_content",
-      "page": "page_161",
+      "page": "page_189",
       "drive_files_seen": 0,
-      "page_id": "922363730970762",
-      "page_config_name": "page_161",
-      "display_name": "Happy River Journal"
+      "page_id": "954547437742008",
+      "page_config_name": "page_189",
+      "display_name": "Anderson  Aaron"
+    },
+    {
+      "status": "failed",
+      "page": "page_190",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "773180445889774",
+      "page_config_name": "page_190",
+      "display_name": "James  Jerry"
     },
     {
       "status": "no_content",
-      "page": "page_162",
+      "page": "page_191",
       "drive_files_seen": 0,
-      "page_id": "935873802936980",
-      "page_config_name": "page_162",
-      "display_name": "Echoes of Tomorrow"
-    },
-    {
-      "status": "no_content",
-      "page": "page_163",
-      "drive_files_seen": 0,
-      "page_id": "844271675438705",
-      "page_config_name": "page_163",
-      "display_name": "Gonzales  Terry"
+      "page_id": "826484233883808",
+      "page_config_name": "page_191",
+      "display_name": "Martinez  Tyler"
     },
     {
       "status": "success",
-      "page": "page_164",
-      "drive_file_id": "1vB57dr-JtbShfdo_c_sgIcjPV4ofEvzG",
-      "facebook_video_id": "1181996141344837",
-      "filename": "Cute😱🥰💕🍼🍭 _2 #shorts.mp4",
+      "page": "page_192",
+      "drive_file_id": "1cMkgaW9HoSNsC_U8p0PPtWjUxgy_Tlbl",
+      "facebook_video_id": "1905067697309020",
+      "filename": "星座夜光潮玩摆件！ 快来一起艾特出属于你的星座吧！ #潮玩 #礼物推荐 #拼装模型 _1.mp4",
       "post_type": "reel",
-      "page_id": "863106796879644",
-      "page_config_name": "page_164",
-      "display_name": "Gonzalez  Paul"
+      "page_id": "852273631305168",
+      "page_config_name": "page_192",
+      "display_name": "price  John"
     },
     {
       "status": "no_content",
-      "page": "page_165",
+      "page": "page_193",
       "drive_files_seen": 0,
-      "page_id": "755804217626888",
-      "page_config_name": "page_165",
-      "display_name": "Remedies The"
+      "page_id": "866282973229898",
+      "page_config_name": "page_193",
+      "display_name": "Peterson  Jack"
     },
     {
       "status": "success",
-      "page": "page_166",
-      "drive_file_id": "1BWBomK2ke9VIKCDQWfnyEMdckqmERioU",
-      "facebook_video_id": "1175122112062576",
-      "filename": "Traditional Forest Alchemy ｜ 900-Year-Old Citrus & Kudzu Root - Rural Cuisine 🍊🔥 .mp4",
-      "post_type": "classic_video",
-      "page_id": "756809930857575",
-      "page_config_name": "page_166",
-      "display_name": "Roberts  Charles"
-    },
-    {
-      "status": "success",
-      "page": "page_168",
-      "drive_file_id": "1amkBmf3KrxE8SB8pvcUGrDODI20BWgOM",
-      "facebook_video_id": "2690197158086247",
-      "filename": "🌈👶 Jesus Blessings! Rainbow Babies in Basket with Plushies Run Into  Cozy Bed 🕊️🦩🦅🦜🦚 #jesus #shorts .mp4",
+      "page": "page_195",
+      "drive_file_id": "1CAtSZ3xz3YPHQYIV9wXjJecaV8uynAoB",
+      "facebook_video_id": "1084470361343849",
+      "filename": "Amazing video #Shorts #Docter #Tretmante #Spa #Health  (440).mp4",
       "post_type": "reel",
-      "page_id": "623092600889709",
-      "page_config_name": "page_168",
-      "display_name": "Lively Moments"
+      "page_id": "874862069037201",
+      "page_config_name": "page_195",
+      "display_name": "Miller  Louis"
     },
     {
       "status": "success",
-      "page": "page_169",
-      "drive_file_id": "1exsnzBoXidTP1X_yfxOD54v0IBo1qEwy",
-      "facebook_video_id": "4684927528501779",
-      "filename": "The two sisters teasing each other is super cute 🌎🌎🍉🍉🌎🌎🍉🍉🌎🌎👨‍🌾👩‍🍳👵👶❤👵#shorts #cute #funny (260).mp4",
+      "page": "page_196",
+      "drive_file_id": "1rZzPdaflRb_hSpb2ZxAnXY0AhX2OMwEh",
+      "facebook_video_id": "1707689124132720",
+      "filename": "The Most Beautiful Reveal Today #MysteryBox #HiddenWorld #Reveal #Shorts #Reels #ViralVideo #FYP #Trending #WatchTillEnd #Transformation..mp4",
       "post_type": "reel",
-      "page_id": "531842053356648",
-      "page_config_name": "page_169",
-      "display_name": "Laugh Flicks"
+      "page_id": "661721827032657",
+      "page_config_name": "page_196",
+      "display_name": "Ascend Collective"
+    },
+    {
+      "status": "success",
+      "page": "page_197",
+      "drive_file_id": "1CC1lCIBKbYz3lJe6XhmLe4_q6kFVK9CB",
+      "facebook_video_id": "2270568440159289",
+      "filename": "夜光布朗熊，六一儿童节礼物首选Diy小摆件哦 #创意手工diy #六一儿童节快乐 #稀奇古怪的小玩意 .mp4",
+      "post_type": "reel",
+      "page_id": "561105803741890",
+      "page_config_name": "page_197",
+      "display_name": "Moonlit Chronicles"
+    },
+    {
+      "status": "failed",
+      "page": "page_198",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "406899832518042",
+      "page_config_name": "page_198",
+      "display_name": "Bird Beyond"
+    },
+    {
+      "status": "failed",
+      "page": "page_199",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "401091649748910",
+      "page_config_name": "page_199",
+      "display_name": "Land Butter"
     },
     {
       "status": "no_content",
-      "page": "page_170",
+      "page": "page_200",
       "drive_files_seen": 0,
-      "page_id": "625545143972469",
-      "page_config_name": "page_170",
-      "display_name": "Funny Fizz"
-    },
-    {
-      "status": "success",
-      "page": "page_171",
-      "drive_file_id": "1l3dPBEIjUbW67p3YHhUyMjAjSvCSyCpy",
-      "facebook_video_id": "1183704124448733",
-      "filename": "Rainbow color changes #mix #asmr .mp4",
-      "post_type": "reel",
-      "page_id": "491073987419875",
-      "page_config_name": "page_171",
-      "display_name": "Library Other"
+      "page_id": "371083622749739",
+      "page_config_name": "page_200",
+      "display_name": "Diary Inner"
     },
     {
       "status": "no_content",
-      "page": "page_172",
+      "page": "page_201",
       "drive_files_seen": 0,
-      "page_id": "223564530849556",
-      "page_config_name": "page_172",
-      "display_name": "Empire Frequency"
-    },
-    {
-      "status": "success",
-      "page": "page_173",
-      "drive_file_id": "1LU0XD0M6Hw9VuV6QgcOtpTJPJGpU-q6h",
-      "facebook_video_id": "1858064912134549",
-      "filename": "Surprise gummy ball #gummy _3.mp4",
-      "post_type": "reel",
-      "page_id": "170121316193510",
-      "page_config_name": "page_173",
-      "display_name": "Empire Doctrine"
+      "page_id": "147040598502477",
+      "page_config_name": "page_201",
+      "display_name": "Chuckle Corner"
     }
   ],
   "stats": {
-    "total": 14,
-    "success": 7,
-    "skipped": 7,
-    "failed": 0
+    "total": 13,
+    "success": 5,
+    "skipped": 5,
+    "failed": 3
   }
 }
