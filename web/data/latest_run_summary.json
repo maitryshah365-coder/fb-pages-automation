@@ -1,14 +1,15 @@
 {
-  "run_id": "52638492776",
-  "run_number": "2497",
-  "completed_at": "2026-12-29T23:54:56.478114+00:00",
+  "run_id": "52657829570",
+  "run_number": "2499",
+  "completed_at": "2026-12-30T02:20:17.187726+00:00",
   "runner_telemetry": {
-    "ip": "89.187.187.67",
+    "ip": "149.102.225.177",
+    "hostname": "unn-149-102-225-177.datapacket.com",
     "city": "Los Angeles",
     "region": "California",
     "country": "US",
     "loc": "34.0522,-118.2437",
-    "org": "AS60068 Datacamp Limited",
+    "org": "AS212238 Datacamp Limited",
     "postal": "90013",
     "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
@@ -56,9 +57,12 @@
       "display_name": "Bright Flare Hub"
     },
     {
-      "status": "skipped",
+      "status": "success",
       "page": "page_6",
-      "reason": "Daily limit reached (4/4 posts today in DB). Skipping.",
+      "drive_file_id": "1YepBQBq3Y7juw2k_oanhsyTxaUPPKJ0M",
+      "facebook_video_id": "1004563905813941",
+      "filename": "鍵を落として麦わらの一味をゲットするww #ネタ #shorts #クレーンゲーム #ufoキャッチャー #ゲーセン #自宅 #clawmachine #arcade #ワンピース #onepiece .mp4",
+      "post_type": "reel",
       "page_id": "924636817403215",
       "page_config_name": "page_6",
       "display_name": "LuxeEpic Frames"
@@ -72,25 +76,34 @@
       "display_name": "Lopez Edward"
     },
     {
-      "status": "skipped",
+      "status": "success",
       "page": "page_8",
-      "reason": "Daily limit reached (4/4 posts today in DB). Skipping.",
+      "drive_file_id": "123Bnl-x3FkXobOYoinST2IMGBKP3AVNQ",
+      "facebook_video_id": "2188739911744544",
+      "filename": "You Won_t Believe Who Wins This Challenge 😳_ .mp4",
+      "post_type": "reel",
       "page_id": "637367679454577",
       "page_config_name": "page_8",
       "display_name": "Crown Empire"
     },
     {
-      "status": "skipped",
+      "status": "success",
       "page": "page_9",
-      "reason": "Daily limit reached (4/4 posts today in DB). Skipping.",
+      "drive_file_id": "1_KCTE0Vxqg7zpYM0r3z-yZhCUsOkkfeI",
+      "facebook_video_id": "1207890851771827",
+      "filename": "Rat trap⧸The world's simplest mousetrap #rat .mp4",
+      "post_type": "reel",
       "page_id": "640019675857269",
       "page_config_name": "page_9",
       "display_name": "Crafty Champions"
     },
     {
-      "status": "skipped",
+      "status": "success",
       "page": "page_10",
-      "reason": "Daily limit reached (4/4 posts today in DB). Skipping.",
+      "drive_file_id": "1UbCqSptdc0kiXbl1dlNi8tSFyyK11fvD",
+      "facebook_video_id": "2434166600667489",
+      "filename": "😍 money storage ⧸ piggy bank #asmr _19.mp4",
+      "post_type": "reel",
       "page_id": "626061003919674",
       "page_config_name": "page_10",
       "display_name": "Fun Life"
@@ -128,9 +141,12 @@
       "display_name": "Bot Mask"
     },
     {
-      "status": "skipped",
+      "status": "success",
       "page": "page_15",
-      "reason": "Daily limit reached (4/4 posts today in DB). Skipping.",
+      "drive_file_id": "1oRz_SGfbZ1562QsNW0GrDvuJTH-U4xIB",
+      "facebook_video_id": "1170247182475799",
+      "filename": "这个后妈太凶了 #快成长计划 #影画演绎未来之星 .mp4",
+      "post_type": "classic_video",
       "page_id": "106309715659174",
       "page_config_name": "page_15",
       "display_name": "Fresh Hive Network"
@@ -138,8 +154,8 @@
   ],
   "stats": {
     "total": 15,
-    "success": 0,
-    "skipped": 13,
+    "success": 5,
+    "skipped": 8,
     "failed": 2
   }
 }
