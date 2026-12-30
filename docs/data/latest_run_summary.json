@@ -1,131 +1,145 @@
 {
-  "run_id": "52838369947",
-  "run_number": "2335",
-  "completed_at": "2026-12-30T21:09:14.421198+00:00",
+  "run_id": "52838363439",
+  "run_number": "2525",
+  "completed_at": "2026-12-30T21:11:01.413315+00:00",
   "runner_telemetry": {
-    "ip": "138.199.29.171",
-    "hostname": "unn-138-199-29-171.datapacket.com",
-    "city": "London",
-    "region": "England",
-    "country": "GB",
-    "loc": "51.5085,-0.1257",
-    "org": "AS212238 Datacamp Limited",
-    "postal": "WC2N",
-    "timezone": "Europe/London",
+    "ip": "185.193.157.189",
+    "city": "Los Angeles",
+    "region": "California",
+    "country": "US",
+    "loc": "34.0614,-118.2385",
+    "org": "AS62240 Clouvider Limited",
+    "postal": "90012",
+    "timezone": "America/Los_Angeles",
     "readme": "https://ipinfo.io/missingauth"
   },
   "dry_run": false,
   "results": [
     {
       "status": "no_content",
-      "page": "uk2_page_1",
+      "page": "page_1",
       "drive_files_seen": 0,
-      "page_id": "1257864287403392",
-      "page_config_name": "uk2_page_1",
-      "display_name": "Silent Atlas"
+      "page_id": "988523547680750",
+      "page_config_name": "page_1",
+      "display_name": "Mix Mood"
     },
     {
       "status": "no_content",
-      "page": "uk2_page_2",
+      "page": "page_2",
       "drive_files_seen": 0,
-      "page_id": "1278509768670990",
-      "page_config_name": "uk2_page_2",
-      "display_name": "Rusted Compass"
+      "page_id": "1040244259164767",
+      "page_config_name": "page_2",
+      "display_name": "Charmy Owen"
     },
     {
       "status": "no_content",
-      "page": "uk2_page_3",
+      "page": "page_3",
       "drive_files_seen": 0,
-      "page_id": "1165355063335637",
-      "page_config_name": "uk2_page_3",
-      "display_name": "Yo to Gone"
+      "page_id": "965629596638624",
+      "page_config_name": "page_3",
+      "display_name": "Silent Peak Social"
     },
     {
-      "status": "success",
-      "page": "uk2_page_4",
-      "drive_file_id": "1SbtHnSlQRikszWbYe6FcTDSWWCvMS-vU",
-      "facebook_video_id": "2358777424976117",
-      "filename": "Tiny Athlete Huge Heart With Championship Energy #BabySports #FutureChampion #Football #Soccer #Sports #CuteBaby #Athlete #SportsLife #ViralVideo #Shorts..mp4",
-      "post_type": "reel",
-      "page_id": "1054813994376761",
-      "page_config_name": "uk2_page_4",
-      "display_name": "Velvet Authority"
+      "status": "failed",
+      "page": "page_4",
+      "error": "Bad Request: [Reels Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "956622247541040",
+      "page_config_name": "page_4",
+      "display_name": "Horizon Nest Daily"
     },
     {
       "status": "no_content",
-      "page": "uk2_page_5",
+      "page": "page_5",
       "drive_files_seen": 0,
-      "page_id": "1058909860631103",
-      "page_config_name": "uk2_page_5",
-      "display_name": "Urban Drift"
+      "page_id": "1034326643100670",
+      "page_config_name": "page_5",
+      "display_name": "Bright Flare Hub"
+    },
+    {
+      "status": "skipped",
+      "page": "page_6",
+      "reason": "Daily limit reached (4/4 posts today in DB). Skipping.",
+      "page_id": "924636817403215",
+      "page_config_name": "page_6",
+      "display_name": "LuxeEpic Frames"
+    },
+    {
+      "status": "failed",
+      "page": "page_7",
+      "error": "Bad Request: [Classic Video Finish Phase] Graph API Error 368 (subcode: 4854002, type: OAuthException): Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.",
+      "page_id": "795016603693140",
+      "page_config_name": "page_7",
+      "display_name": "Lopez Edward"
+    },
+    {
+      "status": "skipped",
+      "page": "page_8",
+      "reason": "Daily limit reached (4/4 posts today in DB). Skipping.",
+      "page_id": "637367679454577",
+      "page_config_name": "page_8",
+      "display_name": "Crown Empire"
+    },
+    {
+      "status": "skipped",
+      "page": "page_9",
+      "reason": "Daily limit reached (4/4 posts today in DB). Skipping.",
+      "page_id": "640019675857269",
+      "page_config_name": "page_9",
+      "display_name": "Crafty Champions"
+    },
+    {
+      "status": "skipped",
+      "page": "page_10",
+      "reason": "Daily limit reached (4/4 posts today in DB). Skipping.",
+      "page_id": "626061003919674",
+      "page_config_name": "page_10",
+      "display_name": "Fun Life"
     },
     {
       "status": "no_content",
-      "page": "uk2_page_6",
+      "page": "page_11",
       "drive_files_seen": 0,
-      "page_id": "1020848977772131",
-      "page_config_name": "uk2_page_6",
-      "display_name": "Johnson  Jerry"
-    },
-    {
-      "status": "success",
-      "page": "uk2_page_7",
-      "drive_file_id": "1Be4-vjCdXnC3hzIM0PDFhvKWoUcZTERD",
-      "facebook_video_id": "2411732636029845",
-      "filename": "Survival Skills： SMART ideas and USEFUL with single mom #camping #outdoors #bushcrafting .mp4",
-      "post_type": "reel",
-      "page_id": "820574291145280",
-      "page_config_name": "uk2_page_7",
-      "display_name": "Hill  Alan"
+      "page_id": "528360240361556",
+      "page_config_name": "page_11",
+      "display_name": "Dominion Authority"
     },
     {
       "status": "no_content",
-      "page": "uk2_page_8",
+      "page": "page_12",
       "drive_files_seen": 0,
-      "page_id": "870381232821932",
-      "page_config_name": "uk2_page_8",
-      "display_name": "James  Jose"
+      "page_id": "503358542855153",
+      "page_config_name": "page_12",
+      "display_name": "Family Fancy"
     },
     {
       "status": "no_content",
-      "page": "uk2_page_9",
+      "page": "page_13",
       "drive_files_seen": 0,
-      "page_id": "779283818590888",
-      "page_config_name": "uk2_page_9",
-      "display_name": "Titan Republic"
+      "page_id": "500794979779192",
+      "page_config_name": "page_13",
+      "display_name": "Me Text"
     },
     {
       "status": "no_content",
-      "page": "uk2_page_10",
+      "page": "page_14",
       "drive_files_seen": 0,
-      "page_id": "514777565046552",
-      "page_config_name": "uk2_page_10",
-      "display_name": "Dandelion Diaries"
+      "page_id": "468230386376818",
+      "page_config_name": "page_14",
+      "display_name": "Bot Mask"
     },
     {
       "status": "no_content",
-      "page": "uk2_page_11",
+      "page": "page_15",
       "drive_files_seen": 0,
-      "page_id": "500491343147382",
-      "page_config_name": "uk2_page_11",
-      "display_name": "Infinite Stories"
-    },
-    {
-      "status": "success",
-      "page": "uk2_page_12",
-      "drive_file_id": "1xDX9Fm7duexdI5i9qaIDCOpbGKrmtLCw",
-      "facebook_video_id": "1176993311783153",
-      "filename": "Kibtoys stuffed decompression toy #KibToys #toys #toy #funny #christmas  #cutetoys #shortstoys _7.mp4",
-      "post_type": "reel",
-      "page_id": "490559100806079",
-      "page_config_name": "uk2_page_12",
-      "display_name": "Idea Acy"
+      "page_id": "106309715659174",
+      "page_config_name": "page_15",
+      "display_name": "Fresh Hive Network"
     }
   ],
   "stats": {
-    "total": 12,
-    "success": 3,
-    "skipped": 9,
-    "failed": 0
+    "total": 15,
+    "success": 0,
+    "skipped": 13,
+    "failed": 2
   }
 }
