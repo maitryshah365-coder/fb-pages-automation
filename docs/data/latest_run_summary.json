@@ -1,16 +1,15 @@
 {
-  "run_id": "53339194964",
-  "run_number": "2599",
-  "completed_at": "2027-01-02T18:59:56.155906+00:00",
+  "run_id": "53341177206",
+  "run_number": "2605",
+  "completed_at": "2027-01-02T19:03:06.760373+00:00",
   "runner_telemetry": {
-    "ip": "84.17.35.119",
-    "hostname": "unn-84-17-35-119.cdn77.com",
+    "ip": "146.70.186.116",
     "city": "New York City",
     "region": "New York",
     "country": "US",
-    "loc": "40.7143,-74.0060",
-    "org": "AS60068 Datacamp Limited",
-    "postal": "10004",
+    "loc": "40.7185,-74.0025",
+    "org": "AS9009 M247 Europe SRL",
+    "postal": "10013",
     "timezone": "America/New_York",
     "readme": "https://ipinfo.io/missingauth"
   },
@@ -27,9 +26,9 @@
     {
       "status": "success",
       "page": "page_160",
-      "drive_file_id": "1urUvEUrYDvIS574G8ukQYH8xa_9LuJhi",
-      "facebook_video_id": "1157866553737685",
-      "filename": "The Tiny World Needed A Miracle #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival..mp4",
+      "drive_file_id": "18wQ7UV3JBn83fSbcImOAfhWqkA1g_ocS",
+      "facebook_video_id": "1676136927287907",
+      "filename": "The Tiny World Needed A Miracle #MiniatureWorld #TinyPeople #MiniWorld #Shorts #Reels #ViralVideo #FYP #Trending #MiniatureLife #Survival._1.mp4",
       "post_type": "reel",
       "page_id": "1026390193887535",
       "page_config_name": "page_160",
@@ -62,9 +61,9 @@
     {
       "status": "success",
       "page": "page_164",
-      "drive_file_id": "1qMq70CprYXQkK5Q3jwIZVAkfqjXr6oVQ",
-      "facebook_video_id": "1218133947313783",
-      "filename": "Cute🥰😂🍭😱  #shorts.mp4",
+      "drive_file_id": "1GT47vMMnAVIXYz7oF6I4hyTjC2q4jgEV",
+      "facebook_video_id": "929082750263355",
+      "filename": "Cute🥰😂😱🍭  #shorts.mp4",
       "post_type": "reel",
       "page_id": "863106796879644",
       "page_config_name": "page_164",
@@ -81,9 +80,9 @@
     {
       "status": "success",
       "page": "page_166",
-      "drive_file_id": "13qI1q26FzG9ymQ6NcuO9B7PeSQikEKkt",
-      "facebook_video_id": "1173964132154811",
-      "filename": "Traditional Handmade ｜ Songjin Silk Folding Fan： The 1,000-Year Ancient Luxury in Your Palm .mp4",
+      "drive_file_id": "1gw9xAyIwPt45IpktuxsXXO9_-QVLg05Z",
+      "facebook_video_id": "2698385590636337",
+      "filename": "Traditional Handmade ｜ Sour Water Dropwort & Beef： The Ultimate Village Feast .mp4",
       "post_type": "classic_video",
       "page_id": "756809930857575",
       "page_config_name": "page_166",
@@ -98,9 +97,12 @@
       "display_name": "Lively Moments"
     },
     {
-      "status": "failed",
+      "status": "success",
       "page": "page_169",
-      "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v20.0/531842053356648/video_reels (Caused by NameResolutionError(\"HTTPSConnection(host='graph.facebook.com', port=443): Failed to resolve 'graph.facebook.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "drive_file_id": "16XgfJxc5fRayjK7qnYq1DoUvalSbhpXM",
+      "facebook_video_id": "1743194984201674",
+      "filename": "The two sisters teasing each other is super cute 🌎🌎🍉🍉🌎🌎🍉🍉🌎🌎👨‍🌾👩‍🍳👵👶❤👵#shorts #cute #funny (274).mp4",
+      "post_type": "reel",
       "page_id": "531842053356648",
       "page_config_name": "page_169",
       "display_name": "Laugh Flicks"
@@ -114,9 +116,12 @@
       "display_name": "Funny Fizz"
     },
     {
-      "status": "failed",
+      "status": "success",
       "page": "page_171",
-      "error": "Bad Request: [Reels Finish Phase] Graph API Error 6000 (subcode: 1363130, type: OAuthException): There was a problem uploading your video file. Please try again with another file.",
+      "drive_file_id": "1DGeN2fSL3KmyRoaf-GkjNKuQdg_sBKhZ",
+      "facebook_video_id": "1697147638560928",
+      "filename": "slime mix clay 😍 #comedyeffect .mp4",
+      "post_type": "reel",
       "page_id": "491073987419875",
       "page_config_name": "page_171",
       "display_name": "Library Other"
@@ -132,9 +137,9 @@
     {
       "status": "success",
       "page": "page_173",
-      "drive_file_id": "1YkcsjPD2SquuVCVSm4UOi9n8FuZ1rB_H",
-      "facebook_video_id": "1926274065027392",
-      "filename": "Surprise gummy ball jelly chocolate 🌈🍋🍏🍇 #gummy .mp4",
+      "drive_file_id": "1UDg5bRGNYd6AUiG_cKT2dhebjI4gmhaN",
+      "facebook_video_id": "1465180988743799",
+      "filename": "Surprise gummy ball jelly 🌈🍑🩷🍏 #jelly .mp4",
       "post_type": "reel",
       "page_id": "170121316193510",
       "page_config_name": "page_173",
@@ -143,8 +148,8 @@
   ],
   "stats": {
     "total": 14,
-    "success": 4,
+    "success": 6,
     "skipped": 8,
-    "failed": 2
+    "failed": 0
   }
 }
